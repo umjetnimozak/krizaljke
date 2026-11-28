@@ -177,7 +177,11 @@ li{font-size:15.5px}
  <div class="wrap" id="wrap"><div class="grid" id="g"><div class="loading">Učitavanje križaljke…</div></div></div>
  <div class="bar"><button id="prev" aria-label="Prethodni pojam">‹</button><b id="cn">–</b><span id="ct"></span><button id="next" aria-label="Sljedeći pojam">›</button></div>
  <div class="keys" aria-label="Hrvatska slova"><button class="k">Č</button><button class="k">Ć</button><button class="k">Đ</button><button class="k">Š</button><button class="k">Ž</button><button class="k">LJ</button><button class="k">NJ</button><button class="k">DŽ</button><button class="k" id="dir" title="Promijeni smjer" aria-label="Promijeni smjer">⇄</button></div>
- <div class="tools"><button class="pri" id="chk">Provjeri</button><button id="rl">Otkrij slovo</button><button id="rw">Otkrij riječ</button><button id="ra">Otkrij sve</button><button id="rs">Kreni ispočetka</button><button id="pr">Ispiši</button></div>
+ <div class="tools"><button id="rs">Kreni ispočetka</button><button class="pri" id="chk" aria-expanded="false" aria-controls="hbox">Provjeri</button><button id="pr" aria-expanded="false" aria-controls="pbox">Ispiši</button></div>
+ <div class="pbox" id="hbox" hidden>
+  <button class="btn" id="rl">Otkrij slovo</button><button class="btn" id="rw">Otkrij riječ</button><button class="btn" id="ra">Otkrij sve</button>
+  <span class="pnote">Pogrešna slova označena su crveno, točna zeleno.</span>
+ </div>
  <div class="pbox" id="pbox" hidden>
   <label><input type="checkbox" id="pMine"> S mojim upisanim slovima</label>
   <button class="btn pri" id="pGo">Ispiši (A4)</button>
@@ -300,13 +304,15 @@ kb.addEventListener('keydown',e=>{if(!P)return;const m={ArrowLeft:[0,-1],ArrowRi
  if(m[e.key]){e.preventDefault();move(...m[e.key])}else if(e.key=='Backspace'){e.preventDefault();back()}else if(e.key=='Tab'){e.preventDefault();jump(e.shiftKey?-1:1)}else if(e.key==' '){e.preventDefault();flip()}});
 document.querySelectorAll('.keys .k').forEach(b=>b.addEventListener('click',()=>{if(!P)return;if(b.id=='dir')flip();else type(b.textContent);focusKb()}));
 $('prev').onclick=()=>P&&jump(-1);$('next').onclick=()=>P&&jump(1);
-$('chk').onclick=()=>{if(!P)return;clearMarks();for(let r=0;r<P.h;r++)for(let c=0;c<P.w;c++)if(sol[r][c]&&val[r][c])el[r][c].classList.add(val[r][c]==sol[r][c]?'good':'bad')};
+// otvori ili zatvori jedan od dva okvira ispod gumba (Provjeri / Ispiši), drugi se zatvara
+function box(id){const b=$(id),open=b.hidden;['hbox','pbox'].forEach(x=>{$(x).hidden=true});b.hidden=!open;$('chk').setAttribute('aria-expanded',!$('hbox').hidden);$('pr').setAttribute('aria-expanded',!$('pbox').hidden);return open}
+$('chk').onclick=()=>{if(!P)return;if(!box('hbox'))return;clearMarks();for(let r=0;r<P.h;r++)for(let c=0;c<P.w;c++)if(sol[r][c]&&val[r][c])el[r][c].classList.add(val[r][c]==sol[r][c]?'good':'bad')};
 const reveal=cells=>{cells.forEach(([r,c])=>{if(val[r][c]!=sol[r][c]){val[r][c]=sol[r][c];rev[r+','+c]=1}});save();clearMarks();paint()};
 $('rl').onclick=()=>{if(P){reveal([[cur.r,cur.c]]);focusKb()}};
 $('rw').onclick=()=>{if(!P)return;const w=wordAt(cur.r,cur.c,cur.d);if(w)reveal(w.cells)};
 const conf=(btn,fn)=>{let t;const orig=btn.textContent;btn.onclick=()=>{if(!P)return;if(btn.dataset.a){fn();btn.textContent=orig;delete btn.dataset.a;clearTimeout(t)}else{btn.dataset.a=1;btn.textContent='Sigurno? Dodirni opet';t=setTimeout(()=>{btn.textContent=orig;delete btn.dataset.a},3000)}}};
 /* ---------- ispis ---------- */
-$('pr').onclick=()=>{$('pbox').hidden=!$('pbox').hidden};
+$('pr').onclick=()=>box('pbox');
 $('pGo').onclick=()=>{buildPrint();try{window.print()}catch(e){}};
 addEventListener('beforeprint',()=>{if(P&&!$('printArea').dataset.fresh)buildPrint();delete $('printArea').dataset.fresh});
 function gridSVG(letters,cs){
