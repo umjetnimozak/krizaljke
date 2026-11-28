@@ -179,8 +179,8 @@ li{font-size:15.5px}
  <div class="keys" aria-label="Hrvatska slova"><button class="k">Č</button><button class="k">Ć</button><button class="k">Đ</button><button class="k">Š</button><button class="k">Ž</button><button class="k">LJ</button><button class="k">NJ</button><button class="k">DŽ</button><button class="k" id="dir" title="Promijeni smjer" aria-label="Promijeni smjer">⇄</button></div>
  <div class="tools"><button id="rs">Kreni ispočetka</button><button class="pri" id="chk" aria-expanded="false" aria-controls="hbox">Provjeri</button><button id="pr" aria-expanded="false" aria-controls="pbox">Ispiši</button></div>
  <div class="pbox" id="hbox" hidden>
-  <button class="btn" id="rl">Otkrij slovo</button><button class="btn" id="rw">Otkrij riječ</button><button class="btn" id="ra">Otkrij sve</button>
-  <span class="pnote">Pogrešna slova označena su crveno, točna zeleno.</span>
+  <button class="btn" id="rw">Otkrij riječ</button><button class="btn" id="ra">Otkrij sve</button>
+  <span class="pnote" id="hnote">Za Otkrij riječ odaberi polje s brojem riječi (vodoravno ili okomito).</span>
  </div>
  <div class="pbox" id="pbox" hidden>
   <label><input type="checkbox" id="pMine"> S mojim upisanim slovima</label>
@@ -306,10 +306,12 @@ document.querySelectorAll('.keys .k').forEach(b=>b.addEventListener('click',()=>
 $('prev').onclick=()=>P&&jump(-1);$('next').onclick=()=>P&&jump(1);
 // otvori ili zatvori jedan od dva okvira ispod gumba (Provjeri / Ispiši), drugi se zatvara
 function box(id){const b=$(id),open=b.hidden;['hbox','pbox'].forEach(x=>{$(x).hidden=true});b.hidden=!open;$('chk').setAttribute('aria-expanded',!$('hbox').hidden);$('pr').setAttribute('aria-expanded',!$('pbox').hidden);return open}
-$('chk').onclick=()=>{if(!P)return;if(!box('hbox'))return;clearMarks();for(let r=0;r<P.h;r++)for(let c=0;c<P.w;c++)if(sol[r][c]&&val[r][c])el[r][c].classList.add(val[r][c]==sol[r][c]?'good':'bad')};
+$('chk').onclick=()=>{if(P)box('hbox')};
 const reveal=cells=>{cells.forEach(([r,c])=>{if(val[r][c]!=sol[r][c]){val[r][c]=sol[r][c];rev[r+','+c]=1}});save();clearMarks();paint()};
-$('rl').onclick=()=>{if(P){reveal([[cur.r,cur.c]]);focusKb()}};
-$('rw').onclick=()=>{if(!P)return;const w=wordAt(cur.r,cur.c,cur.d);if(w)reveal(w.cells)};
+// otkriva riječ samo kad je odabrano polje s brojem; ako ondje počinju dvije riječi, vrijedi trenutni smjer
+$('rw').onclick=()=>{if(!P)return;const at=P.words.filter(w=>w.r==cur.r&&w.c==cur.c);const w=at.find(x=>x.d==cur.d)||at[0];
+ const n=$('hnote');if(!w){n.textContent='Prvo odaberi polje s brojem riječi koju želiš otkriti.';n.style.color='var(--red)';return}
+ n.textContent='Za Otkrij riječ odaberi polje s brojem riječi (vodoravno ili okomito).';n.style.color='';cur.d=w.d;reveal(w.cells)};
 const conf=(btn,fn)=>{let t;const orig=btn.textContent;btn.onclick=()=>{if(!P)return;if(btn.dataset.a){fn();btn.textContent=orig;delete btn.dataset.a;clearTimeout(t)}else{btn.dataset.a=1;btn.textContent='Sigurno? Dodirni opet';t=setTimeout(()=>{btn.textContent=orig;delete btn.dataset.a},3000)}}};
 /* ---------- ispis ---------- */
 $('pr').onclick=()=>box('pbox');
