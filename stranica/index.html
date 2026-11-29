@@ -213,7 +213,7 @@ const list=()=>cache[fkey()]||[];
 const isDone=p=>(LS.get('kriz3-p-'+p.id)||{}).done;
 function segs(){
  $('sd').innerHTML=DIFF.map(([k,n])=>`<button data-k="${k}" aria-pressed="${sel.d==k}">${n}</button>`).join('');
- $('ss').innerHTML=SIZE.map(([k,n,h])=>`<button data-k="${k}" aria-pressed="${sel.s==k}">${n}<small>${h}</small></button>`).join('');
+ $('ss').innerHTML=SIZE.map(([k,n,h])=>`<button data-k="${k}" aria-pressed="${sel.s==k}">${n}</button>`).join('');
  $('st').innerHTML=TH.map(([k,n])=>`<button data-k="${k}" aria-pressed="${sel.t.includes(k)}">${n}</button>`).join('');
  const L=list();
  $('sv').innerHTML=L.map(p=>`<button data-k="${p.v}" aria-pressed="${sel.v==p.v}" title="Dodano ${p.datum||''}">${p.v}${isDone(p)?' ✓':''}</button>`).join('');
