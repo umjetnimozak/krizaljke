@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-visual">
 <title>Križaljke</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,600;0,700;1,400&family=Fira+Sans:wght@600;700&family=Libre+Franklin:wght@400;600;800&family=Bitter:wght@700;800&display=swap" rel="stylesheet">
 <style>
@@ -74,26 +74,23 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 30px}
  .clues h2{position:sticky;top:0;z-index:1;background:var(--paper);margin:0 -6px 4px;padding:10px 10px 6px}
 }
 /* mobitel položen vodoravno: isto kao uspravno, jedan stupac, mreža stane u visinu zaslona */
-@media(max-height:500px) and (orientation:landscape){
- main{grid-template-columns:minmax(0,1fr)}.pick .in{grid-template-columns:minmax(0,1fr)}
- .board{position:static}.wrap{max-height:none;min-height:0}
- .bar{position:sticky;top:0;z-index:5;margin:8px 0}
- .grid{margin:0 auto}
- .clues{position:static;height:auto;display:block}
- .clues section{position:relative;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--paper);border:2px solid var(--line);padding:0 6px}
- .clues section+section{margin-top:22px}
- .clues h2{position:sticky;top:0;z-index:1;background:var(--paper);margin:0 -6px 4px;padding:10px 10px 6px}
-}
+/* mobitel položen vodoravno (klasa html.pl postavlja se prema veličini zaslona, ne prozora, pa se raspored ne mijenja kad se otvori tipkovnica) */
+html.pl main{grid-template-columns:minmax(0,1fr)}html.pl .pick .in{grid-template-columns:minmax(0,1fr)}
+html.pl .board{position:static}html.pl .wrap{max-height:none;min-height:0}
+html.pl .bar{position:sticky;top:0;z-index:5;margin:8px 0}
+html.pl .grid{margin:0 auto}
+html.pl .clues{position:static;height:auto;display:block}
+html.pl .clues section{position:relative;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--paper);border:2px solid var(--line);padding:0 6px}
+html.pl .clues section+section{margin-top:22px}
+html.pl .clues h2{position:sticky;top:0;z-index:1;background:var(--paper);margin:0 -6px 4px;padding:10px 10px 6px}
 /* tablet (dodirni zaslon, veći od mobitela): centrirana mreža, okviri sa 7 pitanja */
-@media(pointer:coarse) and (min-width:601px) and (min-height:501px){
- .grid{margin:0 auto}
- .clues{height:auto;grid-template-rows:auto auto;align-content:start}
- .clues section{position:relative;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--paper);border:2px solid var(--line);padding:0 6px}
- .clues h2{position:sticky;top:0;z-index:1;background:var(--paper);margin:0 -6px 4px;padding:10px 10px 6px}
-}
-@media(pointer:coarse) and (min-width:1280px) and (min-height:501px){.clues{grid-template-rows:auto}}
+html.tab .grid{margin:0 auto}
+html.tab .clues{height:auto;grid-template-rows:auto auto;align-content:start}
+html.tab .clues section{position:relative;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--paper);border:2px solid var(--line);padding:0 6px}
+html.tab .clues h2{position:sticky;top:0;z-index:1;background:var(--paper);margin:0 -6px 4px;padding:10px 10px 6px}
+@media(min-width:1280px){html.tab .clues{grid-template-rows:auto}}
 /* tablet vodoravno i laptop: okvir mreže visok koliko i cijela mreža, mreža centrirana */
-@media(min-width:900px) and (min-height:501px){.wrap{max-height:none;min-height:0}.board{position:static}.grid{margin:0 auto}}
+@media(min-width:900px){.wrap{max-height:none;min-height:0}.board{position:static}.grid{margin:0 auto}}
 /* laptop: mreža i sve ispod nje poravnati s odabirom iznad (isti lijevi i desni rub), stupac pitanja širi */
 @media(min-width:900px) and (pointer:fine){main{width:calc(100% - 2*max(4vw,14px));padding:18px 0 40px}}
 @media(min-width:1280px) and (pointer:fine){main{grid-template-columns:minmax(0,660px) minmax(0,1fr)}}
@@ -129,7 +126,7 @@ header p{font:italic 15px Gelasio,serif;opacity:1;margin:8px auto 0}
 .tools button.pri{background:var(--red);border-color:var(--red)}
 .title,h2{font-family:Gelasio,serif}
 .wrap{border:3px solid var(--ink);box-shadow:none;background:var(--paper)}
-.c{font-family:Gelasio,serif;border-color:#1a1714}
+.c{font-family:Gelasio,serif;border-color:#1a1714}.c i{font-style:normal}
 .c sup{font-family:"Fira Sans",sans-serif}
 .bar{background:var(--paper);color:var(--ink);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
 .bar b{background:var(--ink)}
@@ -261,12 +258,21 @@ function start(p){
 function clueIntoView(li){const box=li.closest('section');if(!box)return;const head=box.querySelector('h2').offsetHeight;const t=li.offsetTop,b=t+li.offsetHeight;if(t<box.scrollTop+head+8||b>box.scrollTop+box.clientHeight-8){const top=Math.max(0,t-head-(box.clientHeight-head)/2+li.offsetHeight/2);box.scrollTo?box.scrollTo({top,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}):box.scrollTop=top}}
 function esc(s){return String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[m])}
 function size(){if(!P)return;const av=wrap.clientWidth-4;let cs=Math.max(26,Math.min(42,Math.floor(av/P.w)));
- if(matchMedia('(max-height:500px) and (orientation:landscape)').matches)cs=Math.max(26,Math.min(cs,Math.floor((innerHeight-90)/P.h)));wrap.style.setProperty('--cs',cs+'px')}
+ if(document.documentElement.classList.contains('pl'))cs=Math.max(26,Math.min(cs,Math.floor((Math.min(screen.width,screen.height)-130)/P.h)));wrap.style.setProperty('--cs',cs+'px')}
 const ro=new ResizeObserver(size);ro.observe(wrap);
 // na mobitelu okvir pitanja visok je točno 7 pitanja (pitanja mogu biti u više redaka)
-const MOBQ=matchMedia('(max-width:600px), (max-height:500px) and (orientation:landscape), (pointer:coarse) and (min-width:601px) and (min-height:501px)');
+// vrsta uređaja prema veličini zaslona (ne prozora): otvorena tipkovnica ne smije promijeniti raspored
+function devClass(){const H=document.documentElement,sw=Math.min(screen.width,screen.height),coarse=matchMedia('(pointer:coarse)').matches,
+ land=screen.orientation&&screen.orientation.type?screen.orientation.type.startsWith('landscape'):screen.width>screen.height;
+ H.classList.toggle('pl',coarse&&sw<=500&&land);H.classList.toggle('tab',coarse&&sw>500)}
+devClass();addEventListener('orientationchange',()=>setTimeout(()=>{devClass();size();fitClues()},200));
+const MOBQ={get matches(){const c=document.documentElement.classList;return innerWidth<=600||c.contains('pl')||c.contains('tab')}};
 function fitClues(){const mob=MOBQ.matches;document.querySelectorAll('.clues section').forEach(sec=>{const li=sec.querySelectorAll('li');sec.style.maxHeight=mob&&li.length>7?(li[7].offsetTop+2)+'px':''})}
-addEventListener('resize',()=>{clearTimeout(fitClues.t);fitClues.t=setTimeout(fitClues,150)});
+addEventListener('resize',()=>{clearTimeout(fitClues.t);fitClues.t=setTimeout(()=>{devClass();fitClues()},150)});
+// visina okvira pitanja ovisi o fontu: izračunaj ponovno kad se fontovi učitaju
+if(document.fonts){document.fonts.ready.then(fitClues);document.fonts.addEventListener&&document.fonts.addEventListener('loadingdone',fitClues)}
+// kad se otvori tipkovnica, pomakni stranicu tako da se vidi odabrano polje
+if(window.visualViewport)visualViewport.addEventListener('resize',()=>{clearTimeout(devClass.t);devClass.t=setTimeout(()=>{if(!P||!el[cur.r]||!el[cur.r][cur.c])return;const r=el[cur.r][cur.c].getBoundingClientRect(),vv=visualViewport;if(r.top<0||r.bottom>vv.height)el[cur.r][cur.c].scrollIntoView({block:'center',inline:'nearest'})},120)});
 const wordAt=(r,c,d)=>P.words.find(w=>w.d==d&&w.cells.some(([a,b])=>a==r&&b==c));
 const save=()=>{const done=P.words.every(w=>w.cells.every(([r,c])=>val[r][c]==sol[r][c]));const was=(LS.get('kriz3-p-'+P.id)||{}).done;LS.set('kriz3-p-'+P.id,{v:val,r:rev,done});if(done!=!!was)segs()};
 function paint(){
