@@ -259,7 +259,7 @@ function clueIntoView(li){const box=li.closest('section');if(!box)return;const h
 function esc(s){return String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[m])}
 function size(){if(!P)return;const av=wrap.clientWidth-4;let cs=Math.max(26,Math.min(42,Math.floor(av/P.w)));
  if(document.documentElement.classList.contains('pl'))cs=Math.max(26,Math.min(cs,Math.floor((Math.min(screen.width,screen.height)-130)/P.h)));wrap.style.setProperty('--cs',cs+'px')}
-const ro=new ResizeObserver(size);ro.observe(wrap);
+const ro=new ResizeObserver(()=>{size();clearTimeout(ro.t);ro.t=setTimeout(fitClues,80)});ro.observe(wrap);
 // na mobitelu okvir pitanja visok je točno 7 pitanja (pitanja mogu biti u više redaka)
 // vrsta uređaja prema veličini zaslona (ne prozora): otvorena tipkovnica ne smije promijeniti raspored
 function devClass(){const H=document.documentElement,sw=Math.min(screen.width,screen.height),coarse=matchMedia('(pointer:coarse)').matches,
@@ -267,7 +267,17 @@ function devClass(){const H=document.documentElement,sw=Math.min(screen.width,sc
  H.classList.toggle('pl',coarse&&sw<=500&&land);H.classList.toggle('tab',coarse&&sw>500)}
 devClass();addEventListener('orientationchange',()=>setTimeout(()=>{devClass();size();fitClues()},200));
 const MOBQ={get matches(){const c=document.documentElement.classList;return innerWidth<=600||c.contains('pl')||c.contains('tab')}};
-function fitClues(){const mob=MOBQ.matches;document.querySelectorAll('.clues section').forEach(sec=>{const li=sec.querySelectorAll('li');sec.style.maxHeight=mob&&li.length>7?(li[7].offsetTop+2)+'px':''})}
+function fitClues(){const C=document.querySelector('.clues'),secs=[...C.querySelectorAll('section')];
+ C.style.marginTop='';C.style.height='';secs.forEach(x=>{x.style.height='';x.style.maxHeight=''});
+ const wr=wrap.getBoundingClientRect(),cr=C.getBoundingClientRect();
+ // pitanja stoje desno od mreže: poravnaj vrh i dno okvira pitanja s okvirom križaljke
+ if(P&&cr.left>=wr.right-1){C.style.marginTop=Math.max(0,Math.round(wr.top-cr.top))+'px';C.style.height='auto';
+  const top=C.getBoundingClientRect().top,total=Math.round(wr.bottom-top),r0=secs[0].getBoundingClientRect(),r1=secs[1].getBoundingClientRect();
+  if(Math.abs(r0.top-r1.top)<2)secs.forEach(x=>x.style.height=total+'px');
+  else{const gap=Math.max(0,r1.top-r0.bottom),h=Math.floor((total-gap)/2);secs.forEach(x=>x.style.height=h+'px')}
+  return}
+ // inače (pitanja ispod mreže) na mobitelu i tabletu okvir ima 7 pitanja
+ const mob=MOBQ.matches;secs.forEach(sec=>{const li=sec.querySelectorAll('li');sec.style.maxHeight=mob&&li.length>7?(li[7].offsetTop+2)+'px':''})}
 addEventListener('resize',()=>{clearTimeout(fitClues.t);fitClues.t=setTimeout(()=>{devClass();fitClues()},150)});
 // visina okvira pitanja ovisi o fontu: izračunaj ponovno kad se fontovi učitaju
 if(document.fonts){document.fonts.ready.then(fitClues);document.fonts.addEventListener&&document.fonts.addEventListener('loadingdone',fitClues)}
