@@ -175,11 +175,11 @@ li{font-size:15.5px}
  .pfoot{margin-top:3mm;font-size:7.5pt;color:#444;text-align:right}
 }
 </style></head><body>
-<header><h1>Križaljke</h1><p>Klasične križaljke s općim pojmovima i pojmovima iz jednog do tri odabrana područja. Nove križaljke stižu svake noći.</p></header>
+<header><h1>Križaljke</h1><p>Klasične križaljke s općim pojmovima i pojmovima iz jedne do tri odabrane teme. Nove križaljke stižu svake noći.</p></header>
 <div class="pick"><div class="in">
  <div class="grp"><b>Težina</b><div class="seg" id="sd"></div></div>
  <div class="grp"><b>Veličina</b><div class="seg" id="ss"></div></div>
- <div class="grp full"><b>Područja (jedno do tri)</b><div class="seg" id="st"></div></div>
+ <div class="grp full"><b>Teme (jedna do tri)</b><div class="seg" id="st"></div></div>
  <div class="verrow"><div class="grp"><b>Križaljka</b><div class="seg" id="sv"></div></div><div class="note" id="vnote"></div></div>
 </div></div>
 <main>
@@ -241,7 +241,7 @@ $('ss').onclick=e=>{const b=e.target.closest('button');if(b){sel.s=b.dataset.k;s
 // do tri područja; slova se drže u redoslijedu popisa TH (tako se zovu i datoteke)
 $('st').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;let t=sel.t;
  if(t.includes(k)){if(t.length==1)return;t=t.replace(k,'')}
- else{if(t.length>=3){$('vnote').textContent='Najviše tri područja. Prvo isključi jedno od odabranih.';return}t+=k}
+ else{if(t.length>=3){$('vnote').textContent='Najviše tri teme. Prvo isključi jednu od odabranih.';return}t+=k}
  sel.t=TH.map(x=>x[0]).filter(c=>t.includes(c)).join('');sel.v=0;change()};
 $('sv').onclick=e=>{const b=e.target.closest('button');if(b){sel.v=+b.dataset.k;change()}};
 function change(){segs();load()}

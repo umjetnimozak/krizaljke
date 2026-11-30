@@ -1,6 +1,6 @@
 # Križaljke
 
-Stranica za rješavanje klasičnih (gustih, „američkih”) križaljki na hrvatskom: simetrične mreže s malo crnih polja, tri težine (lagana, srednja, teška) i tri veličine (mala 11 × 11, srednja 13 × 13, velika 15 × 15). Bira se jedno do tri područja (opća kultura, filmska kultura, rock&roll, povijest, astronomija, automoto, kozmetika): pojmovi su uglavnom opći, a pojmovi iz odabranih područja dolaze kao „začin”. Za svaku od 567 kombinacija (3 težine × 3 veličine × 63 skupa područja) postoje zasebne križaljke.
+Stranica za rješavanje klasičnih (gustih, „američkih”) križaljki na hrvatskom: simetrične mreže s malo crnih polja, tri težine (lagana, srednja, teška) i tri veličine (mala 11 × 11, srednja 13 × 13, velika 15 × 15). Bira se jedna do tri teme (opća kultura, filmska kultura, rock&roll, povijest, astronomija, automoto, kozmetika): pojmovi su uglavnom opći, a pojmovi iz odabranih tema dolaze kao „začin”. Za svaku od 567 kombinacija (3 težine × 3 veličine × 63 skupa tema) postoje zasebne križaljke.
 
 Nove križaljke slaže GitHub Actions svake noći (oko 3:17 po našem vremenu) u 9 usporednih poslova (težina × veličina), po 5 novih u svakom, za kombinacije koje ih imaju najmanje. Ručno se pokreće pod **Actions → Nove križaljke → Run workflow** (može se zadati broj, vrijeme i najmanji broj po kombinaciji).
 
