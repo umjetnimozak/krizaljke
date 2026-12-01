@@ -1,0 +1,190 @@
+MATADOR|Borac s plaštem u areni|Glavni toreador koji zadaje udarac
+DINAMIT|Nobelov eksploziv|Štapin za rudare
+BATAK|Pileći donji dio noge|Dio piletine za roštilj
+ALADIN|Mladić s čarobnom svjetiljkom|Junak „Tisuću i jedne noći” s duhom
+KOŠ|Koš za smeće|Pogodak u košarci
+UMALO|Zamalo|Za dlaku
+INAČE|U suprotnom|Uostalom
+NOVINAR|Reporter|Pisac vijesti
+TIRANIN|Silnik|Despot
+RADAR|Sustav za otkrivanje aviona|Policijski mjerač brzine
+ARENA|Amfiteatar|Pulska znamenitost
+UPALA|Inflamacija|Upaljeno grlo ima ...u
+PAG|Otok soli i čipke|Otok paške janjetine
+NARAV|Karakter|Ćud
+KADA|Posuda u kupaonici|Kad (dulji oblik)
+DOTAD|Do onda|Sve do tog trenutka
+TENOR|Glas Pavarottija|Najviši muški glas
+MOTIV|Razlog zločina|Tema slike
+ALARM|Sirena za uzbunu|Lažna uzbuna
+EMIR|Vladar emirata|Arapski knez
+ALAH|Bog muslimana|Ime Boga na arapskom
+VATIKAN|Papina država|Država unutar Rima
+OSIP|Ospice ga izazivaju|Crvenilo kože
+APARAT|Uređaj|Fotoaparat (kraće)
+DORUČAK|Jutarnji obrok|„... kod Tiffanyja”
+OPERA|Glazbena drama|„Aida” je jedna od njih
+DINAR|Novac Srbije|Valuta s Teslom na novčanici
+ČAJ|Zeleni ili crni|Napitak u pet sati
+LANE|Srnino mladunče|Bambi je bio jedno
+SRP|Žetveno oruđe|... i čekić
+FER|Pravedan|Korektan, sportski
+UTORAK|Drugi dan tjedna|Dan posvećen Marsu
+UGODA|Udobnost|Komfor
+NADA|Pouzdanje|Posljednja umire
+SATELIT|Mjesec je jedan od njih|Sputnjik
+TONIK|Piće uz gin|Gazirani napitak s kininom
+LAKAT|Zglob ruke|Mjera za dužinu (staro)
+OMOTATI|Zamotati|Uviti u papir
+ROKER|Ljubitelj rocka|Pripadnik subkulture kožnih jakni
+ZATO|Stoga|Odgovor na „zašto?”
+KOMAD|Dio|Kazališno djelo
+OCAT|Kiselina za salatu|Vinski ili jabučni ...
+OKIDAČ|Spušta ga strijelac|Ono što pokrene lanac događaja
+PARA|Vodena para|Sitni novac (regionalno)
+BAKA|Nona|Majčina majka
+NAPAMET|Bez papira|Učiti pjesmu ...
+NEKAD|Nekoć|Davno, jednom
+IGOR|Muško ime|Stravinski
+ULOGA|Lik u filmu|Zadaća u nekom poslu
+ARAPIN|Beduin je jedan|Stanovnik Arabije
+BEČ|Grad valcera|Grad Straussa i Freuda
+BITI|Postojati|„... ili ne ...”
+RITAM|Takt|Otkucaji srca imaju ga
+NOTA|Glazbeni znak|Diplomatski dopis
+NATO|Sjevernoatlantski savez|Savez iz 1949.
+ORAO|Kralj ptica|Ptica sa zastave Albanije
+OSAM|Osmica|Broj krakova hobotnice
+KANU|Indijanski čamac|Olimpijska disciplina na mirnoj vodi
+VOLAN|Upravljač|Ukrasni nabor na haljini
+EMIL|Muško ime|„... i detektivi”
+UKOR|Opomena|Prijekor
+PONOSIT|Uznosit|Pun samopoštovanja
+PONEKAD|Katkad|Pokatkad
+URIN|Mokraća|Tjelesna tekućina iz bubrega
+DIVAN|Krasan|Otoman, kauč
+METAK|Zrno|Tane
+KINO|Bioskop|Mjesto kokica i platna
+RAME|Dio tijela kod vrata|Ono na što se nasloni glava
+DOMINIK|Muško ime|Sveti ..., utemeljitelj dominikanaca
+ŽIR|Hrastov plod|Svinjska hrana iz šume
+NOKAT|Ima ga na prstu|Lakira se na manikuri
+NALOG|Naredba|Sudski ...
+ISTI|Jednak|Identičan
+NAZAD|Natrag|Unatrag
+ŽAO|Oprosti|Izraz kajanja
+UNOS|Upis|Upisivanje podataka
+OBORITI|Srušiti|Postaviti novi najbolji rezultat (... rekord)
+OPET|Ponovo|Iznova
+UMAK|Saft|Preljev za tjesteninu
+STOKA|Blago u štali|Goveda i ovce
+LOKAL|Kafić|Prostor za ugostitelje
+IMOVINA|Imetak|Pokretna i nepokretna ...
+AKORD|Suzvučje|Rad na ... (po komadu)
+SIROV|Nekuhan|Neobrađen
+OPAK|Zloban|Zao
+MUŽ|Suprug|Bračni drug
+VRATA|Ulaz|Prolaz u zidu kuće
+IMENIK|Popis brojeva|Školski dnevnik učenika
+ODIJELO|Sako i hlače|Kostim
+MOTOR|Pogon vozila|Motocikl (kraće)
+ROBA|Proizvodi|Odjeća (razgovorno)
+LASER|Svjetlosni snop|Optičko pojačalo svjetla
+BAKAR|Crveni metal|Cu
+OSUDA|Presuda|Prijekor
+GAGARIN|Prvi kozmonaut|Jurij iz Vostoka 1
+KARATE|Japanska borilačka vještina|Put prazne ruke
+TERET|Breme|Tovar
+LASO|Kaubojsko uže|Omča za lov konja
+RUŽ|Boja za usne|Kozmetika za usne
+AUTO|Automobil|Kola (razgovorno)
+MANA|Nedostatak|Biblijska hrana s neba
+SUKOB|Okršaj|Konflikt
+TETA|Očeva sestra|Odgojiteljica u vrtiću
+UHITITI|Privesti|Staviti lisice
+OSOBINA|Svojstvo|Karakterna crta
+ULOV|Plijen|Riba u mreži
+VIKA|Galama|Dreka
+GORAK|Kao pelin|Okus kave bez šećera
+RIVAL|Takmac|Konkurent
+RASA|Vrsta psa|Pedigre ga određuje
+PERO|Nalivpero|Ptičje ...
+RUDAR|Kopač ugljena|Labinski ...
+STAZA|Puteljak|Atletska ...
+OBUKA|Trening|Osposobljavanje
+OPIS|Prikaz|Deskripcija
+TISAK|Novine|Sedma sila
+VEO|Mladenkin pokrivač|Koprena
+GRK|Atenjanin|Helen
+OZON|Plinoviti štit Zemlje|Troatomni kisik
+KOLA|Automobil|Velika i Mala ... na nebu
+PIRAT|Gusar|Ilegalni preuzimač filmova
+PONI|Mali konj|Shetlandski ...
+TRIK|Varka|Mađioničarski potez
+STAR|Ostarjeli|Antikni
+FEN|Sušilo za kosu|Topli alpski vjetar
+UNUK|Djetetov sin|Potomak druge generacije
+URAN|Planet; i element|Planet nagnut na bok
+ORTAK|Partner|Suradnik u zločinu
+PIVO|Pjenušavo piće|Lager ili ale
+PENAL|Jedanaesterac|Kazneni udarac
+PITA|Burek|Jabučna ...
+METAR|Sto centimetara|Mjera iz Pariza
+BANANA|Žuto voće|Voće majmuna
+RIMA|Slik|Srok
+KAVA|Espresso|Turska ...
+REPA|Šećerna ...|Cikla
+ŠUT|Udarac na gol|Nogometni udarac
+MORE|Jadran|Pučina
+SUH|Bez vlage|Nevlažan
+IRONIJA|Podsmijeh|Sudbinska ...
+SAKO|Gornji dio odijela|Jakna
+VISOK|Golem|Dug uvis
+OVAN|Ožujski znak|Mužjak ovce
+LIMIT|Granica|Ograničenje brzine
+VETERAN|Iskusan borac|Branitelj
+EPOHA|Era|Razdoblje
+RIBA|Stanovnik mora|Znak horoskopa (jednina)
+ŽIG|Pečat|Poštanski otisak
+LOPATA|Alat za kopanje|Grabilica
+DOKAZ|Svjedočanstvo|Corpus delicti
+KISIK|Plin za disanje|O
+ROLA|Svitak|Valjak papira
+VETO|Zabrana|Pravo stalne članice Vijeća sigurnosti
+KIVI|Novozelandska ptica|Dlakavo voće
+SLIKA|Fotografija|Ulje na platnu
+POPIS|Spisak|Cenzus
+OMEGA|Posljednje slovo|Alfa i ...
+OAZA|Zelena točka u pustinji|Utočište
+SOLO|Sam|Samostalna dionica
+ESEJ|Rasprava|Školski ogled
+TUŠ|Kupaonski mlaz|Crna tinta
+UZAK|Tijesan|Skučen
+SUTON|Sumrak|Zalazak
+SOVA|Noćna ptica|Ptica mudrosti
+KOLO|Ples|Krug kotača
+SALAMA|Narezak|Zimska ... iz Pečuha
+KAJAK|Uski čamac|Sportski čamac s dvostranim veslom
+KUTAK|Kut|Skrovito mjesto
+BRZ|Hitar|Žustar
+PAPA|Rimski biskup|Sveti otac
+TALOG|Ostatak na dnu|Sediment
+ISUS|Nazaretski učitelj|Sin Josipa i Marije
+MIŠ|Glodavac|Uređaj uz računalo
+PEH|Nesreća|Baksuz
+ŠAH|Igra na 64 polja|Perzijski vladar
+LIRA|Glazbalo|Bivši novac Italije
+GRB|Amblem|Šahovnica je jedan
+BEŽ|Svijetlosmeđa|Boja pijeska
+BOGAT|Imućan|Krez
+DAMA|Gospođa|Kraljica u šahu
+TMINA|Mrak|Tama
+RODA|Ptica s krova|Donosi bebe u pričama
+ZAMAH|Polet|Elan
+RIBAR|Onaj koji lovi ribu|Santiago iz „Starca i mora”
+JEŽ|Bodljikava životinja|Životinja koja se smota u kuglu
+ULJE|Maslinovo ...|Nafta (razgovorno)
+JUG|Strana svijeta|Ispod ekvatora
+SABOR|Parlament|Zastupnički dom
+ITALIJA|Čizma|Država s Rimom
+LAVA|Užarena stijena|Vulkanska izljevina

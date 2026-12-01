@@ -4,6 +4,8 @@ const fs=require('fs'),path=require('path');
 const G2=require('./gen2.js'),G=require('../stranica/gen.js'),{BLOCK}=require('./words.js');
 const SIZES={mala:{N:11,ratio:0.2,maxRun:8},srednja:{N:13,ratio:0.22,maxRun:7},velika:{N:15,ratio:0.24,maxRun:7}};
 const DIFF={opca:{lv:'LS'},teska:{lv:'LST'},strucna:{lv:'LST'}};
+// prednost riječima prema težini križaljke (dodaje se na log10 čestotnosti)
+const BONUS={opca:{S:-1},teska:{S:1.2,T:0.8},strucna:{S:1.5,T:2}};
 const THEMES=['o','f','r','p','a','m','k'];
 const DATA=path.join(__dirname,'../stranica/data');
 
@@ -33,7 +35,8 @@ const readCombo=(d,s,t)=>fs.existsSync(file(d,s,t))?JSON.parse(fs.readFileSync(f
 function make({d,s,t,seed,limit=240000,general,recent=new Set()}){
   const D=DIFF[d],S=SIZES[s];
   const th=themeWords(t,d),keys=new Set(th.map(x=>x.key));
-  const words=general.filter(w=>!keys.has(w.a)&&D.lv.includes(w.lv)).map(w=>({a:w.a,t:G.tok(w.a),key:w.a,q:w.q,score:Math.log10(w.f)-(recent.has(w.a)?2:0)}));
+  const {clue}=require('./approved.js'),B=BONUS[d];
+  const words=general.filter(w=>!keys.has(w.a)&&D.lv.includes(w.lv)).map(w=>({a:w.a,t:G.tok(w.a),key:w.a,q:clue(w,d),score:Math.log10(w.f)+(B[w.lv]||0)+(w.qs&&d!='opca'?0.7:0)-(recent.has(w.a)?2:0)}));
   const rr=G2.rng(seed),idx=G2.buildIndex([...th,...words]),t0=Date.now();let res=null;
   while(!res&&Date.now()-t0<limit){const B=G2.pattern(S.N,S.ratio,S.maxRun,rr,3);if(!B)continue;res=G2.fill(B,S.N,idx,{noise:3,branch:30,nodeLimit:2000,lenPow:2},rr);if(res)res.B=B}
   if(!res)return null;

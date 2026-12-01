@@ -225,7 +225,7 @@ const cache={};let P=null,sol,val,rev,el,order,cur;
 // klasične križaljke: data/{težina}-{veličina}-{područje}.json, popis {id,v,datum,w,h,words}
 const fkey=()=>`${sel.d}-${sel.s}-${sel.t}`;
 const list=()=>cache[fkey()]||[];
-const isDone=p=>(LS.get('kriz3-p-'+p.id)||{}).done;
+const isDone=p=>(LS.get('kriz4-p-'+p.id)||{}).done;
 function segs(){
  $('sd').innerHTML=DIFF.map(([k,n])=>`<button data-k="${k}" aria-pressed="${sel.d==k}">${n}</button>`).join('');
  $('ss').innerHTML=SIZE.map(([k,n,h])=>`<button data-k="${k}" aria-pressed="${sel.s==k}">${n}</button>`).join('');
@@ -261,7 +261,7 @@ function start(p){
  const H=P.h,W=P.w;
  sol=Array.from({length:H},()=>Array(W).fill(null));const num={};
  P.words.forEach(w=>{w.cells=[];w.t=KrizGen.tok(w.a);for(let i=0;i<w.t.length;i++){const r=w.r+(w.d=='D'?i:0),c=w.c+(w.d=='A'?i:0);sol[r][c]=w.t[i];w.cells.push([r,c])}num[w.r*1000+w.c]=w.n});
- const st=LS.get('kriz3-p-'+P.id)||{};
+ const st=LS.get('kriz4-p-'+P.id)||{};
  val=st.v&&st.v.length==H?st.v:Array.from({length:H},()=>Array(W).fill(''));rev=st.r||{};
  let html='';for(let r=0;r<H;r++)for(let c=0;c<W;c++)html+=sol[r][c]?`<div class="c" data-r="${r}" data-c="${c}">${num[r*1000+c]?`<sup>${num[r*1000+c]}</sup>`:''}<i></i></div>`:'<div class="c x"></div>';
  g.style.gridTemplateColumns=`repeat(${W},var(--cs))`;g.innerHTML=html;el=[];
@@ -304,7 +304,7 @@ if(document.fonts){document.fonts.ready.then(fitClues);document.fonts.addEventLi
 // kad se otvori tipkovnica, pomakni stranicu tako da se vidi odabrano polje
 if(window.visualViewport)visualViewport.addEventListener('resize',()=>{clearTimeout(devClass.t);devClass.t=setTimeout(()=>{if(!P||!el[cur.r]||!el[cur.r][cur.c])return;const r=el[cur.r][cur.c].getBoundingClientRect(),vv=visualViewport;if(r.top<0||r.bottom>vv.height)el[cur.r][cur.c].scrollIntoView({block:'center',inline:'nearest'})},120)});
 const wordAt=(r,c,d)=>P.words.find(w=>w.d==d&&w.cells.some(([a,b])=>a==r&&b==c));
-const save=()=>{const done=P.words.every(w=>w.cells.every(([r,c])=>val[r][c]==sol[r][c]));const was=(LS.get('kriz3-p-'+P.id)||{}).done;LS.set('kriz3-p-'+P.id,{v:val,r:rev,done});if(done!=!!was)segs()};
+const save=()=>{const done=P.words.every(w=>w.cells.every(([r,c])=>val[r][c]==sol[r][c]));const was=(LS.get('kriz4-p-'+P.id)||{}).done;LS.set('kriz4-p-'+P.id,{v:val,r:rev,done});if(done!=!!was)segs()};
 function paint(){
  const w=wordAt(cur.r,cur.c,cur.d);
  for(let r=0;r<P.h;r++)for(let c=0;c<P.w;c++){const d=el[r]&&el[r][c];if(!d)continue;d.lastChild.textContent=val[r][c];d.classList.toggle('dg',val[r][c].length>1);d.classList.remove('hw','hc');d.classList.toggle('rev',!!rev[r+','+c])}

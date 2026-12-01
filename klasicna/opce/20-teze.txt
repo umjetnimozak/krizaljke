@@ -1,0 +1,946 @@
+# Teže riječi (S srednja, T teška), prosinac 2026.
+OSNIVAČ|Utemeljitelj tvrtke ili udruge|S
+BUKET|Kita cvijeća; i miris vina|S
+TUCET|Dvanaest komada|S
+BRZOJAV|Telegram|S
+DIVLJAK|Neciviliziran čovjek|S
+TVRĐAVA|Utvrda, kula s bedemima|S
+MANEVAR|Vojna vježba; i spretan potez|S
+RODEO|Natjecanje kauboja u jahanju bikova|S
+BARON|Plemićka titula ispod grofa|S
+NAZNAKA|Nagovještaj, mig|S
+UTVRDA|Tvrđava|S
+BREME|Teret koji se nosi|S
+KLOPKA|Zamka|S
+REŽIM|Način vladanja; i način prehrane|S
+NAGODBA|Sporazum dviju strana|S
+NEŽENJA|Neoženjen muškarac|S
+OLTAR|Žrtvenik u crkvi|S
+SKRBNIK|Zakonski zastupnik maloljetnika|S
+DANAK|Porez koji pokoreni plaćaju osvajaču|S
+FITILJ|Stijenj svijeće|S
+LOSOS|Riba koja pliva uzvodno na mrijest|S
+ODSJEK|Dio fakulteta ili ustanove|S
+FLASTER|Ljepljivi zavoj|S
+POLUGA|Šipka za podizanje tereta|S
+ODOZDO|Iz donjeg smjera|S
+POTHVAT|Poduhvat|S
+UZDAH|Glasan izdisaj tuge ili olakšanja|S
+NITKOV|Podlac, gad|S
+POKRIĆE|Jamstvo za novac ili tvrdnju|S
+DIMNJAK|Odvod dima s krova|S
+MASKOTA|Lik koji donosi sreću ekipi|S
+SUDOPER|Kuhinjski umivaonik za posuđe|S
+KONOP|Uže|S
+NAKNADA|Odšteta, nadoknada|S
+OMJER|Razmjer dviju veličina|S
+OTKUP|Kupnja od proizvođača; i plaćanje za oslobođenje|S
+PULOVER|Vuneni džemper|S
+KARIKA|Kolut lanca|S
+FETUS|Plod u maternici|T
+ČAHURA|Ljuska metka; i kokon kukca|S
+ODVIJAČ|Šrafciger|S
+POČINAK|Vječni odmor, smrt|T
+KRINKA|Maska|S
+MRVICA|Sitan komadić kruha|S
+SJEKIRA|Alat drvosječe|S
+UGRUŠAK|Zgrušana krv|S
+RASPON|Razmak između krajnjih točaka|S
+BANDIT|Razbojnik|S
+TRIJUMF|Velika pobjeda|S
+GAMAD|Štetni kukci i glodavci|S
+PRTLJAG|Kovčezi putnika|S
+POTILJAK|Zatiljak|T
+STUBA|Stepenica|S
+SVITAK|Smotani pergament|T
+AKVARIJ|Staklena posuda za ribice|S
+MAĆEHA|Očeva nova žena|S
+ASPEKT|Gledište, vidik|S
+IMPULS|Poticaj, poriv|S
+KOMITET|Odbor|S
+SVAGDA|Uvijek (staro)|T
+RUKAV|Dio odjeće za ruku|S
+PIJUN|Najslabija šahovska figura|S
+ŠIBICA|Drvce za paljenje vatre|S
+PERIKA|Vlasulja|S
+IZLIKA|Isprika, opravdanje|S
+LETAK|Reklamni papir|S
+PASTUH|Muški konj za rasplod|S
+UZDUŽ|Duž, po duljini|S
+TINTA|Boja za nalivpero|S
+ZAKLADA|Fond za stipendije|S
+LADICA|Pretinac ormara|S
+KLIŠEJ|Otrcana fraza|S
+POUKA|Naučena lekcija iz priče|S
+POŠAST|Kuga, nevolja|T
+UHODA|Špijun|S
+RAZARAČ|Brzi ratni brod|S
+ZABORAV|Gubitak sjećanja|S
+BOGALJ|Osoba s tjelesnim nedostatkom (pogrdno, staro)|T
+ŠLJAM|Ološ, otpad|T
+BLAGDAN|Svetkovina|S
+DJEVAC|Mladić (pjesnički)|T
+JEDRO|Platno koje pokreće brod|S
+OSLONAC|Potpora|S
+REKET|Palica za tenis|S
+PUTANJA|Staza kretanja tijela|S
+STANKA|Pauza|S
+KORPUS|Tijelo; i zbirka tekstova|T
+STAŽIST|Pripravnik|S
+HONORAR|Plaća za ugovoreni posao|S
+ZBIRKA|Kolekcija|S
+SUKNJA|Ženski odjevni predmet od struka|S
+DAPAČE|Štoviše|S
+ŠKRIPA|Cviljenje vrata|S
+CIJANID|Brzi otrov s mirisom badema|T
+KRATER|Ždrijelo vulkana|S
+MUSTRA|Uzorak|S
+KOŠMAR|Ružan san|S
+VILENJAK|Biće iz bajke, vilinski čovječuljak|S
+AKCENT|Naglasak|S
+CISTA|Šupljina ispunjena tekućinom u tkivu|T
+PLADANJ|Poslužavnik|S
+TVRDNJA|Izjava koja se smatra istinitom|S
+LEOPARD|Pjegava velika mačka|S
+STALAK|Postolje|S
+KROJAČ|Majstor koji šije odjeću|S
+RANAC|Ruksak|S
+SAMURAJ|Japanski ratnik|S
+KOŠNICA|Pčelinja kućica|S
+SUZAVAC|Plin koji izaziva suze|S
+OTVARAČ|Alat za otvaranje limenki|S
+PROPUST|Greška zbog nepažnje|S
+RASIZAM|Rasna diskriminacija|S
+OPIJUM|Opojna droga iz maka|T
+KRVOTOK|Optjecaj krvi|S
+ŽUPNIK|Svećenik u župi|S
+PISTA|Uzletište; i plesni podij|S
+CVRKUT|Pjev ptica|S
+ŠAMAR|Pljuska|S
+ŠUTNJA|Muk|S
+ZANAT|Obrt|S
+SULTAN|Osmanski vladar|S
+TUTNJAVA|Tutnjenje|S
+ŽUDNJA|Čežnja|S
+ODAJA|Soba u dvorcu|S
+ZASTOR|Zavjesa|S
+BAKLJA|Zublja|S
+MONOPOL|Isključivo pravo na tržištu|S
+RAZLAZ|Rastanak|T
+BRUTO|Ukupno, prije odbitaka|S
+OPKLADA|Klađenje|S
+SANJAR|Maštar|S
+PRELJUB|Nevjera u braku|S
+MAZGA|Križanac konja i magarca|S
+MUČENIK|Svetac koji je stradao za vjeru|S
+ZVONCE|Malo zvono|S
+PUPOLJAK|Neotvoreni cvijet|S
+ŠTEDNJAK|Peć za kuhanje|S
+KOJOT|Prerijski vuk|S
+KOTAO|Veliki lonac; i bojler centralnog grijanja|S
+UDOVAC|Muškarac kojem je umrla žena|S
+VODOVOD|Mreža cijevi s vodom|S
+NINDŽA|Japanski tajni ratnik|S
+PREPAD|Iznenadni napad|S
+ROBINJA|Žena u ropstvu|S
+PALEŽ|Podmetnuti požar|T
+SVADBA|Pir|S
+TABOR|Logor|S
+PONOR|Bezdan|S
+OSMICA|Broj osam; i oblik putanje|S
+KOMESAR|Povjerenik|S
+PUSTOŠ|Pusto, razoreno mjesto|S
+BATALJUN|Vojna postrojba od nekoliko satnija|S
+PIKADO|Bacanje strelica u metu|S
+ZAVIST|Jal|S
+LOKOT|Viseća brava|S
+OBRUČ|Krug od metala; i hula-hop|S
+SAMOĆA|Osama|S
+LEŽAJ|Krevet; i dio stroja|S
+RASKID|Prekid veze|S
+BRUCOŠ|Student prve godine|S
+PREČAC|Kraći put|S
+SJENKA|Mala sjena|S
+GAVRAN|Velika crna ptica|S
+UNUČE|Djetetovo dijete|S
+KOFEIN|Tvar koja razbuđuje, iz kave|S
+NADMOĆ|Premoć|S
+PEĆNICA|Dio štednjaka za pečenje|S
+DVOJNIK|Osoba koja izgleda isto kao druga|S
+MUDRAC|Pametan i iskusan starac|S
+PROGON|Proganjanje|S
+VALUTA|Novčana jedinica države|S
+PORTIR|Vratar u hotelu|S
+DABAR|Glodavac koji gradi brane|S
+NERVOZA|Živčanost|S
+PREZIR|Omalovažavanje|S
+STAVKA|Točka popisa ili računa|S
+ZAREZ|Interpunkcijski znak|S
+FARSA|Lakrdija, smiješna gluma|S
+BAČVA|Drvena posuda za vino|S
+POKROV|Pokrivač, plašt|T
+UGOĐAJ|Atmosfera|S
+ZAPREKA|Prepreka|S
+ŠILJAK|Oštar vrh|S
+JASMIN|Bijeli mirisni cvijet|S
+RAZGLAS|Zvučnici za obavijesti|S
+UDOVA|Žena kojoj je umro muž|S
+VESTA|Prsluk; i rimska božica ognjišta|S
+KAVALIR|Uglađen gospodin|S
+DEBATA|Rasprava|S
+ŠAČICA|Mala količina, pregršt|S
+GODIŠTE|Godina rođenja ili proizvodnje|S
+VAKUUM|Prostor bez zraka|S
+DEŠNJAK|Onaj koji piše desnom rukom|S
+BERBA|Branje grožđa|S
+BALANS|Ravnoteža|S
+KEJ|Uređena obala, pristanište (regionalno)|T
+SKLAD|Harmonija|S
+KUĆIŠTE|Oklop uređaja|S
+BURZA|Tržište dionica|S
+NOKAUT|Nokdaun do kraja borbe|S
+GROZOTA|Užas|S
+RONILAC|Onaj koji zaranja pod vodu|S
+DUŠNIK|Cijev kroz koju zrak ide u pluća|S
+NIOTKUD|Ni iz kojeg mjesta|S
+SNOŠAJ|Spolni odnos|T
+ZAVOD|Ustanova|S
+PELUD|Cvjetni prah|S
+REDAK|Red teksta|S
+NEKTAR|Slatki cvjetni sok|S
+SFERA|Kugla; područje djelovanja|S
+ZVIŽDUK|Oštar zvuk usnama|S
+BOJLER|Grijač vode|S
+MATURA|Završni ispit srednje škole|S
+ŽOHAR|Kuhinjski kukac|S
+RADIJUS|Polumjer|S
+PROCJEP|Pukotina|S
+PLJUSAK|Kratka jaka kiša|S
+TORZO|Trup kipa|T
+VRABAC|Mala smeđa ptica|S
+PARNICA|Sudski spor|S
+VRTULJAK|Ringišpil|S
+ODMAZDA|Osveta|S
+ROBIJAŠ|Kažnjenik|S
+FIJASKO|Potpuni neuspjeh|S
+GNJIDA|Jaje uši|T
+HRČAK|Glodavac s obraznim vrećicama|S
+HUNTA|Vojna vlada|T
+LITICA|Strma stijena|S
+PRODOR|Probijanje|S
+BUNDEVA|Tikva za Noć vještica|S
+MANTIL|Kaput, ogrtač|S
+PODVIG|Junačko djelo|S
+CVRČAK|Kukac koji cvrči ljeti|S
+HIPNOZA|Stanje nalik snu izazvano sugestijom|S
+ODSJAJ|Refleks svjetlosti|S
+SELIDBA|Preseljenje|S
+ISJEČAK|Izrezani dio|S
+BEDRO|Natkoljenica|S
+ODJEK|Jeka|S
+TAMNICA|Zatvor u podrumu|S
+PLUTO|Kora od koje se rade čepovi|S
+MONAH|Redovnik|S
+ŠLJAKA|Otpad pri taljenju|T
+PUNICA|Ženina majka|S
+KREKER|Tanki slani keks|S
+GREDA|Debela drvena ili čelična motka u gradnji|S
+KONJANIK|Jahač|S
+RIBNJAK|Umjetno jezero za uzgoj riba|S
+KORITO|Riječno dno; i posuda za hranu stoci|S
+NAGIB|Kosina|S
+ODAZIV|Broj onih koji su se odazvali|S
+ELIKSIR|Čarobni napitak|S
+ENIGMA|Zagonetka|S
+FOSIL|Okamina|S
+PROPUH|Struja zraka kroz prostoriju|S
+ŠILING|Bivši austrijski novac|T
+LIMENKA|Konzerva za piće|S
+MATRICA|Kalup; i tablica brojeva|S
+ŠLJUNAK|Sitno kamenje|S
+KANDŽA|Pandža|S
+NEPCE|Gornji dio usne šupljine|S
+JASTREB|Ptica grabljivica|S
+OTKUCAJ|Udarac srca|S
+ŠPINAT|Lisnato povrće bogato željezom|S
+LJUSKA|Kora jajeta|S
+SEANSA|Sastanak za prizivanje duhova|S
+POVORKA|Kolona ljudi|S
+VOKAL|Samoglasnik|S
+KOŠTAC|Uhvatiti se u ... (s nečim)|T
+OPOZIV|Povlačenje odluke ili ponude|S
+ROČIŠTE|Sudska rasprava|S
+ŠIPKA|Metalna motka|S
+TIFUS|Zarazna bolest koju prenose uši|T
+NAKLON|Pregib tijela u znak poštovanja|S
+ŠTRUCA|Kruh u obliku kalupa|S
+AMULET|Talisman|S
+OSTAVKA|Odstupanje s dužnosti|S
+KORIDOR|Hodnik|S
+KIČMA|Kralježnica|S
+POTOP|Biblijska poplava za Noe|S
+REJTING|Gledanost; i ocjena|S
+OBRAT|Preokret|S
+PRAMAC|Prednji dio broda|S
+SORTA|Vrsta biljke|S
+ULIZICA|Laskavac|S
+DEKOLTE|Izrez na haljini|S
+NASUMCE|Bez reda, nasumično|S
+PREGRŠT|Šaka puna nečega|S
+BARAKA|Montažna zgrada|S
+ČASAK|Trenutak|S
+ZAPEŠĆE|Dio ruke između šake i podlaktice|S
+PIROMAN|Onaj koji opsesivno pali vatre|S
+KLEVETA|Laž kojom se kalja nečiji ugled|S
+UGLJIK|Kemijski element C|S
+PUNOMOĆ|Ovlaštenje za zastupanje|S
+ENZIM|Biološki katalizator|T
+KIBORG|Pola čovjek, pola stroj|S
+POVODAC|Uzica za psa|S
+PRETEK|Višak|S
+ZATILJAK|Stražnji dio glave|S
+IZNUDA|Ucjena za novac|S
+KELVIN|Jedinica apsolutne temperature|S
+HORMON|Tvar koju luče žlijezde|S
+MANGA|Japanski strip|S
+SEKTA|Vjerska skupina odvojena od glavne crkve|S
+OMOTAČ|Ovojnica|S
+KLANAC|Uska planinska dolina|S
+PROGLAS|Javna objava|S
+MOLJAC|Kukac koji jede vunu|S
+NIJANSA|Ton boje|S
+RASCJEP|Raskol|S
+DŽOKEJ|Jahač na konjskim utrkama|S
+HRVAČ|Sportaš u hrvanju|S
+PRIVID|Iluzija|S
+PROMJER|Dijametar|S
+SVEKRVA|Muževa majka|S
+KATRAN|Smola od ugljena|T
+KRIŠKA|Odrezak kruha|S
+ĐUMBIR|Ljuti korijen za čaj i jela|S
+NAJLON|Sintetičko vlakno za čarape|S
+TANKER|Brod za prijevoz nafte|S
+UČENJAK|Znanstvenik, erudit|S
+RESURS|Izvor, zaliha sredstava|S
+SVIRKA|Glazbeni nastup|S
+GRIJAČ|Uređaj koji grije|S
+MATICA|Pčelinja kraljica; i dio vijka|S
+STAJA|Štala|S
+TRULEŽ|Gnjiljenje|S
+UPLATA|Plaćanje na račun|S
+ODGODA|Odgađanje|S
+PEJZAŽ|Krajolik na slici|S
+OPSADA|Okruženje grada vojskom|S
+RECITAL|Koncert jednog izvođača|T
+RIZNICA|Spremište blaga|S
+FRATAR|Redovnik franjevac|S
+JEGULJA|Zmijolika riba|S
+KLIKA|Zatvorena skupina koja se međusobno pomaže|S
+MALIŠAN|Dječačić|S
+ŠRAPNEL|Krhotina granate|T
+ŠTAGALJ|Sjenik, gospodarska zgrada (regionalno)|T
+ŽILET|Oštrica za brijanje|S
+DEPONIJ|Odlagalište otpada|S
+ŠEGRT|Naučnik kod majstora|S
+KALCIJ|Element u kostima|S
+PROTEZA|Umjetni ud ili zubi|S
+VALJAK|Cilindar; i alat za ličenje|S
+ŽIRAFA|Životinja najduljeg vrata|S
+MASNICA|Modrica|S
+REŽANJ|Odrezak, kriška; i dio pluća|T
+ZAMJERA|Prigovor|S
+BEDŽ|Značka|S
+FLIPER|Igraći automat s kuglicom|S
+HOSTESA|Domaćica na sajmu ili u avionu|S
+IMETAK|Imovina|S
+TREMA|Strah pred nastup|S
+DRŠKA|Ručka noža|S
+ŠURJAK|Ženin brat|S
+HARDVER|Fizički dijelovi računala|S
+METAN|Zemni plin, CH4|S
+OBNOVA|Rekonstrukcija|S
+RUČICA|Mala ruka; i kvaka|S
+ŠPRICA|Injekcija|S
+OPHODNJA|Patrola|S
+PRIČEST|Sakrament euharistije|S
+SINONIM|Riječ istog značenja|S
+KUPELJ|Kupka (staro)|T
+BILJEŠKA|Zapis, notica|S
+FOTELJA|Naslonjač|S
+RASPUST|Školski praznici|S
+BULEVAR|Široka gradska ulica|S
+GREŠNIK|Onaj tko griješi|S
+PODLAC|Nitkov|S
+ŠKRINJA|Sanduk|S
+KALEŽ|Pehar za misu|T
+PISAR|Službenik koji piše isprave|S
+BAKALAR|Sušena riba za Badnjak|S
+DRUID|Keltski svećenik|T
+ORAŠČIĆ|Mali orah; i junak Čajkovskijeva baleta|S
+UPORABA|Korištenje|S
+DVOGLED|Dalekozor za oba oka|S
+KORAL|Crveni morski ukras (staro ime)|T
+MANIRA|Način ponašanja|S
+PRIČUVA|Rezerva|S
+ŠTITNIK|Zaštitni dio opreme|S
+TARTAR|Umak; i sirovi biftek|T
+HIDRA|Mnogoglava zmija iz mita|S
+SALTO|Premet u zraku|S
+VEPAR|Mužjak divlje svinje|S
+KVARTET|Četvorka glazbenika|S
+SAMIT|Sastanak na vrhu|S
+MOKRAĆA|Urin|S
+OVLAST|Pravo na odlučivanje|S
+APOSTOL|Jedan od dvanaestorice učenika|S
+BARKA|Mali brod|S
+NASIP|Zemljani bedem uz rijeku|S
+VRUĆICA|Groznica|S
+BRŠLJAN|Penjačica na zidovima|S
+TREPTAJ|Trepnuće|S
+VEKTOR|Veličina sa smjerom|T
+OPSKRBA|Dobava, snabdijevanje|S
+SLAJD|Dijapozitiv|S
+GOBLIN|Zli patuljak iz bajki|S
+KVRGA|Izbočina|S
+PUDLICA|Ženka pudla|S
+RASKOŠ|Luksuz|S
+KOKPIT|Pilotska kabina|S
+PASTRVA|Riječna riba s točkicama|S
+PAŠNJAK|Livada za ispašu|S
+SLAVUJ|Ptica pjevica noću|S
+TUTOR|Mentor, skrbnik|S
+BAKSUZ|Nesreća, peh|S
+NAPLATA|Naplaćivanje|S
+SLAMKA|Cjevčica za piće|S
+TEMELJAC|Prvi kamen gradnje|T
+ŽENSKAR|Muškarac koji juri za ženama|S
+PARKET|Drveni pod|S
+SVRBEŽ|Svrab, škakljanje kože|S
+ASFALT|Crni kolnik|S
+GLISER|Brzi motorni čamac|S
+RAZDOR|Nesloga|S
+SOBAR|Hotelski radnik koji sprema sobe|S
+TAMJAN|Mirisna smola za kađenje|S
+KUSTOS|Čuvar muzejske zbirke|S
+LETAČ|Pilot (staro); i onaj koji leti|S
+MEĆAVA|Snježna oluja|S
+OVČAR|Pastirski pas|S
+PERAJA|Riblji udovi|S
+SMETLAR|Komunalni radnik koji odvozi smeće|S
+TEGLJAČ|Brod koji vuče druge|S
+INSEKT|Kukac|S
+KLUPKO|Namotana vuna|S
+KOLERA|Zarazna crijevna bolest|S
+SLENG|Žargon mladih|S
+ŠIPAK|Divlja ruža; i nar|S
+ZODIJAK|Krug znakova horoskopa|S
+ŽARGON|Govor neke skupine|S
+BIJEDA|Siromaštvo|S
+GELER|Krhotina metka|T
+ŠVERC|Krijumčarenje|S
+KOČIJAŠ|Vozač kočije|S
+KUNIĆ|Domaći zec|S
+LIGNJA|Glavonožac za pohanje|S
+PUTOKAZ|Smjerokaz|S
+FASADA|Pročelje|S
+OPOSUM|Američki tobolčar|T
+ŠARADA|Zagonetka glumom|S
+CELIBAT|Zavjet bezženstva|T
+STOLNJAK|Prekrivač za stol|S
+UDŽBENIK|Školska knjiga|S
+HOSTEL|Jeftini smještaj za mlade|S
+INDIGO|Tamnoplava boja|S
+MORMON|Pripadnik vjerske zajednice iz Utaha|T
+PSIHOZA|Teški duševni poremećaj|S
+ZAMORAC|Pokusna životinja|S
+KULISA|Pozornični dekor|S
+OPASAČ|Pojas|S
+SVEŽANJ|Hrpa ključeva na alci|S
+BAMBUS|Pandina hrana|S
+DOHODAK|Prihod|S
+GLAZURA|Šećerni preljev|S
+PROPIS|Pravilo, zakon|S
+LATEKS|Gumeni materijal|S
+LATICA|Listić cvijeta|S
+MURAL|Zidna slika|S
+UDICA|Ribarski kukac za mamac|S
+LUPEŽ|Lopov, varalica|S
+STEZNIK|Korzet|S
+ZLATNIK|Zlatna kovanica|S
+CIFRA|Brojka|S
+GAJDE|Puhačko glazbalo s mijehom|S
+POSVETA|Zapis u knjizi za nekoga|S
+SAMICA|Ćelija za samo jednog zatvorenika|S
+VAPAJ|Krik za pomoć|S
+PLESTI|Izrađivati pletivo|S
+GOLMAN|Vratar|S
+LJULJAČKA|Igračka na užadi u parku|S
+PREDIO|Kraj, područje|S
+SKELET|Kostur|S
+GUSTOĆA|Masa po volumenu|S
+IMPLANT|Usađeni umetak|S
+SEPARE|Odvojeni dio lokala|S
+ŠKAMP|Morski rakovi za buzaru|S
+ŽAMOR|Mrmor mnoštva|S
+GOLIJAT|Div kojeg je pobijedio David|S
+JAJAŠCE|Ženska spolna stanica|S
+KOVERTA|Omotnica|S
+OBRIS|Kontura|S
+SMARAGD|Zeleni dragi kamen|S
+BEZDAN|Ponor|S
+CINIK|Onaj koji ne vjeruje u dobrotu|S
+FLAUTA|Puhačko glazbalo|S
+KRIJES|Lomača na Ivanje|S
+NATRIJ|Element Na|S
+NITRAT|Sol dušične kiseline|T
+PRIMAT|Prvenstvo; i majmun|S
+KANIBAL|Ljudožder|S
+POKORA|Kajanje uz kaznu|S
+TROMBON|Limeno glazbalo s potezom|S
+CEPELIN|Zračni brod|S
+GAMBIT|Šahovsko otvaranje sa žrtvom pješaka|T
+KLISTIR|Ispiranje crijeva|T
+KOMODOR|Mornarički čin|T
+KONJUŠAR|Onaj koji čuva konje|S
+KUŠNJA|Napast|S
+REDOV|Vojnik najnižeg čina|S
+ŠALJIVAC|Šaljivdžija|S
+TURBAN|Omotač za glavu|S
+BROŠURA|Knjižica|S
+FOSFOR|Element P|S
+GALEB|Morska ptica|S
+OPLATA|Obloga|S
+TULJAN|Morski sisavac s perajama|S
+BARŠUN|Mekana tkanina s dlačicama|S
+VOĆNJAK|Nasad voćaka|S
+HORDA|Divlja gomila, četa|S
+PRASAC|Mlado prase|S
+BIDE|Kupaonska školjka za pranje|T
+GLAGOL|Vrsta riječi koja izriče radnju|S
+IZROD|Odrod|T
+RUBAC|Marama|S
+SILAZAK|Spuštanje|S
+URNEBES|Smijeh do suza|S
+GRUDA|Grumen; i snježna kugla|S
+JEDNJAK|Cijev od ždrijela do želuca|S
+KEPEC|Patuljak|T
+SERIJAL|Niz nastavaka|S
+SUVOZAČ|Onaj koji sjedi uz vozača|S
+TOKSIN|Otrov organskog porijekla|S
+ZASUN|Zasovnica na vratima|T
+ZJENICA|Crna točka u oku|S
+URLIK|Krik|S
+MANGUP|Nestaško|S
+PALMA|Tropsko drvo|S
+PAŠTETA|Namaz od jetrica|S
+SILOS|Spremnik za žito|S
+SKIPER|Zapovjednik jedrilice|S
+SLUTNJA|Predosjećaj|S
+SVIRAČ|Glazbenik|S
+VIZIR|Štitnik kacige|S
+AZBEST|Štetni građevni materijal|S
+LOKVA|Bara|S
+OKSID|Spoj s kisikom|S
+PANCIR|Oklop|S
+POSINAK|Pastorak|T
+REGRUT|Novak u vojsci|S
+RODICA|Rođakinja|S
+DORADA|Poboljšanje|S
+GROBAR|Kopa grobove|S
+JASLICE|Prikaz Isusova rođenja|S
+LIBIDO|Spolni nagon|T
+OBELISK|Kameni stup s vrhom|S
+SVEKAR|Muževljev otac|S
+ZAKRPA|Komad tkanine na rupi|S
+GOVEDO|Krava ili vol|S
+GRANIT|Tvrda stijena|S
+KOLEGIJ|Zbor nastavnika|T
+PUNAC|Ženin otac|S
+OČEVID|Policijski uviđaj|S
+FASCIKL|Omot za spise|S
+HARPUN|Koplje za lov na kitove|S
+HULIGAN|Nasilni navijač|S
+IMPERIJ|Carstvo|S
+MONARH|Kralj, vladar|S
+PRABAKA|Bakina majka|S
+VEZICA|Uzica za cipele|S
+VIDIK|Pogled u daljinu|S
+BARJAK|Zastava|S
+DŽOKER|Karta koja zamjenjuje svaku|S
+NAPALM|Zapaljivo oružje|T
+PURAN|Mužjak pure|S
+RAPORT|Izvještaj nadređenom|T
+ŠKRTICA|Škrtac|S
+CUNAMI|Golemi val nakon potresa|S
+MAMUT|Izumrli dlakavi slon|S
+ODSTREL|Lovna kvota|T
+STROJAR|Brodski mehaničar|S
+ZAČEĆE|Oplodnja|S
+ANAGRAM|Premetaljka slova|S
+KLICA|Mladica; i bacil|S
+KOZAK|Ruski konjanik|S
+STAVAK|Dio zakona ili skladbe|S
+AVANS|Predujam|S
+BONSAI|Japansko patuljasto drvo|S
+JELKA|Božićno drvce|S
+NEGATIV|Film s obrnutim tonovima|S
+RANČER|Vlasnik ranča|S
+TAJFUN|Tropska oluja|S
+TAJKUN|Bogataš sumnjiva bogatstva|S
+AUSPUH|Ispuh (razgovorno)|S
+KAŠMIR|Fina vuna; i himalajska regija|S
+SABLJA|Zakrivljeni mač|S
+UTOR|Žlijeb|S
+ZVEKET|Zveckanje|S
+BRAVAR|Majstor za brave|S
+SKLIZAK|Klizav|S
+ABECEDA|Azbuka|S
+BUJICA|Nagla voda|S
+ČIPKA|Paška ..., ukrasni ručni rad|S
+EUNUH|Uškopljeni čuvar harema|T
+GABLEC|Topli doručak (kajkavski)|T
+GREJP|Gorki citrus|S
+HERETIK|Krivovjerac|S
+KOLAŽ|Slika od izrezaka|S
+KOSAC|Onaj koji kosi travu|S
+KRČMA|Gostionica|S
+LAVEŽ|Lajanje|S
+ODRON|Pad kamenja|S
+OPRUGA|Pero, federi|S
+PAVILJON|Izložbena zgrada|S
+PRIMALJA|Babica|S
+ŠALTER|Blagajna u banci|S
+GALON|Mjera za tekućinu (oko 3,8 l)|S
+JUŽNJAK|Stanovnik juga|S
+LINČ|Ubojstvo bez suđenja|S
+BOKAL|Vrč|S
+FENJER|Svjetiljka|S
+MEGAFON|Pojačalo glasa|S
+PREVID|Previđanje, propust|S
+SEZAM|Sjemenke; i „Otvori se”|S
+ZANOS|Ushit|S
+CINIZAM|Podsmješljiv stav|S
+CVJEĆAR|Prodavač cvijeća|S
+ISKORAK|Korak naprijed|S
+KRIPTON|Plemeniti plin, Kr|T
+MOPED|Laki motocikl|S
+PREMAZ|Sloj boje|S
+PROBAVA|Razgradnja hrane|S
+FAŠIST|Pristaša fašizma|S
+HIDRANT|Vatrogasni priključak|S
+KAMENAC|Talog vapnenca|S
+ŽALAC|Osa ga zabode|S
+ŽARIŠTE|Fokus|S
+KANABIS|Indijska konoplja|S
+KORDON|Lanac policajaca|S
+BAGER|Rovokopač|S
+KVARTAL|Četvrt grada; i tromjesečje|S
+NUŽDA|Potreba|S
+PELIKAN|Ptica s vrećom ispod kljuna|S
+SKEPTIK|Sumnjičavac|S
+TELEPAT|Onaj koji čita misli|S
+OBIM|Opseg|S
+SOLARIJ|Umjetno sunčanje|S
+GROMADA|Golem kamen|S
+MINERAL|Ruda|S
+PRISEGA|Zakletva|S
+SLOGA|Jedinstvo|S
+STATUT|Temeljni akt udruge|S
+STEČAJ|Bankrot|S
+UKOP|Pogreb|S
+DEFICIT|Manjak|S
+KLOŠAR|Beskućnik|S
+RAŽANJ|Okretni štap za pečenje|S
+BUDIST|Sljedbenik Bude|S
+GRAFIT|Natpis na zidu; i olovo u olovci|S
+IZLOŽAK|Muzejski predmet|S
+KABARE|Zabavna predstava|S
+KICOŠ|Gizdavac|S
+MOZAIK|Slika od kamenčića|S
+NEBODER|Visoka zgrada|S
+REŠETKA|Mreža šipki|S
+TERASA|Natkrivena ploha uz kuću|S
+BALVAN|Debelo deblo|S
+DEFEKT|Kvar|S
+GEPARD|Najbrža kopnena životinja|S
+KORZET|Steznik|S
+MANTA|Velika raža|S
+PAPRAT|Biljka sjenovitih šuma|S
+PRESTIŽ|Ugled|S
+SAFIR|Plavi dragulj|S
+SEGMENT|Odsječak|S
+TUŽENIK|Optuženi u parnici|S
+VADIČEP|Otvarač za čepove|S
+BRONCA|Slitina bakra i kositra|S
+ČAJANKA|Druženje uz čaj|S
+LEDENJAK|Glečer|S
+LOVIŠTE|Područje lova|S
+PIVNICA|Pivski lokal|S
+HAIKU|Japanska pjesma od tri stiha|T
+KRPELJ|Nametnik koji prenosi boreliozu|S
+LETVA|Daska|S
+MAKETA|Model u malom|S
+POMAST|Mast za liječenje|T
+FILET|Odrezak ribe bez kostiju|S
+KAZALJKA|Strelica na satu|S
+KRMAČA|Ženka svinje|S
+PSIHA|Duša, duševnost|S
+ČIČAK|Biljka koja se hvata za odjeću|S
+IZOTOP|Inačica atoma s drukčijim brojem neutrona|T
+LISNICA|Novčanik|S
+PREGAČA|Kecelja|S
+SNJEŠKO|Snjegović (od milja)|S
+ZASTARA|Prestanak prava zbog proteka vremena|S
+DENDI|Kicoš|T
+GUBAVAC|Oboljeli od lepre|T
+NASLAGA|Sloj taloga|S
+ODLJEV|Lijevani predmet|T
+PISOAR|Muški zahod na zidu|S
+SKIJAŠ|Sportaš na snijegu|S
+UMETAK|Uložak|S
+ALJKAV|Neuredan|S
+BARBAR|Divljak|S
+BERMUDE|Kratke hlače do koljena|S
+LEGURA|Slitina|S
+REFORMA|Preinaka sustava|S
+SPRINT|Kratka utrka|S
+TALON|Neispisane karte na stolu|T
+ZLOĆA|Pakost|S
+KATANAC|Lokot|S
+KONDOR|Andski lešinar|S
+VITAK|Tanak, gibak|S
+BAHAT|Ohol|S
+DEBAKL|Težak poraz|S
+TEMPLAR|Vitez reda hramovnika|S
+ZELENKA|Zelena salata (regionalno)|T
+BLUD|Razvrat|T
+POVELJA|Svečana isprava|S
+PRIZVUK|Dodatni ton|S
+SAMBA|Brazilski ples|S
+ŠLJOKICA|Svjetlucavi ukras|S
+TIKVA|Bundeva; i glava (žargon)|S
+ZALEĐE|Pozadina|S
+DOJENČE|Beba|S
+PUKNUĆE|Pukotina|S
+TANE|Metak (staro)|T
+TRILER|Napeti film|S
+ZVONIK|Toranj sa zvonom|S
+BAREL|Mjera za naftu|S
+DEKRET|Ukaz|S
+GRADIVO|Nastavno štivo|S
+HARINGA|Sjevernomorska riba|S
+MAGMA|Rastaljena stijena pod zemljom|S
+NEMAN|Čudovište|T
+PRAŠUMA|Džungla|S
+REGAL|Polica za knjige|S
+RJEČIT|Govorljiv|S
+SLIVNIK|Odvod kišnice|S
+SPLET|Mreža, isprepletenost|S
+SREĆKA|Loz|S
+STONOGA|Životinja s mnogo nogu|S
+TEKA|Bilježnica|S
+UDISAJ|Udah|S
+HRID|Morska stijena|S
+LIJEVAK|Ljevkasta posuda|S
+OPASKA|Primjedba|S
+ZLOBA|Pakost|S
+BOSILJAK|Začin za pesto|S
+DVOJAC|Čamac za dvojicu|S
+GEJŠA|Japanska zabavljačica|S
+PANDŽA|Kandža|S
+PLATO|Visoravan|S
+RASTVOR|Otopina|S
+ŠTAKA|Pomagalo za hodanje|S
+VIDRA|Riječna zvijer koja lovi ribu|S
+BRVNARA|Kuća od debala|S
+ESTRADA|Zabavna scena|S
+HAJKA|Progon|S
+KEROZIN|Gorivo za avione|S
+ODŠTETA|Naknada štete|S
+OSEKA|Spuštanje mora|S
+PRIDJEV|Riječ koja opisuje imenicu|S
+SONET|Pjesma od 14 stihova|S
+STEGA|Disciplina|S
+TEŽNJA|Nastojanje|S
+DRUM|Cesta (staro)|T
+EMBARGO|Zabrana trgovine|S
+KVASAC|Sredstvo za dizanje tijesta|S
+NEVJERA|Preljub|S
+OGRJEV|Drva za loženje|S
+PROREZ|Otvor na suknji|S
+TJESNAC|Morska vrata|S
+ZAKONIK|Zbirka zakona|S
+DŽUBOKS|Glazbeni automat|S
+KLORID|Sol klorovodične kiseline|T
+LAZANJA|Talijanska tjestenina u slojevima|S
+SJEČIVO|Oštrica|S
+ŠTEDNJA|Ušteđivanje|S
+TETIVA|Žica luka; i dio mišića|S
+ŽARAČ|Šipka za vatru|S
+BURMA|Vjenčani prsten|S
+KOZMOS|Svemir|S
+NAUK|Učenje, doktrina|S
+PROSTAK|Grubijan|S
+SINUS|Šupljina u kosti; i trigonometrijska funkcija|S
+SUŽIVOT|Zajednički život|S
+BLENDER|Mikser|S
+KNEGINJA|Kneževa žena|S
+RELJEF|Izbočeni prikaz; i oblik tla|S
+SABAT|Židovski dan odmora|S
+ŠAHT|Okno kanalizacije|S
+TRUBAČ|Svirač trube|S
+BALAST|Teret za ravnotežu|S
+IZUZEĆE|Iznimka|S
+KRUNICA|Molitveni niz zrnaca|S
+KVOTA|Dopušteni broj|S
+MAČETA|Dugi nož za džunglu|S
+RALICA|Plug za snijeg|S
+TUMAČ|Prevoditelj|S
+VIHOR|Olujni vjetar|S
+ZALET|Trčanje prije skoka|S
+DRUŽBA|Društvo|S
+LJUŠTURA|Kućica školjke|S
+PREFEKT|Upravitelj u Francuskoj|T
+REPRIZA|Ponovljeno prikazivanje|S
+TREPET|Drhtanje|T
+USNICA|Usna|S
+VELIKAN|Velika osoba|S
+BAZUKA|Ručni protutenkovski bacač|S
+ČARTER|Iznajmljeni let ili brod|S
+FORMAT|Veličina papira|S
+IGROKAZ|Kazališni komad|S
+JARAM|Teret ropstva; i drvo za volove|S
+KRABA|Rakovica|T
+MANTRA|Molitvena formula|S
+OPUŠAK|Ostatak cigarete|S
+PLAHTA|Posteljina|S
+TAPETA|Zidni papir|S
+TRICIKL|Bicikl na tri kotača|S
+ZNALAC|Poznavatelj|S
+AORTA|Glavna arterija|S
+BALZAM|Melem|S
+NAPUTAK|Uputa|S
+PAJSER|Željezna poluga|S
+PENDREK|Policijska palica|S
+RASPEĆE|Križ s Isusom|S
+SJENICA|Vrtni paviljon; i ptičica|S
+SVRAKA|Ptica koja krade sjajne stvari|S
+DLIJETO|Alat za klesanje|S
+DVERI|Vrata (pjesnički)|T
+DVOSJED|Kauč za dvoje|S
+PESNICA|Šaka|S
+POLKA|Češki ples|S
+SJEČA|Rušenje šume|S
+ŠAFRAN|Najskuplji začin|S
+TRALJAV|Nemaran|S
+BRUKA|Sramota|S
+DRŽAK|Ručka|S
+VANDAL|Uništavatelj|S
+VRAČARA|Gatara|S
+AKRONIM|Kratica od početnih slova|S
+LOBIST|Zastupnik interesa kod vlasti|S
+PRKOS|Inat|S
+PROTON|Pozitivna čestica jezgre|S
+VLASULJA|Perika|S
+KOTLET|Rebarce mesa|S
+LOGOTIP|Znak tvrtke|S
+MAGNAT|Moćni poduzetnik|S
+PEDIGRE|Rodovnik|S
+POPLUN|Jorgan|S
+PRESJEK|Poprečni rez|S
+HRSKAV|Prhak|S
+MEŠETAR|Posrednik u trgovini|T
+MISTIK|Mističar|T
+OGNJIŠTE|Dom|S
+PONČO|Ogrtač s otvorom za glavu|S
+STUPAC|Kolona|S
+SUIGRAČ|Igrač iste momčadi|S
+UDVARAČ|Onaj koji udvara|S
+VILJUŠKA|Pribor za jelo|S
+ŽLIČICA|Mala žlica|S
+FRAK|Svečani kaput s repovima|S
+KOBALT|Element Co|S
+PAZUH|Ispod ramena|S
+PENJAČ|Alpinist|S
+SPLETKA|Intriga|S
+TLOCRT|Nacrt kata|S
+TREMOR|Drhtanje|T
+ULOŽAK|Umetak|S
+UZVIK|Krik|S
+ŽENIDBA|Brak|S
+BESKRAJ|Beskonačnost|S
+BUNDA|Krzneni kaput|S
+KARTAŠ|Igrač karata|S
+PIGMENT|Bojilo|S
+POMORAC|Mornar|S
+PORTFELJ|Lisnica; i skup ulaganja|T
+PRGAV|Naprasit|T
+PRIZIV|Žalba|S
+REPTIL|Gmaz|S
+SAČMA|Sitni meci|S
+TABLOID|Žuti tisak|S
+BOJKOT|Odbijanje sudjelovanja|S
+FAZAN|Ptica šarenog repa|S
+PROPAN|Plin u bocama|S
+GORŠTAK|Planinac|S
+KOMPOST|Gnojivo od otpada|S
+POBUDA|Poticaj|S
+RAFTING|Spuštanje rijekom u gumenjaku|S
+SABLAST|Utvara|S
+SOPRAN|Najviši ženski glas|S
+KREPOST|Vrlina|T
+KRIŽAR|Sudionik pohoda na Jeruzalem|S
+LAMBDA|Grčko slovo|S
+MATIČAR|Službenik koji vjenčava|S
+TIJARA|Kruna|T
+USJEV|Posijano žito|S
+VIŠNJA|Kiselo voće|S
+BUNT|Pobuna|S
+ČUČANJ|Vježba za noge|S
+EGZODUS|Iseljenje|S
+KRONIKA|Ljetopis|S
+NAKOVANJ|Kovač kuje na njemu|S
+OSTRIGA|Školjka iz Stona|S
+SATIRA|Podrugljivo djelo|S
+STEPA|Travnata ravnica|S
+TIKVICA|Povrće, malo tikve|S
+ZAMOR|Umor|S
+GLEČER|Ledenjak|S
+TRUNKA|Mrvica|S
+UČTIV|Pristojan|S
+VARIVO|Gusto jelo od povrća|S
+GLISTA|Kišna ...|S
+GUBICA|Njuška|S
+LARVA|Ličinka|S
+RASPLET|Završetak radnje|S
+SKORBUT|Bolest zbog manjka C-vitamina|S
+VINIL|Gramofonska ploča|S
+FOLKLOR|Narodni običaji|S
+GULAG|Sovjetski logor|S
+KRIVULJA|Kriva crta|S
+NEDAĆA|Nevolja|S
+PROTUHA|Mangup|T
+RENTA|Prihod od imovine|S
+TOPNIK|Artiljerac|S
+ŽBUN|Grm|T
+ŽLIJEB|Oluk|S
+AKROBAT|Cirkuski umjetnik|S
+BONTON|Pravila lijepog ponašanja|S
+DELEGAT|Izaslanik|S
+KOPITO|Konjsko stopalo|S
+MILENIJ|Tisućljeće|S
+PSOVKA|Kletva|S
+BALEGA|Kravlji izmet|T
+HUMUS|Plodno tlo|S
+INTRIGA|Spletka|S
+ISKRCAJ|Desant|S
+MESNICA|Mesarnica|S
+TARIFA|Cjenik|S
+ZAMOLBA|Molba|S
+GLUKOZA|Šećer u krvi|S
+PANTER|Crni leopard|S
+PASUS|Odlomak teksta|S
+TROTOAR|Pločnik|S
+VAŠAR|Sajam|S
+KALIF|Muslimanski vladar, Muhamedov nasljednik|S
+PAMFLET|Pogrdni spis|S
