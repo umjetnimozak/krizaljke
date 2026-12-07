@@ -50,7 +50,7 @@ jobs:
           TEZINA: ${{ matrix.tezina }}
           VELICINA: ${{ matrix.velicina }}
           MINUTA: ${{ inputs.minuta || '25' }}
-          NAJMANJE: ${{ inputs.najmanje || '0' }}
+          NAJMANJE: ${{ inputs.najmanje || '3' }}
         run: node klasicna/nocna.js ${{ inputs.broj || '5' }}
       - uses: actions/upload-artifact@v4
         with:
