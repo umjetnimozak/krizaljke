@@ -78,7 +78,7 @@ li.on{background:var(--sel)}li.done span{text-decoration:line-through;color:var(
 html.pl .okb .kr button{height:34px;font-size:16px}html.pl .okb .ob{min-height:36px;padding:3px 2px}html.pl .okb .ob button{height:30px}
 body.kbo{padding-bottom:var(--okbh,0px)}body.kbo .board .bar{display:none}
 #kb{position:fixed;opacity:0;width:1px;height:1px;left:0;top:0;border:0;padding:0;font-size:16px}
-footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 30px}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 30px}footer .ai{display:block;margin-top:8px;font-size:12px}footer a{color:inherit}
 .loading{padding:40px;text-align:center;color:var(--mut)}
 @media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}.pick .in{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.bar{position:sticky;top:0;z-index:5;margin:8px 0}.wrap{max-height:70vh}
@@ -202,7 +202,7 @@ li{font-size:15.5px}
 <div class="clues"><section><h2>Vodoravno</h2><ol id="la"></ol></section><section><h2>Okomito</h2><ol id="ld"></ol></section></div>
 </main>
 
-<footer>LJ, NJ i DŽ zauzimaju jedno polje: na tipkovnici ispod križaljke imaju svoje tipke, a na računalu ih utipkaj redom (npr. L pa J). Smjer upisa mijenjaš ponovnim dodirom istog polja. Napredak se sprema u ovom pregledniku. · <a href="privatnost.html">Privatnost</a></footer>
+<footer>LJ, NJ i DŽ zauzimaju jedno polje: na tipkovnici ispod križaljke imaju svoje tipke, a na računalu ih utipkaj redom (npr. L pa J). Smjer upisa mijenjaš ponovnim dodirom istog polja. Napredak se sprema u ovom pregledniku. · <a href="privatnost.html">Privatnost</a><br><span class="ai">Ove križaljke slaže umjetna inteligencija. Trudimo se da pitanja budu točna, ali pokoja greška može promaknuti. Ako je pronađete, pišite nam na <a href="mailto:kontakt@mojekrizaljke.eu">kontakt@mojekrizaljke.eu</a> i ispravit ćemo je.</span></footer>
 <div id="printArea"></div>
 <div class="okb" id="okb" hidden>
  <div class="ob"><button data-k="PREV" aria-label="Prethodni pojam">‹</button><b id="okn">–</b><span id="okt"></span><button data-k="NEXT" aria-label="Sljedeći pojam">›</button><button data-k="HIDE" aria-label="Sakrij tipkovnicu">Sakrij</button></div>
