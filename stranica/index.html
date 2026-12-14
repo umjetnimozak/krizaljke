@@ -304,7 +304,9 @@ if(document.fonts){document.fonts.ready.then(fitClues);document.fonts.addEventLi
 // kad se otvori tipkovnica, pomakni stranicu tako da se vidi odabrano polje
 if(window.visualViewport)visualViewport.addEventListener('resize',()=>{clearTimeout(devClass.t);devClass.t=setTimeout(()=>{if(!P||!el[cur.r]||!el[cur.r][cur.c])return;const r=el[cur.r][cur.c].getBoundingClientRect(),vv=visualViewport;if(r.top<0||r.bottom>vv.height)el[cur.r][cur.c].scrollIntoView({block:'center',inline:'nearest'})},120)});
 const wordAt=(r,c,d)=>P.words.find(w=>w.d==d&&w.cells.some(([a,b])=>a==r&&b==c));
-const save=()=>{const done=P.words.every(w=>w.cells.every(([r,c])=>val[r][c]==sol[r][c]));const was=(LS.get('kriz4-p-'+P.id)||{}).done;LS.set('kriz4-p-'+P.id,{v:val,r:rev,done});if(done!=!!was)segs()};
+const save=()=>{const done=P.words.every(w=>w.cells.every(([r,c])=>val[r][c]==sol[r][c]));const was=(LS.get('kriz4-p-'+P.id)||{}).done;LS.set('kriz4-p-'+P.id,{v:val,r:rev,done});if(done!=!!was)segs();if(done&&!was&&!Object.keys(rev).length)ping()};
+// anonimni brojač riješenih križaljki: samo zahtjev za praznu datoteku, bez kolačića i podataka o osobi
+const ping=()=>{try{fetch('rijeseno.txt',{cache:'no-store',keepalive:true}).catch(()=>{})}catch(e){}};
 function paint(){
  const w=wordAt(cur.r,cur.c,cur.d);
  for(let r=0;r<P.h;r++)for(let c=0;c<P.w;c++){const d=el[r]&&el[r][c];if(!d)continue;d.lastChild.textContent=val[r][c];d.classList.toggle('dg',val[r][c].length>1);d.classList.remove('hw','hc');d.classList.toggle('rev',!!rev[r+','+c])}
