@@ -1,0 +1,16 @@
+# Moje križaljke
+
+> Besplatne klasične križaljke na hrvatskom jeziku (američki tip, gusta mreža s malo crnih polja), za rješavanje u pregledniku ili ispis na A4.
+
+- Više od 1700 križaljki
+- Težine: Lagana, Srednja, Teška
+- Veličine: 11 × 11, 13 × 13, 15 × 15 polja
+- Uz opće pojmove 1–3 teme po izboru: Opća kultura, Filmska kultura, Rock&roll, Povijest, Astronomija, Automoto, Kozmetika
+- Bez registracije i oglasa; napredak se sprema samo u pregledniku
+- Križaljke i pitanja izrađuje umjetna inteligencija
+
+## Poveznice
+
+- [Križaljke](https://mojekrizaljke.eu/): odabir težine, veličine i tema te rješavanje
+- [Privatnost](https://mojekrizaljke.eu/privatnost.html)
+- Kontakt: kontakt@mojekrizaljke.eu
