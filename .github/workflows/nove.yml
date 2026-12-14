@@ -1,9 +1,7 @@
 name: Nove križaljke
 
 on:
-  schedule:
-    # svake noći oko 3:17 po hrvatskom vremenu (02:17 UTC zimi)
-    - cron: '17 2 * * *'
+  # noćno slaganje isključeno 14. 12. 2026. (sve kombinacije imaju po 3 križaljke); pokreće se samo ručno
   workflow_dispatch:
     inputs:
       broj:

@@ -175,7 +175,7 @@ li{font-size:15.5px}
  .pfoot{margin-top:3mm;font-size:7.5pt;color:#444;text-align:right}
 }
 </style></head><body>
-<header><h1>Križaljke</h1><p>Klasične križaljke s općim pojmovima i pojmovima iz jedne do tri odabrane teme. Nove križaljke stižu svake noći.</p></header>
+<header><h1>Križaljke</h1><p>Klasične križaljke s općim pojmovima i pojmovima iz jedne do tri odabrane teme. Više od 1700 križaljki za sve kombinacije težine, veličine i tema.</p></header>
 <div class="pick"><div class="in">
  <div class="grp"><b>Težina</b><div class="seg" id="sd"></div></div>
  <div class="grp"><b>Veličina</b><div class="seg" id="ss"></div></div>
@@ -253,7 +253,7 @@ async function load(){
  if(!list().some(p=>p.v==sel.v))pick();
  LS.set('kriz-odabir4',sel);segs();
  const p=list().find(p=>p.v==sel.v);
- if(!p){g.innerHTML='<div class="loading">Za ovaj odabir još nema križaljki. Nove stižu svake noći.</div>';$('ttl').textContent='';P=null;return}
+ if(!p){g.innerHTML='<div class="loading">Za ovaj odabir još nema križaljki.</div>';$('ttl').textContent='';P=null;return}
  start(p);
 }
 function start(p){
