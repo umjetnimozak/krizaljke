@@ -14,6 +14,8 @@
 <meta property="og:image:alt" content="Križaljke – Više od 1700 križaljki">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Moje križaljke","url":"https://mojekrizaljke.eu/","inLanguage":"hr","description":"Besplatne klasične križaljke na hrvatskom: više od 1700 križaljki u tri težine i tri veličine, s općim pojmovima i temama po izboru. Rješavaj u pregledniku ili ispiši."}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fontovi/gelasio-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fontovi/gelasio-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fontovi/gelasio-latin-ext-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fontovi/fontovi.css">
 <style>
 /* VOICE: vedri nedjeljni novinski prilog, jasan i bez ukrasa
@@ -238,7 +240,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
  <div id="okr"></div>
 </div>
 <input id="kb" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" aria-label="Unos slova">
-<script src="gen.js"></script>
+<script>/* iz gen.js: dijeli riječ na polja (LJ, NJ, DŽ zauzimaju jedno polje) */const KrizGen={tok(s){const o=[];for(let i=0;i<s.length;i++){const c=s[i],n=s[i+1];if(c==='+')continue;if((c==='L'||c==='N')&&n==='J'||c==='D'&&n==='Ž'){o.push(c+n);i++}else o.push(c)}return o}};</script>
 <script>
 {
 const DIFF=[['opca','Lagana'],['teska','Srednja'],['strucna','Teška']];
@@ -333,8 +335,8 @@ if(document.fonts){document.fonts.ready.then(fitClues);document.fonts.addEventLi
 // kad se otvori tipkovnica, pomakni stranicu tako da se vidi odabrano polje
 if(window.visualViewport)visualViewport.addEventListener('resize',()=>{clearTimeout(devClass.t);devClass.t=setTimeout(()=>{if(!P||!el[cur.r]||!el[cur.r][cur.c])return;const r=el[cur.r][cur.c].getBoundingClientRect(),vv=visualViewport;if(r.top<0||r.bottom>vv.height)el[cur.r][cur.c].scrollIntoView({block:'center',inline:'nearest'})},120)});
 const wordAt=(r,c,d)=>P.words.find(w=>w.d==d&&w.cells.some(([a,b])=>a==r&&b==c));
-const save=()=>{const done=P.words.every(w=>w.cells.every(([r,c])=>val[r][c]==sol[r][c]));const was=(LS.get('kriz4-p-'+P.id)||{}).done;LS.set('kriz4-p-'+P.id,{v:val,r:rev,done});if(done!=!!was)segs();if(done&&!was&&!Object.keys(rev).length)ping()};
-// anonimni brojač riješenih križaljki: samo zahtjev za praznu datoteku, bez kolačića i podataka o osobi
+const save=()=>{const done=P.words.every(w=>w.cells.every(([r,c])=>val[r][c]==sol[r][c]));const st=LS.get('kriz4-p-'+P.id)||{},was=st.done;let pg=!!st.pg;if(done&&!pg&&!Object.keys(rev).length){pg=true;ping()}LS.set('kriz4-p-'+P.id,{v:val,r:rev,done,pg});if(done!=!!was)segs()};
+// anonimni brojač riješenih križaljki: samo zahtjev za praznu datoteku, bez kolačića i podataka o osobi; svaka križaljka broji se najviše jednom po pregledniku
 const ping=()=>{try{fetch('rijeseno.txt',{cache:'no-store',keepalive:true}).catch(()=>{})}catch(e){}};
 function paint(){
  const w=wordAt(cur.r,cur.c,cur.d);
