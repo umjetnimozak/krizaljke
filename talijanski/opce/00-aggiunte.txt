@@ -1,0 +1,501 @@
+# Aggiunte alla base generale (dicembre 2026). Il file si legge per primo: se una parola c'è già altrove, vale la definizione dell'altro file.
+# Corpo
+BRACCIO|Arto superiore|L
+SCHIENA|Ci si mette lo zaino|L
+CAVIGLIA|Si storce scendendo le scale|L
+POLSO|Ci si porta l'orologio|L
+CIGLIO|Pelo della palpebra|S
+MENTO|Ci si mette la mano quando si pensa|L
+GUANCIA|Si porge l'altra, dice il Vangelo|L
+PETTO|Ci batte il cuore|L
+NUCA|Parte posteriore del collo|S
+TEMPIA|Lato della fronte|S
+PALPEBRA|Si chiude quando dormi|S
+PUPILLA|Si dilata al buio|S
+NARICI|Le aperture del naso|S
+TALLONE|Il punto debole di Achille|L
+COSCIA|Di pollo, la parte preferita|L
+ASCELLA|Sotto il braccio|S
+FIANCO|Lato del corpo|L
+ORECCHIO|Non ha ... per la musica|L
+CAPELLI|Si pettinano|L
+GINOCCHIO|Si sbuccia cadendo dalla bici|L
+# Animali
+CAVALLO|Nitrisce|L
+MAIALE|Del ... non si butta via niente|L
+GALLINA|Fa le uova|L
+PULCINO|Piccolo della gallina|L
+PICCIONE|Abita in piazza San Marco|L
+PASSERO|Uccellino dei tetti|L
+RONDINE|Una non fa primavera|L
+CIVETTA|Uccello notturno, o donna che fa la smorfiosa|L
+CANARINO|Uccellino giallo in gabbia|L
+CAMMELLO|Ha due gobbe|L
+GIRAFFA|Il collo più lungo|L
+ELEFANTE|Non dimentica mai|L
+SCIMMIA|Si arrampica sugli alberi|L
+CANGURO|Salta col piccolo nel marsupio|L
+CONIGLIO|Ha le orecchie lunghe|L
+CRICETO|Corre nella ruota|L
+SERPENTE|Striscia|L
+DELFINO|Mammifero marino intelligente|L
+GRANCHIO|Cammina di lato|L
+GAMBERO|Va all'indietro, si dice|L
+VONGOLA|Con gli spaghetti|L
+SARDINA|Pesce in scatola|L
+MERLUZZO|Pesce dei bastoncini|L
+CARPA|Pesce d'acqua dolce|S
+LUCCIO|Pesce predatore di lago|S
+ANGUILLA|Scivola dalle mani|S
+ZANZARA|Ti punge d'estate|L
+FORMICA|Lavora d'estate per l'inverno|L
+FARFALLA|Era un bruco|L
+ZECCA|Parassita del cane, o dove si fanno le monete|S
+CIMICE|Insetto che puzza|S
+LUCCIOLA|Si accende di sera in giugno|L
+BRUCO|Diventerà farfalla|L
+TARLO|Mangia il legno|S
+TARMA|Mangia la lana|S
+CORMORANO|Uccello marino pescatore|T
+GABBIANO|Vola sul porto|L
+FENICOTTERO|Uccello rosa|S
+CICOGNA|Porta i bambini, si diceva|L
+STRUZZO|Mette la testa sotto la sabbia, si dice|L
+PINGUINO|Uccello in frac|L
+TACCHINO|Si mangia per il Ringraziamento|L
+CAPRIOLO|Piccolo cervo|S
+CINGHIALE|Ragù toscano di ...|L
+CASTORO|Costruisce dighe|L
+FURETTO|Piccolo carnivoro curioso|S
+LONTRA|Nuota nei fiumi|S
+TASSO|Animale notturno, o albero|S
+# Aggettivi
+PICCOLO|Il contrario di grande|L
+STRETTO|Il contrario di largo|L
+SOTTILE|Molto fine|L
+PESANTE|Il contrario di leggero|L
+LEGGERO|Come una piuma|L
+TIEPIDO|Né caldo né freddo|L
+CALMO|Il contrario di agitato|L
+NERVOSO|Agitato|L
+ALLEGRO|Di buon umore|L
+GIOVANE|Il contrario di vecchio|L
+VECCHIO|Il contrario di giovane|L
+MODERNO|Il contrario di antico|L
+CATTIVO|Il contrario di buono|L
+GENTILE|Cortese|L
+BUGIARDO|Ha il naso lungo come Pinocchio|L
+STUPIDO|Il contrario di intelligente|L
+COLTO|Ha letto tanti libri|S
+CERTO|Sicuro|L
+ACIDO|Come il limone|L
+PICCANTE|Come il peperoncino|L
+BAGNATO|Il contrario di asciutto|L
+ASCIUTTO|Il contrario di bagnato|L
+MORBIDO|Come un cuscino|L
+ROTONDO|A forma di cerchio|L
+OTTUSO|Angolo più grande di quello retto|S
+PROFONDO|Come il mare|L
+MARRONE|Il colore della castagna|L
+AZZURRO|Il colore del cielo|L
+CELESTE|Azzurro chiaro|L
+VIOLETTO|Colore della viola|S
+BEIGE|Colore sabbia|S
+DOPPIA|Due volte|L
+TRIPLO|Tre volte|L
+FAMOSA|Conosciuta da tutti|L
+FURIOSO|Orlando ...|S
+STRANA|Bizzarra|L
+LIBERI|Non prigionieri|L
+CALDE|Le ore più ... del giorno|L
+FREDDE|Mani ..., cuore caldo|L
+STANCHI|Dopo la maratona|L
+PIGRA|Non ha voglia di fare niente|L
+TONDA|Rotonda|L
+LISCIA|Senza ruvidezze|L
+SEVERO|Il professore che non perdona|L
+AVARA|Non spende un euro|L
+ONESTA|Non ruba|L
+MAGICO|Come la bacchetta della fata|L
+ENORME|Grandissimo|L
+MINUSCOLO|Piccolissimo|L
+SPORCA|Da lavare|L
+PIENA|Luna ...|L
+# Parole straniere entrate nell'italiano
+GAS|Si accende sotto la pentola|L
+TRAM|Corre sulle rotaie in città|L
+CLUB|Circolo esclusivo|L
+TEST|Prova, esame|L
+BLOG|Diario in rete|L
+WEB|La rete|L
+TAG|Etichetta sui social|S
+JAZZ|Musica di New Orleans|L
+ROCK|Musica con le chitarre elettriche|L
+POP|Musica leggera|L
+STOP|Fermati!|L
+FLASH|Lampo della macchina fotografica|L
+SNACK|Spuntino|L
+DRINK|Bevanda al bar|L
+LOOK|Stile, aspetto|L
+SHOW|Spettacolo|L
+FLOP|Insuccesso|L
+RELAX|Riposo|L
+STRESS|Tensione da lavoro|L
+FAX|Si inviava col telefono, un tempo|L
+HOBBY|Passatempo|L
+LEADER|Capo|L
+MANAGER|Dirigente|L
+BRAND|Marchio|S
+TREND|Tendenza|S
+BOSS|Il capo|L
+TEAM|Squadra|L
+SMOG|Inquinamento in città|L
+LASER|Raggio di luce concentrata|L
+TABLET|Schermo da toccare|L
+WEBCAM|Telecamera del computer|L
+MAIL|Posta elettronica|L
+CLICK|Si fa col mouse|L
+FILE|Documento del computer|L
+BIT|Unità minima di informazione|S
+BYTE|Otto bit|S
+PIXEL|Puntino dello schermo|S
+JOLLY|Carta che vale tutto|L
+KILLER|Assassino su commissione|L
+SPRAY|Bomboletta|L
+GADGET|Oggetto omaggio|S
+SLOGAN|Frase pubblicitaria|L
+SNOB|Si crede superiore|L
+RAID|Incursione|S
+RALLY|Corsa automobilistica su sterrato|S
+TUNNEL|Galleria|L
+DOSSIER|Fascicolo|S
+CHALET|Casetta di montagna|L
+BUFFET|Tavolo di cibo a disposizione|L
+ICEBERG|Ne vedi solo la punta|L
+YACHT|Barca di lusso|L
+KAYAK|Canoa degli Inuit|S
+SKATE|Tavola a rotelle|L
+POKER|Gioco di carte col bluff|L
+QUIZ|Gioco a domande|L
+MOTEL|Albergo sulla strada|L
+RESORT|Villaggio vacanze di lusso|S
+CAMION|Mezzo pesante|L
+AUTOBUS|Mezzo pubblico|L
+SHAMPOO|Si usa per i capelli|L
+SPOT|Pubblicità televisiva|L
+SCOOP|Notizia in esclusiva|S
+STAND|Banco della fiera|S
+SPONSOR|Paga la maglia della squadra|S
+COMPUTER|Si riavvia quando non funziona|L
+# Latino d'uso comune
+IDEM|Lo stesso|S
+REBUS|Gioco con figure e lettere|L
+BONUS|Premio in più|L
+LAPSUS|Errore involontario|S
+HUMUS|Terreno fertile|T
+CAMPUS|Università all'americana|S
+ALIAS|Altrimenti detto|S
+QUORUM|Numero minimo per la validità del voto|S
+SUPER|Benzina, o eccezionale|L
+EXTRA|In più|L
+ULTRA|Tifoso estremo|L
+ALBUM|Delle figurine|L
+FORUM|Piazza di discussione in rete|S
+DEFICIT|Disavanzo|S
+SURPLUS|Eccedenza|S
+TUTOR|Guida per lo studente, o controlla la velocità|S
+JUNIOR|Il più giovane|S
+SENIOR|Il più anziano|S
+OPTIMUM|Il meglio|T
+REFERENDUM|Si vota sì o no|L
+VADEMECUM|Piccola guida|T
+AUDITORIUM|Sala per concerti|S
+# Casa e vita di ogni giorno
+CUSCINO|Ci si appoggia la testa|L
+LENZUOLO|Si mette sul letto|L
+COPERTA|Tiene caldo nel letto|L
+TAPPETO|Ci si nasconde la polvere sotto|L
+TENDINA|Copre la finestra|L
+ARMADIO|Ci sono i vestiti|L
+CASSETTO|Si apre e si chiude nel mobile|L
+MENSOLA|Ripiano sul muro|L
+POLTRONA|Comoda sedia imbottita|L
+SCRIVANIA|Tavolo per studiare|L
+LAMPADA|Fa luce|L
+SPECCHIO|Specchio, specchio delle mie brame|L
+RUBINETTO|Da lì esce l'acqua|L
+LAVANDINO|Ci si lavano le mani|L
+VASCA|Per il bagno caldo|L
+SCOPA|Per spazzare|L
+SECCHIO|Per l'acqua delle pulizie|L
+STRACCIO|Per la polvere|L
+FERRO|Da stiro|L
+LAVATRICE|Ci spariscono i calzini|L
+FRIGORIFERO|Tiene fresco il cibo|L
+FORNELLO|Per cucinare|L
+CHIAVE|Apre la porta|L
+CAMPANELLO|Suona alla porta|L
+BALCONE|Ci si affaccia|L
+TERRAZZO|Grande balcone|L
+CANTINA|Ci si tiene il vino|L
+SOFFITTA|Sotto il tetto|L
+SCALE|Per salire al piano di sopra|L
+ASCENSORE|Ci si resta bloccati tra un piano e l'altro|L
+GIARDINO|Verde intorno alla casa|L
+CANCELLO|Si apre col telecomando|L
+SIEPE|Recinto verde|L
+PRATO|Si taglia d'estate|L
+ZAINO|Lo porti in gita|L
+VALIGIA|Si prepara prima del viaggio|L
+OMBRELLONE|Sotto il sole in spiaggia|L
+ASCIUGAMANO|Si stende al mare|L
+CIABATTE|Ai piedi in casa|L
+PIGIAMA|Si mette per dormire|L
+CAPPOTTO|Si mette d'inverno|L
+SCIARPA|Intorno al collo d'inverno|L
+GUANTO|Si sfida a duello lanciandolo|L
+CAPPELLO|Si toglie per salutare|L
+CRAVATTA|Si annoda al collo|L
+CAMICIA|Si stira il colletto|L
+MAGLIONE|Fatto dalla nonna|L
+PANTALONI|Si portano con la cintura|L
+CINTURA|Si allaccia in auto|L
+STIVALE|Forma dell'Italia|L
+SANDALO|Scarpa estiva aperta|L
+ORECCHINO|Pende dal lobo|L
+COLLANA|Si porta al collo|L
+ANELLO|Si mette al dito|L
+OROLOGIO|Segna l'ora|L
+OCCHIALI|Si cercano quando li hai in testa|L
+PORTAFOGLIO|Ci tieni i soldi|L
+BORSETTA|Ci si trova di tutto|L
+# Natura e tempo
+PIOGGIA|Cade dalle nuvole|L
+TEMPORALE|Tuoni e fulmini|L
+ARCOBALENO|Sette colori dopo la pioggia|L
+NEVICATA|Imbianca la città|L
+GRANDINE|Chicchi di ghiaccio|L
+BRINA|Ghiaccio del mattino sull'erba|S
+RUGIADA|Gocce del mattino|L
+VENTO|Gonfia le vele|L
+BREZZA|Vento leggero|L
+TRAMONTO|Il sole cala|L
+ALBA|Il sole sorge|L
+COLLINA|Piccola montagna|L
+PIANURA|Terreno piatto|L
+CASCATA|Acqua che cade dall'alto|L
+RUSCELLO|Piccolo fiume|L
+SORGENTE|Dove nasce il fiume|L
+FORESTA|Grande bosco|L
+DESERTO|Mare di sabbia|L
+SPIAGGIA|Ci si prende il sole|L
+SCOGLIO|Roccia nel mare|L
+CONCHIGLIA|Ci senti il mare|L
+GHIACCIAIO|Fiume di ghiaccio|L
+VULCANO|Erutta lava|L
+TERREMOTO|La terra trema|L
+QUERCIA|Albero forte delle ghiande|L
+CASTAGNO|Albero delle castagne|L
+CIPRESSO|Albero dei cimiteri e delle colline toscane|L
+PALMA|Albero del deserto|L
+PINO|Albero delle pigne|L
+BETULLA|Albero dal tronco bianco|S
+PIOPPO|Albero lungo i fiumi|S
+SALICE|... piangente|L
+TULIPANO|Fiore olandese|L
+GIRASOLE|Segue il sole|L
+MARGHERITA|M'ama o non m'ama|L
+GAROFANO|Fiore rosso del primo maggio|L
+VIOLA|Fiore, o colore|L
+CICLAMINO|Fiore d'autunno|S
+ORCHIDEA|Fiore elegante e delicato|L
+LAVANDA|Profuma gli armadi|L
+ORTICA|Punge se la tocchi|L
+MUSCHIO|Cresce a nord sugli alberi, si dice|L
+FELCE|Pianta del sottobosco|S
+# Mestieri
+PANETTIERE|Fa il pane|L
+MACELLAIO|Vende la carne|L
+PESCIVENDOLO|Vende il pesce|L
+FRUTTIVENDOLO|Vende frutta e verdura|L
+FIORAIO|Vende i fiori|L
+FALEGNAME|Lavora il legno, come Geppetto|L
+IDRAULICO|Ripara i tubi|L
+ELETTRICISTA|Ripara gli impianti elettrici|L
+MURATORE|Costruisce i muri|L
+MECCANICO|Ripara le auto|L
+BARBIERE|Fa barba e capelli|L
+DENTISTA|Ti fa aprire la bocca|L
+INFERMIERE|Aiuta il medico|L
+MAESTRA|Insegna alle elementari|L
+AVVOCATO|Ti difende in tribunale|L
+GIUDICE|Emette la sentenza|L
+NOTAIO|Firma i rogiti|S
+POMPIERE|Spegne gli incendi|L
+POSTINA|Porta la posta|L
+AUTISTA|Guida l'autobus|L
+PILOTA|Guida l'aereo|L
+MARINAIO|Lavora sulla nave|L
+CONTADINO|Coltiva i campi|L
+PASTORE|Guarda le pecore|L
+PESCATORE|Getta le reti|L
+CASSIERA|Batte lo scontrino|L
+COMMESSO|Lavora in negozio|L
+CAMERIERE|Porta i piatti al tavolo|L
+# Verbi, forme
+PARLO|Io ... (parlare)|L
+PARLI|Tu ... (parlare)|L
+CANTI|Tu ... (cantare)|L
+BALLO|Io ... (ballare), o festa danzante|L
+BALLI|Tu ... (ballare)|L
+SCRIVO|Io ... (scrivere)|L
+LEGGO|Io ... (leggere)|L
+LEGGE|Lui ... (leggere), o norma|L
+DORMO|Io ... (dormire)|L
+DORMI|Tu ... (dormire)|L
+MANGIO|Io ... (mangiare)|L
+MANGI|Tu ... (mangiare)|L
+BEVO|Io ... (bere)|L
+BEVE|Lui ... (bere)|L
+BEVI|Tu ... (bere)|L
+CORRO|Io ... (correre)|L
+CORRI|Tu ... (correre)|L
+VEDO|Io ... (vedere)|L
+VEDI|Tu ... (vedere)|L
+SENTO|Io ... (sentire)|L
+SENTI|Tu ... (sentire)|L
+APRO|Io ... (aprire)|L
+APRI|Tu ... (aprire)|L
+CHIUDO|Io ... (chiudere)|L
+PRENDO|Io ... (prendere)|L
+PRENDI|Tu ... (prendere)|L
+METTO|Io ... (mettere)|L
+METTI|Tu ... (mettere)|L
+VIVO|Io ... (vivere)|L
+VIVI|Tu ... (vivere)|L
+PERDO|Io ... (perdere)|L
+VINCO|Io ... (vincere)|L
+GIOCO|Io ... (giocare), o passatempo|L
+NUOTO|Io ... (nuotare), o sport|L
+SALTO|Io ... (saltare), o balzo|L
+ARRIVO|Io ... (arrivare), o traguardo|L
+PARTO|Io ... (partire), o nascita|L
+TORNO|Io ... (tornare)|L
+RESTO|Io ... (restare), o rimanenza|L
+PENSO|Io ... (pensare)|L
+CREDO|Io ... (credere)|L
+SPERO|Io ... (sperare)|L
+AMAVO|Io ... (amare, imperfetto)|L
+ERAVATE|Voi ... (essere, imperfetto)|L
+SAREI|Io ... (essere, condizionale)|L
+SAREBBE|Lui ... (essere, condizionale)|L
+AVREI|Io ... (avere, condizionale)|L
+AVRAI|Tu ... (avere, futuro)|L
+SARAI|Tu ... (essere, futuro)|L
+SARANNO|Loro ... (essere, futuro)|L
+FARO|Io ... (fare, futuro), o luce per le navi|L
+DIRO|Io ... (dire, futuro, senza accento)|S
+ANDRO|Io ... (andare, futuro, senza accento)|S
+VERRO|Io ... (venire, futuro, senza accento)|S
+CANTATO|Participio di cantare|L
+BALLATO|Participio di ballare|L
+PARLATO|Participio di parlare|L
+MANGIATO|Participio di mangiare|L
+DORMITO|Participio di dormire|L
+LETTO|Participio di leggere, o mobile per dormire|L
+SCRITTO|Participio di scrivere|L
+DETTA|Sotto ..., participio femminile|L
+FATTI|Participio di fare, al plurale|L
+VISTI|Participio di vedere, al plurale|L
+PRESI|Participio di prendere, al plurale|L
+MESSI|Participio di mettere, al plurale|L
+RIMASTO|Participio di rimanere|L
+NATI|Venuti al mondo|L
+MORTI|Defunti|L
+# Varie
+ALLORA|Dunque|L
+ANCHE|Pure|L
+SEMPRE|Il contrario di mai|L
+SPESSO|Molte volte|L
+QUASI|Per poco|L
+TROPPO|Più del necessario|L
+ABBASTANZA|Quanto basta|L
+INSIEME|Uniti|L
+INVECE|Al contrario|L
+PERCHE|Domanda dei bambini, a ripetizione (senza accento)|L
+QUANDO|In che momento|L
+DOVE|In che luogo|L
+COME|In che modo|L
+CHI|Quale persona|L
+NIENTE|Nulla|L
+QUALCOSA|Qualche cosa|L
+TUTTI|Nessuno escluso|L
+NESSUNO|Neanche uno|L
+PRIMA|Il contrario di dopo|L
+DENTRO|Il contrario di fuori|L
+FUORI|Il contrario di dentro|L
+SOPRA|Il contrario di sotto|L
+DAVANTI|Il contrario di dietro|L
+DIETRO|Il contrario di davanti|L
+VICINO|Il contrario di lontano|L
+LONTANO|Il contrario di vicino|L
+DESTRA|Il contrario di sinistra|L
+SINISTRA|Il contrario di destra|L
+VENTI|Due volte dieci|L
+TRENTA|Giorni di novembre, con aprile, giugno e settembre|L
+CENTO|Dieci volte dieci|L
+MILLE|Dieci volte cento|L
+DUECENTO|Il secolo di Dante, all'incirca|S
+QUARTO|Un ... d'ora|L
+MEZZO|Metà|L
+DOZZINA|Dodici|L
+PAIO|Due scarpe|L
+COPPIA|Due innamorati|L
+GENNAIO|Primo mese|L
+FEBBRAIO|Il mese più corto|L
+MARZO|Pazzerello, dice il proverbio|L
+OTTOBRE|Decimo mese|L
+NOVEMBRE|Mese dei morti|L
+DICEMBRE|Mese di Natale|L
+MARTEDI|Il giorno di Marte (senza accento)|L
+MERCOLEDI|A metà settimana (senza accento)|L
+GIOVEDI|Giorno degli gnocchi a Roma (senza accento)|L
+VACANZA|Si aspetta tutto l'anno|L
+VIAGGIO|Si prepara con la valigia|L
+BIGLIETTO|Si timbra sul treno|L
+STAZIONE|Ci si prende il treno|L
+AEROPORTO|Ci si prende l'aereo|L
+PASSAPORTO|Documento per l'estero|L
+DOGANA|Al confine|L
+ALBERGO|Hotel|L
+OSPEDALE|Ci si cura|L
+FARMACIA|Ha la croce verde|L
+PANETTERIA|Vende il pane|L
+GIORNALAIO|Vende i giornali all'edicola|L
+CHIESA|Ci si va la domenica|L
+MUNICIPIO|Sede del Comune|L
+TRIBUNALE|Ci si fa giustizia|L
+PRIGIONE|Carcere|L
+CASERMA|Dei soldati|L
+BANCA|Ci si depositano i soldi|L
+NEGOZIO|Ci si fa la spesa|L
+MERCATO|Bancarelle in piazza|L
+SUPERMERCATO|Col carrello|L
+CARRELLO|Si spinge al supermercato|L
+SCONTRINO|Si chiede alla cassa|L
+# Un po' di umorismo
+CONTO|Arriva sempre troppo salato|L
+LUNEDI|Il giorno in cui si comincia la dieta (senza accento)|L
+SUOCERA|Ha sempre ragione, dice lei|L
+CAPOUFFICIO|Lo vedi sempre quando arrivi in ritardo|S
+VICINA|Sa tutto prima di te|L
+NONNO|Racconta sempre la stessa storia, ma è bella|L
+TELEFONINO|Lo cerchi mentre ce l'hai in mano|L
+CALZINI|Si perdono sempre in coppia, uno alla volta|L
+CODA|Quella alle poste non finisce mai|L
+ZANZARE|Ronzano proprio quando spegni la luce|L
+RIUNIONE|Poteva essere una mail|L
+GPS|Ricalcolo del percorso!|L
+SVEGLIA|Ha sempre torto, ma suona lo stesso|L
+DOCCIA|Ci si canta come a Sanremo|L
+FRIGO|Lo apri anche se sai cosa c'è dentro|L
