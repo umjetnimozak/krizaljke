@@ -1,0 +1,137 @@
+# Calcio e sport — terza aggiunta
+[opca]
+JUVE|La Vecchia Signora
+INTER|I nerazzurri di Milano
+ROMA|I giallorossi della capitale
+LAZIO|I biancocelesti di Roma
+NAPOLI|La squadra di Maradona
+TORO|Il Torino, per i tifosi
+GENOA|Il club più antico d'Italia
+ATALANTA|La Dea di Bergamo
+VIOLA|La Fiorentina
+DERBY|Sfida tra squadre della stessa città
+RIGORE|Si tira dal dischetto
+PORTIERE|Para i tiri
+ARBITRO|Fischia i falli
+FISCHIO|Quello finale chiude la partita
+CARTELLINO|Giallo o rosso
+FUORIGIOCO|Lo segnala il guardalinee
+ANGOLO|Calcio d'...
+TRAVERSA|Il legno orizzontale della porta
+RETE|Il gol, o la porta
+CURVA|Il settore degli ultrà
+STADIO|Ci si gioca la partita
+MISTER|L'allenatore, per i giocatori
+CAPITANO|Porta la fascia al braccio
+FASCIA|Del capitano
+AZZURRI|La Nazionale italiana
+SCUDETTO|Si cuce sulla maglia dei campioni d'Italia
+COPPA|Si alza al cielo dopo la finale
+TIFOSO|Soffre in tribuna
+PANCHINA|Ci si siede chi non gioca, anche al parco
+DRIBBLING|Scarta l'avversario palla al piede
+CROSS|Passaggio dalla fascia verso l'area
+TENNIS|Racchetta e pallina
+NUOTO|Sport in vasca
+VOLLEY|La pallavolo
+GIRO|... d'Italia, in bicicletta
+BICI|Due ruote a pedali
+SELLA|Ci si siede il ciclista
+MARATONA|Quarantadue chilometri e un po'
+PODIO|Tre gradini per i migliori
+MEDAGLIA|D'oro, d'argento o di bronzo
+TUFFO|Dal trampolino
+RING|Il quadrato del pugile
+JUDO|Arte marziale giapponese
+KARATE|Si pratica con la cintura nera
+GOLF|Pallina nella buca
+BUCA|Il bersaglio del golf
+SCHERMA|Fioretto, spada e sciabola
+FIORETTO|Arma della scherma
+VELA|Sport di Luna Rossa
+PALESTRA|Ci si va a gennaio con buoni propositi
+FISCHIETTO|L'arbitro non esce senza
+SCARPETTE|Coi tacchetti per il campo
+TRIBUNA|Ci si siede il pubblico
+ALLENATORE|Il mister
+[teska]
+ZOFF|Dino, campione del mondo a quarant'anni
+PABLITO|Paolo Rossi ai Mondiali del 1982
+BAGGIO|Roberto, il Divin Codino
+TOTTI|Francesco, il Pupone
+DELPIERO|Alessandro, Pinturicchio per l'Avvocato
+BUFFON|Gigi, portiere della Juve e della Nazionale
+CANNAVARO|Fabio, Pallone d'oro 2006
+PIRLO|Andrea, il regista del 2006
+MALDINI|Paolo, capitano del Milan
+BARESI|Franco, libero del Milan
+RIVA|Gigi, Rombo di tuono
+MAZZOLA|Sandro, campione della Grande Inter
+MEAZZA|Giuseppe, dà il nome a San Siro
+SIRO|San ..., stadio di Milano
+OLIMPICO|Stadio di Roma
+MARADONA|Stadio di Napoli dal 2020
+GROSSO|Fabio, l'ultimo rigore di Berlino 2006
+MATERAZZI|Marco, la testata di Zidane
+LIPPI|Marcello, CT campione del mondo 2006
+BEARZOT|Enzo, CT campione del mondo 1982
+MANCINI|Roberto, CT campione d'Europa 2021
+DONNARUMMA|Gigio, portiere di Euro 2021
+CHIELLINI|Giorgio, difensore della Juve
+SCHILLACI|Totò, le notti magiche del 1990
+COPPI|Fausto, il Campionissimo
+BARTALI|Gino, Giusto tra le Nazioni
+PANTANI|Marco, il Pirata
+NIBALI|Vincenzo, lo Squalo dello Stretto
+TOMBA|Alberto, la Bomba
+VALE|Valentino Rossi, per i fan
+PELLEGRINI|Federica, regina dei 200 stile libero
+SINNER|Jannik, tennista altoatesino
+PANATTA|Adriano, Roland Garros 1976
+SCHIAVONE|Francesca, Roland Garros 2010
+PENNETTA|Flavia, US Open 2015
+JACOBS|Marcell, oro nei 100 metri a Tokyo
+TAMBERI|Gianmarco, oro nel salto in alto a Tokyo
+MENNEA|Pietro, la Freccia del Sud
+VEZZALI|Valentina, regina del fioretto
+MONZA|Il tempio della velocità
+IMOLA|Autodromo Enzo e Dino Ferrari
+MUGELLO|Circuito toscano della MotoGP
+VELASCO|Julio, la generazione di fenomeni del volley
+MENEGHIN|Dino, gigante del basket italiano
+[strucna]
+CATENACCIO|La difesa all'italiana
+LIBERO|Il ruolo di Baresi e Scirea
+TREQUARTISTA|Gioca dietro le punte
+MEDIANO|Una vita da ..., cantava Ligabue
+TERZINO|Difensore di fascia
+ZONA|Difesa a ..., contro la marcatura a uomo
+TRIPLETE|L'Inter del 2010: scudetto, coppa e Champions
+SUPERGA|Tragedia del Grande Torino, 1949
+HERRERA|Helenio, il Mago della Grande Inter
+SACCHI|Arrigo, il Milan degli olandesi
+TRAPATTONI|Giovanni, il Trap
+ANCELOTTI|Carlo, re della Champions in panchina
+CAPELLO|Fabio, allenatore del Milan degli anni Novanta
+PIOLA|Silvio, miglior marcatore di sempre in Serie A
+GRENOLI|Il trio svedese del Milan
+NORDAHL|Gunnar, il Pompiere del Gre-No-Li
+SCIREA|Gaetano, libero gentiluomo
+FACCHETTI|Giacinto, terzino della Grande Inter
+RIVERA|Gianni, il Golden Boy
+CALCIOPOLI|Lo scandalo del 2006
+TOTOCALCIO|Schedina con 1, X e 2
+SCHEDINA|Si giocava al Totocalcio
+BINDA|Alfredo, cinque Giri d'Italia
+GIMONDI|Felice, rivale di Merckx
+STELVIO|Passo spesso Cima Coppi del Giro
+MORTIROLO|Salita del Giro amata da Pantani
+NUVOLARI|Tazio, il Mantovano volante
+AGOSTINI|Giacomo, quindici titoli mondiali in moto
+DORANDO|Pietri, la maratona di Londra 1908
+CARNERA|Primo, gigante del pugilato
+BENVENUTI|Nino, pugile oro a Roma 1960
+BERRUTI|Livio, oro nei 200 metri a Roma 1960
+COMPAGNONI|Deborah, campionessa di sci
+THOENI|Gustav, sciatore altoatesino
+VALANGA|... azzurra, lo sci degli anni Settanta

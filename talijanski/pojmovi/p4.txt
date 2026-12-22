@@ -1,0 +1,108 @@
+# Storia e arte — quarta aggiunta (solo parole nuove)
+[opca]
+ULISSE|L'eroe dal multiforme ingegno
+PENELOPE|Tesseva la tela di giorno e la disfaceva di notte
+ACHILLE|Vulnerabile solo nel tallone
+ETTORE|Eroe troiano ucciso da Achille
+TROIA|Cadde per un cavallo di legno
+GIOVE|Re degli dei romani
+GIUNONE|Moglie di Giove
+MINERVA|Dea della sapienza romana
+MARTE|Dio romano della guerra
+NETTUNO|Dio del mare col tridente
+VULCANO|Dio del fuoco e fabbro
+MERCURIO|Messaggero degli dei, coi calzari alati
+DIANA|Dea della caccia
+APOLLO|Dio del sole e delle arti
+CUPIDO|Scocca frecce d'amore
+GIANO|Dio bifronte
+ORFEO|Si voltò e perse Euridice
+ICARO|Le ali di cera si sciolsero
+NARCISO|Si innamorò del suo riflesso
+MINOTAURO|Mezzo uomo e mezzo toro nel labirinto
+TOGA|Veste del cittadino romano
+DENARO|Moneta d'argento romana
+CIRCO|... Massimo
+BIGA|Carro a due cavalli
+GLADIO|Spada corta romana
+CENTURIONE|Comandava cento soldati
+TERRACOTTA|Argilla cotta
+RESTAURO|Ridà vita a un'opera d'arte
+PINACOTECA|Museo di quadri
+MONARCHIA|Battuta al referendum del 1946
+ANZIO|Sbarco alleato del 1944
+FALCONE|Giovanni, giudice antimafia
+BORSELLINO|Paolo, giudice antimafia
+BOOM|Il ... economico degli anni Sessanta
+CORNICE|Incornicia il quadro
+GESSO|Materiale dei calchi
+[teska]
+PARIDE|Rapì Elena
+AGAMENNONE|Capo dei Greci a Troia
+DIDONE|Regina di Cartagine abbandonata da Enea
+ASCANIO|Figlio di Enea
+TURNO|Re dei Rutuli, nemico di Enea
+LAVINIA|Sposa di Enea nel Lazio
+CERERE|Dea romana delle messi
+VESTALE|Custodiva il fuoco sacro
+PROMETEO|Rubò il fuoco agli dei
+PANDORA|Aprì il vaso dei mali
+PERSEO|Tagliò la testa a Medusa
+TESEO|Uccise il Minotauro
+ARIANNA|Diede il filo a Teseo
+DEDALO|Costruì il labirinto
+EURIDICE|Moglie di Orfeo
+PSICHE|Amata da Amore
+TRITTICO|Dipinto in tre pannelli
+POLITTICO|Dipinto in molti pannelli
+PALA|... d'altare
+CHIAROSCURO|Luce e ombra in pittura
+PROSPETTIVA|Inventata dal Brunelleschi, si dice
+SFUMATO|Tecnica del Leonardo
+MAIOLICA|Ceramica di Faenza
+INTARSIO|Decorazione in legno a pezzi
+VENTENNIO|Il periodo fascista
+MARCIA|... su Roma, 1922
+ARMISTIZIO|Annunciato l'8 settembre 1943
+MONTECASSINO|Abbazia distrutta nel 1944
+GRAMSCI|Antonio, fondatore de l'Unità
+TOGLIATTI|Palmiro, il Migliore
+NENNI|Pietro, leader socialista
+BERLINGUER|Enrico, il compromesso storico
+CRAXI|Bettino, leader socialista
+ANDREOTTI|Giulio, il Divo
+PIOMBO|Anni di ...
+CARLOALBERTO|Re dello Statuto del 1848
+STATUTO|... Albertino
+UMBERTO|Re ucciso a Monza nel 1900
+CENSORE|Magistrato romano, come Catone
+LITTORE|Portava i fasci davanti al magistrato
+FASCI|Li portavano i littori
+TUNICA|Veste romana sotto la toga
+SESTERZIO|Moneta romana
+DOMUS|Casa del romano ricco
+QUADRIGA|Carro a quattro cavalli
+LEGIONARIO|Soldato di Roma
+TESTUGGINE|Formazione romana con gli scudi
+VALLO|... di Adriano
+[strucna]
+AUGURE|Leggeva il volo degli uccelli
+ARUSPICE|Leggeva le viscere degli animali
+INSULA|Casa popolare romana a più piani
+IMPLUVIO|Vasca nell'atrio romano
+TRICLINIO|Sala da pranzo romana
+PILO|Giavellotto romano
+LIMES|Confine dell'impero
+ROSTRI|Tribuna del Foro
+CAMPALDINO|Battaglia del 1289, c'era anche Dante
+MONTAPERTI|Lo strazio e il grande scempio, 1260
+CURTATONE|Battaglia degli studenti toscani, 1848
+FARINATA|... degli Uberti, nell'Inferno
+UGOLINO|Il conte della torre della fame
+FRANCESCA|... da Rimini
+CARONTE|Traghettatore dell'Inferno
+MINOSSE|Giudice infernale con la coda
+CERBERO|Cane a tre teste
+LUCIFERO|Al centro dell'Inferno
+MALEBOLGE|Ottavo cerchio dell'Inferno
+SINOPIA|Disegno preparatorio dell'affresco

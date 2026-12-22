@@ -1,0 +1,124 @@
+# Cultura generale — quarta aggiunta (solo parole nuove)
+[opca]
+POLLICINO|Semina sassolini per tornare a casa
+GATTO|... con gli stivali
+STIVALI|Il gatto con gli ...
+ALICE|Nel paese delle meraviglie
+GULLIVER|Viaggiò a Lilliput
+ROBINSON|... Crusoe, naufrago
+AMLETO|Essere o non essere
+GIULIETTA|Si affacciava dal balcone
+PROTONE|Carica positiva nell'atomo
+ELETTRONE|Carica negativa nell'atomo
+MOLECOLA|Gruppo di atomi
+ENERGIA|Non si crea né si distrugge
+CALAMITA|Attira il ferro
+BUSSOLA|Indica il nord
+TELESCOPIO|Per guardare le stelle
+MICROSCOPIO|Per vedere le cellule
+TERMOMETRO|Misura la febbre
+SATURNO|Il pianeta con gli anelli
+NETTUNO|Il pianeta più lontano
+PLUTONE|Declassato a pianeta nano
+MERCURIO|Il pianeta più vicino al Sole
+STOMACO|Brontola quando hai fame
+SCHELETRO|Duecentosei ossa
+CRANIO|Protegge il cervello
+TABELLINA|Quella del sette è la più odiata
+DIVISIONE|Col resto, a volte
+ADDIZIONE|Due più due
+ESAGONO|Forma delle celle delle api
+CILINDRO|Cappello del mago
+DIAMETRO|Il doppio del raggio
+CONGIUNTIVO|Il modo verbale più temuto
+APOSTROFO|C'è in un'amica, non in un amico
+VIRGOLA|Pausa breve nella frase
+SILLABA|Pezzo di parola
+SINONIMO|Parola con lo stesso significato
+CONTRARIO|Alto per basso
+RIMA|Cuore e amore, la più facile
+BOLLETTA|Arriva sempre quando meno te l'aspetti
+CONDOMINIO|La sua riunione non finisce mai
+PORTINAIO|Sa tutto di tutti nel palazzo
+POSTINO|Suona sempre due volte, dice il film
+VIGILE|Ti fa la multa
+MULTA|Sul parabrezza, che sorpresa
+SEMAFORO|Rosso, giallo, verde
+ROTONDA|Incrocio a cerchio
+CASELLO|Dell'autostrada, si paga
+FRECCIAROSSA|Treno ad alta velocità
+BINARIO|Il treno parte dal numero tre
+RITARDO|Quello del treno, quasi sempre
+BURRACO|Gioco di carte con le pinelle
+CANASTA|Gioco di carte coi pozzetti
+OCA|Gioco dell'...
+DOMINO|Tessere con i puntini
+MIKADO|Bastoncini da sfilare senza muovere gli altri
+LAVAZZA|Caffè di Torino
+PERUGINA|Fa i Baci
+MULINO|... Bianco, i biscotti
+ZAGOR|Lo spirito con la scure, fumetto
+EVA|... Kant, la compagna di Diabolik
+LUPO|... Alberto, del Corriere dei Piccoli
+[teska]
+BARBABLU|Chiudeva le mogli nella stanza proibita (senza accento)
+BIANCONIGLIO|È in ritardo, con Alice
+CAPPELLAIO|... matto
+LILLIPUT|Paese di piccoli uomini
+MOBY|... Dick, la balena bianca
+ACHAB|Il capitano che inseguì Moby Dick
+NEMO|Il capitano del Nautilus
+NAUTILUS|Il sottomarino di Verne
+FOGG|Phileas, giro del mondo in ottanta giorni
+CHISCIOTTE|Don ..., contro i mulini a vento
+SANCHO|... Panza
+FAUST|Vendette l'anima al diavolo, per Goethe
+NEUTRONE|Particella senza carica
+GRAVITA|La scoprì Newton con la mela, si dice (senza accento)
+BAROMETRO|Misura la pressione
+MILZA|Organo vicino allo stomaco
+VERTEBRA|Osso della colonna
+ARTERIA|Porta il sangue dal cuore
+TRAPEZIO|Ha due basi parallele
+ROMBO|Quadrilatero con i lati uguali
+PENTAGONO|Ha cinque lati
+DISPARI|Uno, tre, cinque
+DITTONGO|Ie in piede
+PARENTESI|Si apre e si chiude
+AVVERBIO|Modifica il verbo
+AGGETTIVO|Bello, brutto o cattivo
+BENETTON|United Colors of ...
+LUXOTTICA|Occhiali di Agordo
+ILLY|Caffè di Trieste
+DOLCE|... & Gabbana
+GABBANA|Dolce & ...
+FENDI|Moda romana
+FERRAGAMO|Scarpe di Firenze
+MISSONI|La moda a zig zag
+BULGARI|Gioielli romani
+ZEGNA|Tessuti di Trivero
+MARTIN|... Mystère, il detective dell'impossibile
+NATHAN|... Never, agente alfa
+GINKO|Ispettore nemico di Diabolik
+ALAN|... Ford, del gruppo TNT
+CATTIVIK|Il genio del male dei fumetti
+[strucna]
+PRATT|Hugo, papà di Corto Maltese
+BONELLI|Editore di Tex
+MANARA|Milo, fumettista
+PAZIENZA|Andrea, fumettista di Zanardi
+ZEROCALCARE|Fumettista di Rebibbia
+LINUS|Rivista di fumetti, e la coperta di Charlie Brown
+GEPPO|Diavolo buono dei fumetti
+CRUSOE|Robinson ...
+LAPUTA|Isola volante di Gulliver
+BROBDINGNAG|Paese dei giganti di Gulliver
+YORICK|Teschio di Amleto
+OFELIA|Annega nell'Amleto
+CORDELIA|Figlia fedele di Re Lear
+MEFISTOFELE|Il diavolo di Faust
+MARGHERITA|Amata da Faust
+DULCINEA|Amata di Don Chisciotte
+ROCINANTE|Cavallo di Don Chisciotte
+ISMAELE|Chiamatemi ..., inizio di Moby Dick
+PASSEPARTOUT|Il servitore di Phileas Fogg

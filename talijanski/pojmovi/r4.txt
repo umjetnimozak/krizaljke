@@ -1,0 +1,129 @@
+# Musica italiana — quarta aggiunta (solo parole nuove)
+[opca]
+TAMBURELLO|Si scuote nella tarantella
+XILOFONO|Si suona con i martelletti
+ARMONICA|A bocca, nel blues
+UKULELE|Piccola chitarra hawaiana
+SPARTITO|Le note scritte
+LEGGIO|Ci si appoggia lo spartito
+METRONOMO|Tiene il tempo, tic tac
+DIAPASON|Dà il la
+VOLUME|Abbassalo, è tardi!
+ALTOPARLANTE|Cassa acustica
+DISCOTECA|Ci si balla il sabato sera
+REMIX|Nuova versione da ballare
+COVER|Canzone rifatta da un altro
+TESTO|Le parole della canzone
+MUSICISTA|Suona per mestiere
+BATTERISTA|Fa rumore con criterio
+BASSISTA|Il più tranquillo della band
+CHITARRISTA|Suona l'assolo
+PIANISTA|Suona i tasti bianchi e neri
+CONTRALTO|Voce femminile più grave
+MEZZOSOPRANO|Voce tra soprano e contralto
+ACUTO|Nota altissima del tenore
+DIESIS|Alza la nota di un semitono
+BEMOLLE|Abbassa la nota di un semitono
+PAUSA|Silenzio sul pentagramma
+BATTUTA|Misura sul pentagramma
+TEMPO|Quattro quarti, per esempio
+OTTAVA|Otto note più su
+MAGGIORE|Tonalità allegra
+MINORE|Tonalità malinconica
+MAZURCA|Ballo del liscio
+POLKA|Ballo saltellante
+SAMBA|Ballo brasiliano
+TWIST|Ballo degli anni Sessanta
+SWING|Ritmo del jazz
+MOLLEGGIATO|Celentano, per come balla
+CANTARE|Lo si fa sotto la doccia
+CANTANO|Gli uccellini, al mattino
+GIRADISCHI|Ci gira il vinile
+JUKEBOX|Metti la moneta e scegli la canzone
+STEREO|Impianto a due casse
+CORISTI|Cantano dietro al solista
+[teska]
+TOZZI|Umberto, Ti amo
+MASINI|Marco, Disperato
+BRITTI|Alex, Oggi sono io
+BERSANI|Samuele, Giudizi universali
+CREMONINI|Cesare, 50 Special con i Lunapop
+LUNAPOP|Band di 50 Special
+ANTONACCI|Biagio, Iris
+GRANDI|Irene, cantante fiorentina
+NOEMI|Cantante romana dai capelli rossi
+ARISA|La notte, Sanremo 2012
+MICHIELIN|Francesca, Nessun grado di separazione
+GABBANI|Francesco, Occidentali's Karma
+MORO|Fabrizio, con Ermal Meta a Sanremo 2018
+LAURO|Achille, Rolls Royce
+SALMO|Rapper sardo
+MADAME|Rapper vicentina
+MANGO|Pino, Oro
+RON|Vorrei incontrarti fra cent'anni
+ALEXIA|Per dire di no, Sanremo 2003
+DALESSIO|Gigi, cantante napoletano
+DANGELO|Nino, il caschetto biondo
+BENNATO|Edoardo, L'isola che non c'è
+CALIFANO|Franco, il Califfo
+CALIFFO|Franco Califano
+DICAPRI|Peppino, Champagne
+BONGUSTO|Fred, Una rotonda sul mare
+DIBARI|Nicola, Il cuore è uno zingaro
+ALBANO|Felicità, con Romina
+ROMINA|Power, con Al Bano
+RENIS|Tony, Quando quando quando
+VIANELLO|Edoardo, Abbronzatissima
+FONTANA|Jimmy, Il mondo
+OXA|Anna, Un'emozione da poco
+MANNOIA|Fiorella, Quello che le donne non dicono
+TURCI|Paola, cantautrice romana
+GHEZZI|Dori, moglie di De André
+BAZAR|Matia ..., Vacanze romane
+RICCHI|... e Poveri
+POVERI|Ricchi e ...
+DIKDIK|Band beat milanese
+DOGO|Club ..., rap milanese
+FIBRA|Fabri ..., rapper
+FIGARO|Qua, Figaro là
+BARTOLO|Il dottore del Barbiere di Siviglia
+BASILIO|La calunnia è un venticello
+MUSETTA|Quando m'en vo, nella Bohème
+MARCELLO|Il pittore della Bohème
+CIOCIOSAN|Madama Butterfly
+PINKERTON|Il tenente di Butterfly
+TIMUR|Il padre di Calaf
+PING|Uno dei tre ministri di Turandot
+SPARAFUCILE|Il sicario di Rigoletto
+GERMONT|Il padre nella Traviata
+ABIGAILLE|La rivale nel Nabucco
+AMONASRO|Il padre di Aida
+[strucna]
+ERNANI|Opera di Verdi da Victor Hugo
+MACBETH|Verdi, da Shakespeare
+DONCARLO|Verdi, l'infante di Spagna
+FORZA|La ... del destino
+DESTINO|La forza del ...
+BALLO|Un ... in maschera
+MASCHERA|Un ballo in ...
+LUCIA|... di Lammermoor
+ELISIR|L'... d'amore
+ADINA|Amata da Nemorino
+FAVORITA|La ..., di Donizetti
+PURITANI|I ..., di Bellini
+SONNAMBULA|La ..., di Bellini
+GUGLIELMO|... Tell, di Rossini
+CENERENTOLA|La ..., di Rossini
+GAZZA|La ... ladra
+ITALIANA|L'... in Algeri
+TURCO|Il ... in Italia
+CHENIER|Andrea ..., di Giordano
+ADRIANA|... Lecouvreur, di Cilea
+IRIS|Mascagni, opera giapponese
+STACCATO|Note ben separate
+LEGATO|Note unite senza stacchi
+SCHERZO|Movimento vivace della sinfonia
+TOCCATA|... e fuga
+PASSACAGLIA|Danza barocca su un basso ripetuto
+CIACCONA|Danza barocca, famosa quella di Bach
+BARCAROLA|Canto dei gondolieri

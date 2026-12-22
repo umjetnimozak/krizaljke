@@ -1,0 +1,145 @@
+# Geografia d'Italia — terza aggiunta
+[opca]
+ROMA|La capitale
+MILANO|Capoluogo lombardo
+TORINO|Capoluogo piemontese, la Mole
+GENOVA|La Superba
+VENEZIA|La Serenissima
+FIRENZE|Culla del Rinascimento
+NAPOLI|Ai piedi del Vesuvio
+PALERMO|Capoluogo siciliano
+CAGLIARI|Capoluogo sardo
+BOLOGNA|La Dotta, la Grassa, la Rossa
+VERONA|Città di Romeo e Giulietta
+PADOVA|Città del Santo
+TRIESTE|Città della Bora
+TRENTO|Capoluogo trentino
+BOLZANO|Bozen, in tedesco
+PERUGIA|Capoluogo umbro
+ANCONA|Capoluogo marchigiano
+NAPOLI|Capoluogo campano
+POTENZA|Capoluogo lucano
+CATANZARO|Capoluogo calabrese
+CAMPOBASSO|Capoluogo molisano
+AQUILA|L'..., capoluogo abruzzese
+SIENA|Città del Palio
+LUCCA|Città delle mura
+ASSISI|Città di San Francesco
+CAPRI|Isola dei Faraglioni
+ISCHIA|Isola verde del golfo di Napoli
+ELBA|Isola dell'esilio di Napoleone
+SICILIA|Isola più grande del Mediterraneo
+SARDEGNA|Isola dei nuraghi
+VESUVIO|Vulcano di Napoli
+ALPI|Catena a nord
+APPENNINI|Spina dorsale d'Italia
+GARDA|Il lago più grande d'Italia
+COMO|Lago a forma di Y rovesciata
+TEVERE|Fiume di Roma
+ARNO|Fiume di Firenze
+ADRIATICO|Mare a est
+TIRRENO|Mare a ovest
+STIVALE|La forma dell'Italia
+LIGURIA|Regione delle Cinque Terre
+TOSCANA|Regione del Chianti
+PUGLIA|Il tacco dello stivale
+CALABRIA|La punta dello stivale
+MOLISE|La regione che c'è anche se non ci credono
+UMBRIA|Il cuore verde d'Italia
+MARCHE|Regione di Ancona
+VENETO|Regione di Venezia
+[teska]
+MATERA|Città dei Sassi
+ALBEROBELLO|Città dei trulli
+POSITANO|Perla della costiera amalfitana
+AMALFI|Antica repubblica marinara della costiera
+PORTOFINO|Borgo ligure dei vip
+TAORMINA|Teatro greco con vista sull'Etna
+SIRACUSA|Città di Archimede
+AGRIGENTO|Valle dei Templi
+CEFALU|Borgo normanno siciliano (senza accento)
+RAVENNA|Città dei mosaici
+RIMINI|Riviera romagnola
+URBINO|Città di Raffaello
+LORETO|Santuario della Santa Casa
+SPOLETO|Festival dei Due Mondi
+ORVIETO|Duomo sulla rupe
+TROPEA|La cipolla rossa
+MONTEROSSO|Una delle Cinque Terre
+VERNAZZA|Una delle Cinque Terre
+MANAROLA|Una delle Cinque Terre
+CORNIGLIA|Una delle Cinque Terre
+RIOMAGGIORE|Una delle Cinque Terre
+DOLOMITI|Monti Pallidi
+CERVINO|Matterhorn, per gli svizzeri
+GRAN|... Sasso d'Italia
+MAIELLA|Montagna madre d'Abruzzo
+SILA|Altopiano calabrese
+ASPROMONTE|Massiccio della punta dello stivale
+GARGANO|Lo sperone dello stivale
+SALENTO|Il tacco, Lecce e dintorni
+CILENTO|Parco nazionale campano
+LANGHE|Colline del Barolo
+FRANCIACORTA|Bollicine lombarde
+MAREMMA|Butteri e cavalli toscani
+VERSILIA|Riviera di Viareggio
+EOLIE|Isole di Stromboli e Lipari
+EGADI|Isole di Favignana
+LAMPEDUSA|Isola più a sud d'Italia, nelle Pelagie
+PANTELLERIA|Isola del passito
+STROMBOLI|Faro del Mediterraneo
+ADIGE|Fiume di Verona
+PIAVE|Fiume sacro alla patria
+TICINO|Fiume e cantone svizzero
+BRENTA|Fiume di Bassano
+TRASIMENO|Lago umbro di Annibale
+BOLSENA|Lago vulcanico del Lazio
+MAGGIORE|Lago tra Piemonte, Lombardia e Svizzera
+ISEO|Lago tra Bergamo e Brescia
+[strucna]
+BARD|Forte valdostano
+AOSTA|Augusta Praetoria
+SONDRIO|Capoluogo della Valtellina
+BELLUNO|Capoluogo delle Dolomiti venete
+GORIZIA|Città di confine con Nova Gorica
+PORDENONE|Provincia friulana
+ROVIGO|Capoluogo del Polesine
+POLESINE|Terra tra Adige e Po
+ROVERETO|Città della Campana dei Caduti
+BRESSANONE|Brixen, in tedesco
+MERANO|Città termale altoatesina
+CHIAVENNA|Valle lombarda vicino alla Svizzera
+LIVIGNO|Zona extradoganale della Valtellina
+VIGEVANO|Piazza Ducale degli Sforza
+CREMA|Città lombarda, Chiamami col tuo nome
+LODI|Città del ponte di Napoleone
+PIACENZA|Primogenita, prima città a votare l'unione al Piemonte
+FAENZA|Città delle ceramiche
+CARRARA|Città del marmo
+PIOMBINO|Porto per l'Elba
+VOLTERRA|Città dell'alabastro
+MONTALCINO|Città del Brunello
+PIENZA|Città ideale di Pio II
+GUBBIO|Corsa dei Ceri
+TODI|Borgo umbro sul Tevere
+NORCIA|Patria di San Benedetto
+SULMONA|Città dei confetti
+VASTO|Città adriatica abruzzese
+TERMOLI|Porto per le Tremiti
+TREMITI|Isole del Gargano
+TRANI|Cattedrale sul mare pugliese
+OSTUNI|La città bianca
+OTRANTO|Punto più a est d'Italia
+LEUCA|Santa Maria di ..., finibus terrae
+SCILLA|Mostro dello Stretto e borgo calabrese
+CARIDDI|Mostro dello Stretto, di fronte a Scilla
+PELORO|Capo di Messina
+PACHINO|Pomodorini siciliani
+NOTO|Barocco siciliano
+RAGUSA|Ibla, barocco siciliano
+MODICA|Cioccolato siciliano
+ALGHERO|La piccola Barcellona sarda
+NUORO|Patria di Grazia Deledda
+OLBIA|Porta della Costa Smeralda
+GALLURA|Regione sarda della Costa Smeralda
+ASINARA|Isola sarda degli asinelli bianchi

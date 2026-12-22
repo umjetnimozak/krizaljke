@@ -1,0 +1,113 @@
+# Cucina e vini — quarta aggiunta (solo parole nuove)
+[opca]
+FARFALLE|Pasta a fiocco
+LINGUINE|Alle vongole
+MACCHERONI|Pasta corta e bucata
+CONCHIGLIE|Pasta a forma di guscio
+DITALINI|Pastina per la minestra
+STELLINE|Pastina dei bambini
+PASTINA|In brodo quando hai l'influenza
+FETTUCCINE|Pasta all'uovo romana
+VERMICELLI|Spaghetti più grossi, alla napoletana
+MINESTRA|O mangi questa ...
+INVOLTINI|Fettine arrotolate e ripiene
+SPIEDINI|Infilati sullo stecco
+GRIGLIATA|Carne alla brace a Ferragosto
+COSTATA|Bistecca con l'osso
+FILETTO|Il taglio più tenero
+BRACIOLA|Fettina di maiale
+SALSICCIA|Si cuoce alla brace
+ZUCCA|Nei tortelli mantovani
+SPINACI|Rendevano forte Braccio di Ferro
+BROCCOLI|Verdura verde a cimette
+PORRO|Cugino della cipolla
+ASPARAGI|Di Bassano, bianchi
+ARANCIA|Spremuta del mattino
+MANDARINO|Si sbuccia a Natale
+MELA|Una al giorno toglie il medico di torno
+LAMPONI|Frutti di bosco rossi
+MIRTILLI|Frutti di bosco blu
+PROVOLA|Formaggio affumicato a pasta filata
+CAPRINO|Formaggio di capra
+SAVOIARDI|Nel tiramisù
+MERINGA|Albume e zucchero al forno
+MILLEFOGLIE|Dolce di sfoglia e crema
+BOMBOLONE|Ciambella fritta con la crema
+GASSATA|Acqua con le bollicine
+FRIZZANTE|Leggermente gassata
+ORZATA|Bibita di mandorle
+LIQUIRIZIA|Si mastica la radice
+BOTTIGLIA|Di vino, si stappa
+CAVATAPPI|Senza di lui niente vino
+FIASCO|Bottiglia impagliata del Chianti
+ETICHETTA|Si legge sulla bottiglia
+COLINO|Per filtrare
+FRUSTA|Per montare la panna
+COLTELLO|Taglia il pane
+TEGLIA|Per la pizza al forno
+ABBUFFATA|Il pranzo di Natale, di solito
+ANANAS|Sulla pizza, sacrilegio per molti
+KETCHUP|Sulla pasta? Mai!
+MASTERCHEF|Gara di cucina in TV
+[teska]
+ZITI|Pasta lunga e bucata, da spezzare
+CAVATELLI|Pasta del Sud fatta col dito
+MEZZEMANICHE|Pasta corta rigata
+CALAMARATA|Pasta ad anelli larghi
+SCIALATIELLI|Pasta fresca della costiera
+GARGANELLI|Pasta romagnola rigata col pettine
+PASSATELLI|In brodo, in Romagna
+TONNARELLI|Pasta romana, cacio e pepe
+CHITARRA|Spaghetti alla ..., abruzzesi
+PANZEROTTI|Fritti pugliesi ripieni
+ACQUACOTTA|Zuppa maremmana
+PAPPA|... al pomodoro
+MOLECCHE|Granchi fritti veneziani
+LUGANEGA|Salsiccia veneta e lombarda
+CIAUSCOLO|Salame spalmabile marchigiano
+SCALOGNO|Cipollina dal sapore delicato
+CAVOLFIORE|Cavolo bianco
+BIETOLE|Verdura a coste
+CACIOTTA|Formaggio dell'Italia centrale
+CRESCENZA|Formaggio fresco lombardo
+QUARTIROLO|Formaggio lombardo
+PRIMOSALE|Formaggio fresco siciliano
+GALANI|Chiacchiere veneziane
+CROSTOLI|Chiacchiere trentine e friulane
+BUGIE|Chiacchiere liguri e piemontesi
+CENCI|Chiacchiere toscane
+GRAFFA|Ciambella fritta napoletana
+CANNONCINO|Sfoglia ripiena di crema
+PROFITEROL|Bignè con la cioccolata
+CANESTRELLI|Biscotti a fiore liguri
+KRUMIRI|Biscotti di Casale Monferrato
+PANDOLCE|Dolce genovese di Natale
+PANPEPATO|Dolce speziato del Centro Italia
+AMERICANO|Campari, vermut e soda
+GARIBALDI|Campari e succo d'arancia
+SBAGLIATO|Negroni con lo spumante al posto del gin
+ROSSINI|Prosecco e fragole
+CEDRATA|Bibita al cedro
+STREGA|Liquore giallo di Benevento
+GALLIANO|Liquore giallo alla vaniglia
+NEGROAMARO|Vitigno salentino
+BONARDA|Rosso dell'Oltrepò
+DAMIGIANA|Grande bottiglione impagliato
+MEZZALUNA|Coltello per tritare
+PIROFILA|Per le lasagne al forno
+BARBIERI|Bruno, giudice di MasterChef
+LOCATELLI|Giorgio, chef italiano a Londra
+[strucna]
+BACIDIDAMA|Biscotti di Tortona
+BRUTTIMABUONI|Biscotti alle nocciole dal nome sincero
+MOSTACCIOLI|Dolci speziati natalizi del Sud
+SALAMELLA|Salsiccia mantovana
+MARASCHINO|Liquore di marasche, nato a Zara
+RATAFIA|Liquore di ciliegie abruzzese
+NERELLO|... Mascalese, rosso dell'Etna
+PASSERINA|Bianco marchigiano
+CORVINA|Vitigno della Valpolicella
+GRECHETTO|Bianco umbro
+VERDUZZO|Bianco friulano
+TRAMINER|Bianco di Termeno
+CASSERUOLA|Pentola con il manico lungo

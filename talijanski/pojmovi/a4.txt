@@ -1,0 +1,93 @@
+# Calcio e sport — quarta aggiunta (solo parole nuove)
+[opca]
+BOLOGNA|I rossoblù emiliani
+UDINESE|I bianconeri friulani
+PARMA|I crociati emiliani
+EMPOLI|Gli azzurri toscani
+LECCE|I giallorossi salentini
+SASSUOLO|I neroverdi emiliani
+PALERMO|I rosanero
+BARI|I galletti
+ROSANERO|I colori del Palermo
+GALLETTI|I giocatori del Bari
+DEA|L'Atalanta, per i tifosi
+GRIFONE|Simbolo del Genoa
+BISCIONE|Simbolo dell'Inter
+DIAVOLO|Simbolo del Milan
+ZEBRA|Simbolo della Juventus
+LUPA|Simbolo della Roma
+AQUILA|Simbolo della Lazio
+CIUCCIO|Simbolo del Napoli
+GIGLIO|Simbolo della Fiorentina
+GOLEADOR|Segna tanti gol
+CANNONIERE|Il bomber
+CUCCHIAIO|Rigore alla Totti
+PALLONETTO|Tiro a parabola sopra il portiere
+TUNNEL|Palla tra le gambe dell'avversario
+ASSIST|L'ultimo passaggio prima del gol
+SPOGLIATOIO|Ci si cambia prima della partita
+RITIRO|Precampionato estivo
+PRESTITO|Il giocatore va in un'altra squadra per un anno
+FANTACALCIO|Rovina il lunedì a mezza Italia
+COREOGRAFIA|Spettacolo della curva
+ABBONAMENTO|Per tutte le partite in casa
+VINCI|Roberta, la semifinale di New York 2015
+[teska]
+DONADONI|Roberto, ala del Milan e poi CT
+ALBERTINI|Demetrio, regista del Milan
+COSTACURTA|Billy, difensore del Milan
+ZENGA|Walter, l'Uomo Ragno
+PAGLIUCA|Gianluca, portiere di USA '94
+SIGNORI|Beppe, bomber della Lazio
+BATISTUTA|Batigol della Fiorentina
+RONALDO|Il Fenomeno all'Inter
+IBRA|Zlatan, per i tifosi
+ZIDANE|Zizou, regista della Juve
+CARECA|Brasiliano del Napoli di Maradona
+HAMSIK|Marek, capitano del Napoli
+OSIMHEN|Victor, bomber dello scudetto 2023 del Napoli
+LAUTARO|Martinez, il Toro dell'Inter
+DEROSSI|Daniele, Capitan Futuro
+TONALI|Sandro, centrocampista bresciano
+BASTONI|Alessandro, difensore dell'Inter
+BAGNAIA|Pecco, campione del mondo MotoGP
+BEZZECCHI|Marco, pilota riminese
+DOVIZIOSO|Andrea, il Dovi
+SIMONCELLI|Marco, il Sic
+FISICHELLA|Giancarlo, pilota romano di F1
+TRULLI|Jarno, pilota abruzzese di F1
+COBOLLI|Flavio, tennista azzurro
+SONEGO|Lorenzo, tennista torinese
+BRIGNONE|Federica, regina della Coppa del mondo di sci
+PARIS|Dominik, discesista altoatesino
+INNERHOFER|Christof, sciatore di Brunico
+PALTRINIERI|Greg, mezzofondo in vasca
+CECCON|Thomas, dorsista
+ROSOLINO|Massimiliano, nuotatore
+QUADARELLA|Simona, nuotatrice romana
+BASSO|Ivan, due Giri d'Italia
+CUNEGO|Damiano, Giro d'Italia 2004
+VIVIANI|Elia, velocista su pista e strada
+MAY|Fiona, salto in lungo
+DAMILANO|Maurizio, oro nella marcia a Mosca 1980
+PALMISANO|Antonella, oro nella marcia a Tokyo
+STANO|Massimo, oro nella marcia a Tokyo
+OLIVA|Patrizio, pugile napoletano
+MONTANO|Aldo, sciabolatore livornese
+TRILLINI|Giovanna, fiorettista di Jesi
+ZAYTSEV|Ivan, lo Zar del volley
+EGONU|Paola, stella del volley
+BELINELLI|Marco, campione NBA nel 2014
+GALLINARI|Danilo, il Gallo del basket
+MILLE|... Miglia
+[strucna]
+BARGNANI|Andrea, prima scelta NBA nel 2006
+CAPOCANNONIERE|Il miglior marcatore del campionato
+ELASTICO|Dribbling col piede che va e torna
+SVINCOLATO|Giocatore senza contratto
+FUMOGENI|Colorano la curva, ma sono vietati
+SAVOLDELLI|Paolo, il Falco in discesa
+CICLOCROSS|Bicicletta nel fango
+FIORAVANTI|Domenico, oro nella rana a Sydney
+CERIONI|Stefano, fiorettista e poi CT
+CARUSO|Damiano, secondo al Giro 2021

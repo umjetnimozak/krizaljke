@@ -1,0 +1,139 @@
+# Cultura generale — terza aggiunta
+[opca]
+PINOCCHIO|Il naso gli cresce con le bugie
+GEPPETTO|Il falegname babbo di Pinocchio
+GRILLO|... parlante
+BEFANA|Vien di notte con le scarpe tutte rotte
+NATALE|Si festeggia il 25 dicembre
+PASQUA|Uova di cioccolato
+FERRAGOSTO|Il 15 agosto
+CARNEVALE|Ogni scherzo vale
+VESPA|Scooter della Piaggio
+LAMBRETTA|Scooter rivale della Vespa
+CINQUECENTO|La piccola Fiat
+NUTELLA|Crema di nocciole di Alba
+MOKA|Caffettiera della Bialetti
+ESPRESSO|Caffè al banco
+PIAZZA|Il salotto della città
+CAMPANILE|Torre della chiesa
+FONTANA|Di Trevi, ci si getta la moneta
+PASSEGGIATA|Il giro serale in centro
+CIAO|Saluto italiano nel mondo
+MAMMA|Mia, per chi si stupisce
+BACIO|Perugina, col bigliettino
+SCUOLA|Ci si va col grembiule
+PAGELLA|Arriva a fine quadrimestre
+COMPITI|Per le vacanze, sempre troppi
+ESTATE|Stagione del mare
+INVERNO|Stagione della neve
+AUTUNNO|Cadono le foglie
+PRIMAVERA|Sbocciano i fiori
+OMBRELLO|Si dimentica sempre quando piove
+TELEFONO|Squilla
+TELEVISORE|Il piccolo schermo
+COMPUTER|Si accende e si spegne per ripararlo
+PASSWORD|Te la sei scordata un'altra volta
+SELFIE|Foto a se stessi
+EMOJI|Faccina nel messaggio
+WIFI|La prima cosa che chiedi in albergo
+LUNEDI|Il giorno più odiato (senza accento)
+VENERDI|Il giorno più atteso (senza accento)
+DOMENICA|Pranzo dalla nonna
+SVEGLIA|Suona sempre troppo presto
+PISOLINO|Riposino dopo pranzo
+CALZINO|Sparisce in lavatrice
+TELECOMANDO|Sempre sotto il cuscino del divano
+SUOCERA|La mamma del coniuge
+DIETA|Si comincia sempre lunedì
+[teska]
+COLLODI|Carlo, autore di Pinocchio
+MANZONI|I promessi sposi
+LEOPARDI|L'infinito
+CARDUCCI|Primo Nobel italiano per la letteratura
+PIRANDELLO|Sei personaggi in cerca d'autore
+DELEDDA|Grazia, Nobel 1926
+MONTALE|Ossi di seppia
+QUASIMODO|Ed è subito sera
+UNGARETTI|M'illumino d'immenso
+CALVINO|Italo, Il barone rampante
+MORAVIA|Gli indifferenti
+SCIASCIA|Il giorno della civetta
+ECO|Umberto, Il pendolo di Foucault
+CAMILLERI|Il commissario Montalbano
+MONTALBANO|Commissario di Vigata
+VIGATA|Città immaginaria di Camilleri
+GOLDONI|La locandiera
+ALFIERI|Volli, sempre volli, fortissimamente volli
+FOSCOLO|Dei Sepolcri
+ARIOSTO|L'Orlando furioso
+TASSO|La Gerusalemme liberata
+VERGA|I Malavoglia
+DANNUNZIO|Gabriele, il Vate
+MARCONI|Guglielmo, la radio
+VOLTA|Alessandro, la pila
+FERMI|Enrico, la pila atomica
+MEUCCI|Antonio, il telefono prima di Bell
+MONTESSORI|Maria, il metodo per bambini
+LEVI|Rita, Nobel per la medicina 1986
+AVOGADRO|Il numero delle molecole
+FIBONACCI|La successione dei conigli
+TORRICELLI|Il barometro
+GALVANI|Le rane e l'elettricità
+SPALLANZANI|Lazzaro, biologo dei pipistrelli
+GALILEI|Galileo, il cannocchiale puntato al cielo
+OLIVETTI|Macchine da scrivere di Ivrea
+PIRELLI|Pneumatici di Milano
+BARILLA|Pasta di Parma
+FERRERO|La Nutella di Alba
+BIALETTI|L'omino coi baffi della moka
+ARMANI|Giorgio, re della moda
+VERSACE|La Medusa della moda
+GUCCI|Moda fiorentina
+PRADA|Il diavolo la veste
+VALENTINO|Il rosso dello stilista
+[strucna]
+CANTICO|... delle creature di San Francesco
+ORLANDO|Innamorato per Boiardo, furioso per Ariosto
+GATTOPARDO|Romanzo di Tomasi di Lampedusa
+TOMASI|... di Lampedusa
+SVEVO|La coscienza di Zeno
+ZENO|Cosini, la coscienza di Svevo
+PAVESE|La luna e i falò
+FENOGLIO|Il partigiano Johnny
+GADDA|Quer pasticciaccio brutto de via Merulana
+BUZZATI|Il deserto dei Tartari
+PRIMO|Levi, Se questo è un uomo
+MORANTE|Elsa, La Storia
+GINZBURG|Natalia, Lessico famigliare
+MERINI|Alda, la poetessa dei Navigli
+PASCOLI|X Agosto
+GOZZANO|Guido, le buone cose di pessimo gusto
+TRILUSSA|Poeta romanesco
+BELLI|Giuseppe Gioachino, sonetti romaneschi
+PORTA|Carlo, poeta milanese
+RODARI|Gianni, Favole al telefono
+SALGARI|Sandokan
+SANDOKAN|La Tigre della Malesia
+CUORE|Romanzo di De Amicis
+DEAMICIS|Edmondo, Cuore
+FRANTI|Il cattivo di Cuore
+GARRONE|Il buono di Cuore
+STRAPAROLA|Le piacevoli notti
+BASILE|Giambattista, Lo cunto de li cunti
+BECCARIA|Dei delitti e delle pene
+VICO|Giambattista, corsi e ricorsi
+CROCE|Benedetto, filosofo
+GRAMSCI|Quaderni del carcere
+NATTA|Giulio, Nobel per la chimica 1963
+GOLGI|Camillo, Nobel 1906
+SEGRE|Emilio, l'antiprotone
+RUBBIA|Carlo, Nobel per la fisica 1984
+PARISI|Giorgio, Nobel per la fisica 2021
+DULBECCO|Renato, Nobel per la medicina 1975
+MAJORANA|Ettore, il fisico scomparso
+SCHIAPARELLI|Giovanni, i canali di Marte
+CASSINI|Giovanni Domenico, la divisione negli anelli di Saturno
+VESPUCCI|Amerigo, diede il nome all'America
+CABOTO|Giovanni, navigatore veneziano al servizio inglese
+VERRAZZANO|Esplorò la baia di New York
+NOBILE|Umberto, il dirigibile Italia

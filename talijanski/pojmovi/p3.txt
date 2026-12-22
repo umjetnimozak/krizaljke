@@ -1,0 +1,129 @@
+# Storia e arte — terza aggiunta
+[opca]
+CESARE|Giulio, il dado è tratto
+NERONE|Imperatore accusato dell'incendio di Roma
+AUGUSTO|Primo imperatore romano
+ROMOLO|Fondatore di Roma
+REMO|Gemello di Romolo
+LUPA|Allattò i gemelli
+COLOSSEO|Anfiteatro Flavio
+FORO|... romano
+PANTHEON|Tempio romano con la cupola forata
+LEGIONE|Reparto dell'esercito romano
+GLADIATORE|Combatteva nell'arena
+SENATO|... e popolo romano
+DANTE|Il sommo poeta
+PETRARCA|Laura era la sua musa
+BOCCACCIO|Il Decameron
+GIOTTO|La O perfetta
+LEONARDO|La Gioconda
+RAFFAELLO|La Scuola di Atene
+TIZIANO|Pittore veneziano del Cinquecento
+CARAVAGGIO|Luce e ombra nel Seicento
+BERNINI|Il colonnato di San Pietro
+CANOVA|Amore e Psiche, scultore
+DAVID|Di Michelangelo, a Firenze
+CUPOLA|Di Brunelleschi a Firenze
+AFFRESCO|Pittura su intonaco fresco
+MEDICI|Signori di Firenze
+GALILEO|Eppur si muove
+COLOMBO|Cristoforo, 1492
+POLO|Marco, Il Milione
+GARIBALDI|L'eroe dei due mondi
+MAZZINI|Giuseppe, Giovine Italia
+CAVOUR|Primo presidente del Consiglio d'Italia
+MILLE|La spedizione di Garibaldi
+UNITA|D'Italia, 1861 (senza accento)
+REGINA|Margherita, la pizza le rende omaggio
+PAPA|Il pontefice
+VATICANO|Il più piccolo Stato del mondo
+CASTELLO|Ha torri e fossato
+TORRE|Di Pisa, pendente
+DOGE|Governava Venezia
+GONDOLA|Barca di Venezia
+MOSAICO|Tessere colorate, a Ravenna
+MUSEO|Ci si va a vedere l'arte
+UFFIZI|Galleria di Firenze
+[teska]
+ETRUSCHI|Abitavano l'antica Toscana
+SANNITI|Popolo italico rivale di Roma
+ANNIBALE|Passò le Alpi con gli elefanti
+SCIPIONE|L'Africano, vincitore di Zama
+CICERONE|Oratore delle Catilinarie
+CATILINA|Congiurato contro Roma
+SPARTACO|Guidò la rivolta degli schiavi
+TRAIANO|La colonna con le guerre daciche
+ADRIANO|Il vallo in Britannia
+MARCAURELIO|L'imperatore filosofo
+COSTANTINO|In hoc signo vinces
+POMPEI|Sepolta dal Vesuvio nel 79
+ERCOLANO|L'altra città sepolta nel 79
+CANOSSA|Andare a ..., umiliarsi
+BARBAROSSA|Federico, sconfitto a Legnano
+LEGNANO|Battaglia del 1176
+GUELFI|Con il papa
+GHIBELLINI|Con l'imperatore
+SAVONAROLA|Il rogo delle vanità
+MACHIAVELLI|Il Principe
+LORENZO|Il Magnifico
+SFORZA|Signori di Milano
+GONZAGA|Signori di Mantova
+ESTE|Signori di Ferrara
+BORGIA|Cesare e Lucrezia
+DONATELLO|Il David di bronzo
+BOTTICELLI|La nascita di Venere
+MANTEGNA|Il Cristo morto
+GIORGIONE|La tempesta
+TINTORETTO|Pittore veneziano della Scuola di San Rocco
+VERONESE|Le nozze di Cana
+PALLADIO|Architetto delle ville venete
+VASARI|Le Vite dei pittori
+CELLINI|Il Perseo
+RISORGIMENTO|Dall'Italia divisa all'Unità
+TEANO|L'incontro tra Garibaldi e il re
+CAPORETTO|Disfatta del 1917
+PIAVE|Mormorava calmo e placido
+REPUBBLICA|Nata col referendum del 1946
+COSTITUZIONE|In vigore dal 1948
+[strucna]
+TARQUINIO|Il Superbo, ultimo re di Roma
+CINCINNATO|Tornò all'aratro dopo la dittatura
+GRACCHI|Tiberio e Gaio, riformatori
+SILLA|Dittatore rivale di Mario
+CRASSO|Il più ricco di Roma, nel triumvirato
+POMPEO|Magno, rivale di Cesare
+FARSALO|Cesare vi sconfisse Pompeo
+AZIO|Ottaviano vi vinse Antonio e Cleopatra
+TEODORICO|Re degli Ostrogoti a Ravenna
+ODOACRE|Depose l'ultimo imperatore d'Occidente nel 476
+LONGOBARDI|Re a Pavia
+TEODOLINDA|Regina longobarda di Monza
+MATILDE|Di Canossa
+VESPRI|Siciliani, 1282
+FEDERICO|Secondo, Stupor mundi
+CIOMPI|Rivolta dei lavoratori della lana a Firenze, 1378
+PAZZI|Congiura contro i Medici, 1478
+LEPANTO|Battaglia navale del 1571
+MASACCIO|La Trinità di Santa Maria Novella
+UCCELLO|Paolo, La battaglia di San Romano
+BEATO|... Angelico
+PIERO|... della Francesca
+ANTONELLO|... da Messina
+BRAMANTE|Primo architetto della nuova San Pietro
+BORROMINI|Rivale di Bernini
+CANALETTO|Vedute di Venezia
+TIEPOLO|Affreschi del Settecento veneziano
+HAYEZ|Il bacio
+FATTORI|Giovanni, macchiaiolo
+MACCHIAIOLI|Pittori toscani dell'Ottocento a macchie
+BOCCIONI|Umberto, futurista
+BALLA|Giacomo, futurista
+MARINETTI|Fondò il Futurismo
+DECHIRICO|Giorgio, pittura metafisica
+MODIGLIANI|Ritratti dal collo lungo
+MORANDI|Giorgio, nature morte di bottiglie
+FONTANA|Lucio, i tagli sulla tela
+BURRI|Alberto, i sacchi
+CUSTOZA|Battaglia del Risorgimento persa due volte
+SOLFERINO|Battaglia del 1859
+CALATAFIMI|Qui si fa l'Italia o si muore

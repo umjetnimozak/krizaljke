@@ -1,0 +1,139 @@
+# Cinema e TV — terza aggiunta
+[opca]
+FELLINI|Regista de La dolce vita
+SORDI|Alberto, Un americano a Roma
+LOREN|Sophia, Oscar per La ciociara
+BENIGNI|La vita è bella, Oscar 1999
+VERDONE|Carlo, regista e attore romano
+CINEMA|La settima arte
+POPCORN|Fanno rumore proprio nella scena più bella
+TRAILER|Anteprima del film
+SEQUEL|Il seguito di un film
+REMAKE|Nuova versione di un vecchio film
+CIAK|Si gira!
+REGIA|Il lavoro del regista
+ATTORE|Recita sul set
+ATTRICE|Recita sul set, al femminile
+COMICO|Fa ridere il pubblico
+DRAMMA|Genere che fa piangere
+HORROR|Film da guardare con le mani sugli occhi
+WESTERN|Film di cowboy
+CARTONE|... animato
+SIGLA|Apre la puntata
+SPOT|Pubblicità breve
+QUIZ|Gioco a domande in TV
+SCHERMO|Grande al cinema, piccolo in casa
+GIURIA|Assegna i premi del festival
+PALMA|D'oro a Cannes
+ORSO|D'oro a Berlino
+DIVA|Stella del cinema
+ZORRO|Firma con la Z
+TARZAN|Re della giungla
+BOND|James, agente 007
+ROCKY|Il pugile Balboa
+SHREK|Orco verde delle favole
+TITANIC|La nave di DiCaprio
+SPOILER|Ti rovina il finale
+DIVANO|Prima fila per le serie TV
+ZAPPING|Saltare da un canale all'altro
+BINGE|... watching: una stagione in una notte
+TRAMA|Intreccio del film
+FINALE|Non si racconta a chi non ha visto il film
+TITOLI|Scorrono alla fine
+COMPARSA|Attore senza battute
+STUNT|Controfigura acrobatica, in inglese
+MOSTRO|Spaventa nei film horror
+PELLICOLA|Il film su bobina
+PRIMA|Serata di debutto
+DOPPIAGGIO|Si fa in sala di registrazione
+SERIE|Si guarda a puntate
+PUNTATA|Episodio
+TELEFILM|Serie TV, all'antica
+[teska]
+MASTROIANNI|Marcello de La dolce vita
+GASSMAN|Vittorio de Il sorpasso
+TOGNAZZI|Ugo di Amici miei
+MANFREDI|Nino, Pane e cioccolata
+MONICELLI|Regista de La grande guerra
+MORRICONE|Ennio, musiche dei western di Leone
+VIRZI|Paolo, regista di Ovosodo
+MORETTI|Nanni, Caro diario
+TORNATORE|Regista di Nuovo Cinema Paradiso
+SORRENTINO|Regista de La grande bellezza
+GARRONE|Matteo, regista di Gomorra
+PASOLINI|Pier Paolo, Accattone
+VISCONTI|Regista de Il Gattopardo
+ANTONIONI|Regista di Blow-Up
+ROSSELLINI|Regista di Roma città aperta
+DESICA|Vittorio, Ladri di biciclette
+ZALONE|Checco, Quo vado?
+ALBANESE|Antonio, Cetto La Qualunque
+MUCCINO|Gabriele, L'ultimo bacio
+OZPETEK|Ferzan, Le fate ignoranti
+CORTELLESI|Paola, C'è ancora domani
+FAVINO|Pierfrancesco, Craxi in Hammamet
+ACCORSI|Stefano, Radiofreccia
+CINECITTA|La Hollywood sul Tevere
+LIDO|Ospita la Mostra di Venezia
+MOSTRA|Del cinema di Venezia
+GIFFONI|Festival del cinema per ragazzi
+NASTRO|... d'argento, premio dei critici
+CARRA|Raffaella del Tuca tuca
+BAUDO|Pippo, re di Sanremo
+BONGIORNO|Mike, Allegria!
+CORRADO|Conduttore de La Corrida
+FRIZZI|Fabrizio, L'eredità
+AMADEUS|Conduttore di Sanremo dal 2020 al 2024
+FIORELLO|Rosario, showman siciliano
+CARLUCCI|Milly, Ballando con le stelle
+DEFILIPPI|Maria, C'è posta per te
+VESPA|Bruno, Porta a porta
+QUARK|Programma di Piero Angela
+MEDIASET|Le sue TV sono a Cologno Monzese
+CAROSELLO|Dopo di lui, a letto i bambini
+STRISCIA|... la notizia
+ZELIG|Cabaret in TV
+TELEGATTO|Premio di Sorrisi e Canzoni
+FANTOZZI|Il ragioniere di Paolo Villaggio
+VILLAGGIO|Paolo, interprete di Fantozzi
+CALIMERO|Pulcino nero di Carosello
+TROISI|Massimo, Il postino
+PIERACCIONI|Leonardo, Il ciclone
+SALVATORES|Gabriele, Mediterraneo
+BERTOLUCCI|Regista de L'ultimo imperatore
+ARGENTO|Dario, Profondo rosso
+[strucna]
+AMARCORD|Di Fellini, Oscar 1975
+SATYRICON|Fellini, dal romanzo di Petronio
+SCIUSCIA|De Sica, premiato con un Oscar speciale
+BELLISSIMA|Visconti con Anna Magnani
+MAGNANI|Anna, Oscar per La rosa tatuata
+CARDINALE|Claudia de Il Gattopardo
+LOLLOBRIGIDA|Gina, la Bersagliera di Pane, amore e fantasia
+VITTI|Monica, musa di Antonioni
+MELATO|Mariangela, Travolti da un insolito destino
+GIANNINI|Giancarlo, Pasqualino Settebellezze
+VOLONTE|Gian Maria, Indagine su un cittadino al di sopra di ogni sospetto
+NUTI|Francesco, attore e regista di Prato
+MEDITERRANEO|Salvatores, Oscar 1992
+BAVA|Mario, maestro dell'horror italiano
+FULCI|Lucio, horror all'italiana
+CORBUCCI|Sergio, regista di Django
+DJANGO|Western di Corbucci
+TRINITA|Lo chiamavano ...
+GIALLO|Thriller all'italiana
+PEPLUM|Film di gladiatori e sandali
+MACISTE|Forzuto nato in Cabiria
+CABIRIA|Kolossal muto di Pastrone
+ZAVATTINI|Cesare, sceneggiatore di De Sica
+FLAIANO|Ennio, sceneggiatore di Fellini
+ROTA|Nino, musiche di Fellini
+FILINI|Collega di Fantozzi
+PINA|Moglie di Fantozzi
+MARIANGELA|Figlia di Fantozzi
+NEOREALISMO|Rossellini, De Sica, Visconti
+SCENEGGIATURA|Copione del film
+MOVIOLA|Vecchia macchina per il montaggio
+CARRELLATA|Ripresa con la macchina in movimento
+CAMEO|Breve apparizione di una star
+STORYBOARD|Il film disegnato a vignette

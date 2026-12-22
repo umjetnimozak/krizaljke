@@ -1,0 +1,132 @@
+# Cinema e TV — quarta aggiunta (solo parole nuove)
+[opca]
+BOTTEGHINO|Ci si comprano i biglietti, e misura il successo
+INCASSO|Lo conta il produttore
+ANTEPRIMA|Proiezione prima dell'uscita
+RECENSIONE|Il giudizio del critico
+CRITICO|Dà le stelle ai film
+CINEFILO|Ha visto tutti i film di Kubrick
+CAMERINO|Ci si trucca l'attore
+TRUCCO|Lo fa il truccatore
+COSTUME|Lo indossa l'attore in scena
+PARRUCCA|Capelli finti di scena
+SCENOGRAFIA|Il mondo costruito sul set
+RIFLETTORI|Luci puntate sulla star
+PREMIERE|Prima con tappeto rosso
+TELEGIORNALE|Le notizie in TV
+ANIME|Cartoni giapponesi
+SUPEREROE|Ha un mantello e salva il mondo
+VAMPIRO|Dracula, per esempio
+DRACULA|Il conte vampiro
+ZOMBI|Morti che camminano
+FANTASMA|Si traveste da lenzuolo
+ALIENO|Arriva dallo spazio
+NINJA|Guerriero giapponese in nero
+PIRATA|Benda sull'occhio e uncino
+COWBOY|Cappello, cavallo e lazo
+SCERIFFO|Ha la stella sul petto
+DUELLO|A mezzogiorno nel western
+SPIA|Agente segreto
+DETECTIVE|Investigatore privato
+GANGSTER|Criminale dei film americani
+INSEGUIMENTO|Scena con le auto a tutta velocità
+GIRAFFA|L'asta col microfono sul set
+FOTOGRAMMA|Un'immagine della pellicola
+INQUADRATURA|Ciò che vede la cinepresa
+DISSOLVENZA|Passaggio sfumato tra due scene
+FLASHBACK|Salto nel passato
+RALLENTATORE|Al ..., la scena lenta
+MUTO|Il cinema senza sonoro
+SONORO|Arrivò al cinema dopo il muto
+TELEVOTO|Si vota col telefono
+CONCORRENTE|Gioca al quiz
+MONTEPREMI|Quanto si può vincere
+SOUBRETTE|Canta e balla nel varietà
+BALLETTO|Danza in TV
+INVIATO|Il giornalista sul posto
+DOCUMENTARIO|Film sulla natura o sulla storia
+ANIMAZIONE|Cinema dei cartoni
+TELEVIDEO|Pagine di testo sulla TV
+ROMA|... città aperta
+LADRI|... di biciclette
+[teska]
+SANDRELLI|Stefania, Divorzio all'italiana
+BELLUCCI|Monica, Malena
+BUY|Margherita, attrice romana
+GOLINO|Valeria, attrice napoletana
+SCAMARCIO|Riccardo, Tre metri sopra il cielo
+GERMANO|Elio, interprete di Leopardi ne Il giovane favoloso
+MARINELLI|Luca, Martin Eden
+GASSMANN|Alessandro, figlio di Vittorio
+MASTANDREA|Valerio, attore romano
+GIALLINI|Marco, attore romano
+SANTAMARIA|Claudio, Lo chiamavano Jeeg Robot
+FERILLI|Sabrina, La grande bellezza
+BANFI|Lino, L'allenatore nel pallone
+POZZETTO|Renato, Il ragazzo di campagna
+ANTONELLI|Laura, Malizia
+FRASSICA|Nino, il maresciallo Cecchini
+SCOTTI|Gerry, Chi vuol essere milionario?
+TORTORA|Enzo, Portobello
+PORTOBELLO|Programma di Enzo Tortora col pappagallo
+VIANELLO|Raimondo, con Sandra Mondaini
+MONDAINI|Sandra, con Raimondo Vianello
+CLERICI|Antonella, La prova del cuoco
+CHIAMBRETTI|Piero, showman torinese
+VENTURA|Simona, L'isola dei famosi
+BONCOMPAGNI|Gianni, Non è la Rai
+ARBORE|Renzo, Indietro tutta!
+VALERI|Franca, la signorina snob
+MONTESANO|Enrico, attore romano
+TEOCOLI|Teo, comico milanese
+VELINA|Ballerina di Striscia la notizia
+TAPIRO|D'oro, consegnato da Striscia
+VITELLONI|I ... di Fellini
+BIDONE|Il ..., Fellini 1955
+CASANOVA|Il ... di Federico Fellini
+GINGER|... e Fred, di Fellini
+MALENA|Tornatore con Monica Bellucci
+BAARIA|Tornatore, ambientato a Bagheria (senza accento)
+STROMBOLI|Rossellini con Ingrid Bergman
+PAISA|Rossellini, 1946 (senza accento)
+GERMANIA|... anno zero
+ACCATTONE|Primo film di Pasolini
+MEDEA|Pasolini con la Callas
+NOVECENTO|Bertolucci, epopea emiliana
+CONFORMISTA|Il ... di Bertolucci
+DIVORZIO|... all'italiana
+SEDOTTA|... e abbandonata
+MOSTRI|I ... di Dino Risi
+PROFUMO|... di donna, Dino Risi
+BRANCALEONE|L'armata ...
+PERFETTI|... sconosciuti
+SOLE|... a catinelle, Checco Zalone
+TOLO|... Tolo, Checco Zalone
+UOMINI|... e donne
+AMICI|Talent show di Maria De Filippi
+FRATELLO|Grande ...
+ISOLA|... dei famosi
+AFFARI|... tuoi
+EREDITA|L'..., gioco serale di Rai 1 (senza accento)
+PASSAPAROLA|Gioco con le letterine
+[strucna]
+INCOM|La Settimana ..., cinegiornale
+VOLPI|Coppa ... per gli attori a Venezia
+ANSELMI|Guido, protagonista di Otto e mezzo
+JEP|... Gambardella
+ANITA|... Ekberg nella Fontana di Trevi
+TREVI|La fontana de La dolce vita
+TUCO|Il brutto, per Sergio Leone
+SENTENZA|Il cattivo, per Sergio Leone
+BIONDO|Il buono, per Sergio Leone
+ARMONICA|L'uomo di C'era una volta il West
+GEMMA|Giuliano, eroe dello spaghetti western
+NERO|Franco, il primo Django
+MERLI|Maurizio, commissario dei poliziotteschi
+FRACCHIA|Giandomenico ..., l'altro personaggio di Villaggio
+CALBONI|Il collega fanfarone di Fantozzi
+SILVANI|La signorina ..., amore di Fantozzi
+MASCETTI|Il conte di Amici miei
+PEROZZI|Il giornalista di Amici miei
+SUPERCAZZOLA|Parola senza senso del conte Mascetti
+PEPPINO|... De Filippo, spalla di Totò

@@ -1,0 +1,136 @@
+# Cucina e vini — terza aggiunta
+[opca]
+PIZZA|Margherita o marinara
+PASTA|Al dente, per favore
+SUGO|Condimento della pasta
+RAGU|Bolognese (senza accento)
+PESTO|Genovese, col basilico
+BASILICO|Va nel pesto
+ORIGANO|Sulla pizza marinara
+AGLIO|Soffritto, e i vampiri scappano
+CIPOLLA|Fa piangere chi la taglia
+CAROTA|Va nel soffritto
+SEDANO|Con carota e cipolla nel soffritto
+LASAGNA|Pasta al forno a strati
+GNOCCHI|Di patate, il giovedì a Roma
+RISOTTO|Alla milanese, con lo zafferano
+POLENTA|Di mais, al Nord
+GELATO|Cono o coppetta
+CAFFE|Espresso al bar (senza accento)
+CORNETTO|Colazione al bar
+CAPPUCCINO|Dopo pranzo? Mai!
+TIRAMISU|Dolce al mascarpone (senza accento)
+CANNOLO|Dolce siciliano con la ricotta
+PANETTONE|Dolce di Natale milanese
+PANDORO|Dolce di Natale veronese
+COLOMBA|Dolce di Pasqua
+PROSCIUTTO|Crudo o cotto
+SALAME|Si affetta sottile
+MORTADELLA|Di Bologna
+PARMIGIANO|Reggiano
+MOZZARELLA|Di bufala
+RICOTTA|Nei cannoli
+OLIO|Extravergine d'oliva
+ACETO|Balsamico di Modena
+VINO|Rosso o bianco
+CHIANTI|Vino toscano
+PROSECCO|Bollicine venete
+SPRITZ|Aperitivo arancione
+BRINDISI|Cin cin!
+CUOCO|Lavora ai fornelli
+FORNO|Per la pizza, a legna
+PENTOLA|Ci bolle l'acqua
+PADELLA|Per friggere
+MESTOLO|Per il brodo
+TEGAME|Pentola bassa
+TAVOLA|Apparecchiata per il pranzo
+PRANZO|Il pasto di mezzogiorno
+MERENDA|Pane e Nutella al pomeriggio
+NONNA|La cuoca migliore della famiglia
+SCARPETTA|Col pane, nel sugo rimasto
+[teska]
+CARBONARA|Guanciale, uovo e pecorino
+AMATRICIANA|Guanciale e pomodoro, da Amatrice
+CACIO|... e pepe
+GRICIA|Carbonara senza uovo, o amatriciana senza pomodoro
+GUANCIALE|Nella carbonara, non la pancetta
+PECORINO|Romano, formaggio di pecora
+GORGONZOLA|Erborinato lombardo
+TALEGGIO|Formaggio della Val Taleggio
+FONTINA|Formaggio valdostano
+ASIAGO|Formaggio veneto
+BURRATA|Cuore di panna pugliese
+SCAMORZA|Formaggio affumicato
+OSSOBUCO|Alla milanese, col midollo
+COTOLETTA|Alla milanese, impanata
+SALTIMBOCCA|Alla romana, con salvia
+CAPONATA|Melanzane in agrodolce siciliane
+ARANCINO|Palla di riso fritta, o arancina
+PIADINA|Romagnola, con lo squacquerone
+FOCACCIA|Genovese, con l'olio
+TORTELLINI|In brodo, a Bologna
+ORECCHIETTE|Con le cime di rapa
+TROFIE|Pasta ligure col pesto
+BUCATINI|All'amatriciana
+PAPPARDELLE|Al ragù di cinghiale
+FRITTATA|Uova in padella
+BRODO|Ci nuotano i tortellini
+SOFFRITTO|Cipolla, carota e sedano
+BAROLO|Il re dei vini, piemontese
+BRUNELLO|Di Montalcino
+AMARONE|Della Valpolicella
+LAMBRUSCO|Rosso frizzante emiliano
+PRIMITIVO|Di Manduria
+NEBBIOLO|Vitigno del Barolo
+SANGIOVESE|Vitigno del Chianti
+GRAPPA|Distillato di vinacce
+LIMONCELLO|Liquore della costiera
+AMARETTO|Di Saronno
+NEGRONI|Gin, vermut e bitter
+BELLINI|Prosecco e pesca, dell'Harry's Bar
+TARALLI|Snack pugliese ad anello
+[strucna]
+CASSATA|Dolce siciliano con la frutta candita
+SFOGLIATELLA|Riccia o frolla, napoletana
+PASTIERA|Dolce napoletano di Pasqua
+BABA|Napoletano, al rum (senza accento)
+ZEPPOLE|Di San Giuseppe
+STRUFFOLI|Palline col miele, a Natale
+SEADAS|Dolce sardo col formaggio e miele
+PARDULAS|Dolcetti sardi alla ricotta
+CANTUCCI|Biscotti di Prato da intingere nel vin santo
+RICCIARELLI|Dolci di Siena alle mandorle
+PANFORTE|Dolce di Siena
+TORRONE|Di Cremona, a Natale
+BICERIN|Caffè, cioccolato e crema torinese
+BAGNACAUDA|Salsa piemontese d'aglio e acciughe
+VITELLO|... tonnato
+CASSOEULA|Maiale e verza, alla milanese
+PIZZOCCHERI|Della Valtellina
+CANEDERLI|Gnocchi di pane altoatesini
+POLPETTE|Alla napoletana, col ragù
+BOTTARGA|Uova di muggine sarde
+NDUJA|Salame piccante calabrese
+LARDO|Di Colonnata
+CULATELLO|Di Zibello
+BRESAOLA|Della Valtellina
+SPECK|Prosciutto affumicato altoatesino
+CAPOCOLLO|Salume calabrese o pugliese
+MISSOLTINI|Agoni essiccati del lago di Como
+SARDE|... a beccafico
+PANZANELLA|Pane raffermo e pomodoro toscani
+RIBOLLITA|Zuppa toscana di pane e cavolo nero
+CACIUCCO|Zuppa di pesce livornese
+BOLLITO|... misto alla piemontese
+MOSTARDA|Di Cremona, col bollito
+AGNOLOTTI|Pasta ripiena piemontese
+CULURGIONES|Ravioli sardi chiusi a spiga
+MALLOREDDUS|Gnocchetti sardi
+PASSITO|Di Pantelleria
+MARSALA|Vino liquoroso siciliano
+SAGRANTINO|Di Montefalco
+VERMENTINO|Bianco di Sardegna e Liguria
+FIANO|Di Avellino
+FALANGHINA|Bianco campano
+AGLIANICO|Rosso del Vulture
+SOMMELIER|Ti spiega il vino

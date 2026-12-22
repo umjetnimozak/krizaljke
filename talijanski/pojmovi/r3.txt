@@ -1,0 +1,149 @@
+# Musica italiana — terza aggiunta
+[opca]
+SANREMO|Il festival della canzone italiana
+ARISTON|Teatro del festival di Sanremo
+VASCO|Rossi, Vita spericolata
+LIGA|Ligabue, per i fan
+NEK|Laura non c'è
+MINA|La tigre di Cremona
+CELENTANO|Il molleggiato
+MORANDI|Gianni, Uno su mille
+ZUCCHERO|Fornaciari, bluesman emiliano
+JOVA|Jovanotti, per gli amici
+PAUSINI|Laura, La solitudine
+ELISA|Luce (tramonti a nord est)
+RAMAZZOTTI|Eros, Più bella cosa
+EROS|Ramazzotti di nome
+DALLA|Lucio, Caruso
+BATTISTI|Lucio, Emozioni
+DEANDRE|Fabrizio, Bocca di rosa
+GUCCINI|Francesco, La locomotiva
+VENDITTI|Antonello, Notte prima degli esami
+BAGLIONI|Claudio, Questo piccolo grande amore
+MODUGNO|Domenico, Nel blu dipinto di blu
+VOLARE|Oh oh, cantare oh oh oh oh
+MANESKIN|Vinsero l'Eurovision nel 2021
+MAHMOOD|Soldi, Sanremo 2019
+BLANCO|Brividi, con Mahmood
+TENORE|Pavarotti, per esempio
+PAVAROTTI|Luciano, Nessun dorma negli stadi
+BOCELLI|Andrea, Con te partirò
+CARUSO|Enrico, tenore leggendario
+VERDI|Giuseppe, Nabucco
+PUCCINI|Giacomo, Tosca
+ROSSINI|Il barbiere di Siviglia
+SCALA|Teatro dell'opera di Milano
+BANDA|Suona in piazza alla festa del paese
+CORO|Canta tutto insieme
+DISCO|Vinile o d'oro
+RADIO|Ci si ascolta musica in auto
+CANZONE|Si canta
+RITMO|Battito della musica
+MANDOLINO|Strumento napoletano
+CHITARRA|Ha sei corde
+VIOLINO|Stradivari ne costruì di famosi
+ORGANO|Suona in chiesa
+FLAUTO|Magico per Mozart
+TROMBA|Strumento d'ottone
+ARIA|Brano solista d'opera
+DUETTO|Canto a due voci
+NOTA|Do, re o mi
+KARAOKE|Canti leggendo le parole sullo schermo
+STONATO|Canta solo sotto la doccia, per fortuna
+VINILE|Il disco che è tornato di moda
+CUFFIE|Musica solo per le tue orecchie
+PLAYLIST|Le canzoni in fila
+RITORNELLO|Si ripete dopo ogni strofa
+STROFA|Parte della canzone
+TORMENTONE|La canzone dell'estate che non ti esce di testa
+[teska]
+PFM|Premiata Forneria Marconi
+POOH|Uomini soli, Sanremo 1990
+NOMADI|Io vagabondo
+LITFIBA|Rock fiorentino di Pelù
+PELU|Piero, voce dei Litfiba
+SUBSONICA|Band elettronica torinese
+NEGRAMARO|Band salentina di Giuliano Sangiorgi
+MODA|Band di Kekko Silvestre
+FERRO|Tiziano, Xdono
+ULTIMO|Cantautore romano di Pianeti
+CARMEN|Consoli, la cantantessa
+ANNALISA|Cantante di Mon amour
+ELODIE|Andromeda, Sanremo 2020
+GEOLIER|Rapper napoletano
+SFERA|... Ebbasta, trapper
+LAZZA|Rapper milanese
+GHALI|Rapper di Cara Italia
+FEDEZ|Rapper milanese
+BATTIATO|Franco, Centro di gravità permanente
+CONTE|Paolo, autore di Azzurro
+AZZURRO|Di Paolo Conte, cantata da Celentano
+GAETANO|Rino, Gianna
+GIANNA|Canzone di Rino Gaetano
+TENCO|Luigi, Ciao amore ciao
+PAOLI|Gino, Il cielo in una stanza
+VECCHIONI|Roberto, Samarcanda
+GABER|Giorgio, il teatro canzone
+JANNACCI|Enzo, Vengo anch'io. No, tu no
+RENATO|Zero, di nome
+MARTINI|Mia, Almeno tu nell'universo
+BERTE|Loredana, Non sono una signora
+VANONI|Ornella, L'appuntamento
+MILVA|La pantera di Goro
+PRAVO|Patty, La bambola
+TOSCA|Opera di Puccini
+NABUCCO|Va' pensiero
+AIDA|Verdi, all'Arena di Verona
+NORMA|Opera di Bellini
+OTELLO|Verdi, da Shakespeare
+FALSTAFF|L'ultima opera di Verdi
+RIGOLETTO|La donna è mobile
+TRAVIATA|Violetta di Verdi
+BOHEME|Opera di Puccini con Mimì
+TURANDOT|Nessun dorma
+[strucna]
+STRADIVARI|Antonio, liutaio cremonese
+GUARNERI|Famiglia di liutai cremonesi
+VIVALDI|Le quattro stagioni
+CORELLI|Arcangelo, concerti grossi
+MONTEVERDI|L'Orfeo, 1607
+PALESTRINA|Giovanni Pierluigi da ...
+SCARLATTI|Domenico, sonate per clavicembalo
+PAGANINI|Non ripete, dice il proverbio
+CLEMENTI|Muzio, sonatine per pianoforte
+BELLINI|Vincenzo, compositore di Norma
+DONIZETTI|L'elisir d'amore
+MASCAGNI|Cavalleria rusticana
+LEONCAVALLO|Pagliacci
+PONCHIELLI|La Gioconda
+BOITO|Arrigo, Mefistofele
+RESPIGHI|Pini di Roma
+BERIO|Luciano, Sinfonia
+NONO|Luigi, compositore veneziano
+EINAUDI|Ludovico, Nuvole bianche
+ALLEGRI|Gregorio, Miserere
+ALLEGRO|Tempo vivace
+ADAGIO|Tempo lento
+ANDANTE|Tempo moderato
+PRESTO|Tempo velocissimo
+LARGO|Tempo molto lento
+LENTO|Tempo ...
+FORTE|Da suonare con forza
+CODA|Finale del brano
+RONDO|Forma musicale col ritornello
+FUGA|Le voci si rincorrono, come in Bach
+CANONE|Fra' Martino, a più voci
+LIBRETTO|Testo dell'opera
+CADENZA|Passaggio virtuosistico del solista
+LOGGIONE|Galleria alta della Scala, temuta dai cantanti
+TARANTELLA|Danza veloce del Sud
+PIZZICA|Danza salentina
+TAMMURRIATA|Danza campana con la tammorra
+STORNELLO|Canto popolare romano o toscano
+LIUTO|Antenato della chitarra
+SPINETTA|Piccolo clavicembalo
+OCARINA|Di Budrio
+ZAMPOGNA|Cornamusa del Sud, suona a Natale
+FISARMONICA|Si produce a Castelfidardo
+SCACCIAPENSIERI|Strumento siciliano tra i denti
+CANTAUTORE|Scrive e canta le sue canzoni

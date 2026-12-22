@@ -1,0 +1,123 @@
+# Geografia d'Italia — quarta aggiunta (solo parole nuove)
+[opca]
+EMILIA|Con la Romagna, una regione
+ROMAGNA|Con l'Emilia, una regione
+MONZA|Capoluogo della Brianza
+BRIANZA|Tra Milano e Lecco, terra di mobilifici
+IMOLA|Città romagnola dell'autodromo
+JESOLO|Spiaggia veneta
+RIMINI|Spiaggia romagnola
+FANO|Città marchigiana del carnevale
+PISTOIA|Toscana, tra Firenze e Lucca
+MASSA|Con Carrara, una provincia
+ALESSANDRIA|Capoluogo piemontese del Borsalino
+CIVITAVECCHIA|Porto di Roma
+FIUMICINO|Aeroporto di Roma
+POZZUOLI|Città dei Campi Flegrei
+EBOLI|Cristo si è fermato a ...
+MONOPOLI|Città pugliese, come il gioco
+POLIGNANO|... a Mare, città di Modugno
+GELA|Città siciliana fondata dai Greci
+CARPI|Città emiliana del tessile
+JESI|Città di Federico II
+SENIGALLIA|Velluto, spiaggia marchigiana
+CHIAVARI|Le sedie della riviera ligure
+ALASSIO|Il muretto della riviera ligure
+VENTIMIGLIA|Al confine con la Francia
+LUCANIA|L'antico nome della Basilicata
+[teska]
+SANNIO|Terra di Benevento
+CANAVESE|Terra di Ivrea
+MONFERRATO|Colline del Barbera
+ROERO|Colline di Alba oltre il Tanaro
+LOMELLINA|Risaie del Pavese
+OLTREPO|... Pavese (senza accento)
+VALSUGANA|Valle trentina del Brenta
+TUSCIA|Terra di Viterbo
+SABINA|Terra tra Rieti e Roma
+MARSICA|Terra di Avezzano
+CRETE|... senesi
+VALNERINA|Valle umbra della Nera
+IDRO|Lago bresciano
+RESIA|Lago col campanile sommerso
+GRIGNA|Montagna di Lecco
+RESEGONE|Il monte di Lecco dei Promessi sposi
+PRESANELLA|Gruppo montuoso trentino
+CRISTALLO|Monte di Cortina
+TOFANE|Monti di Cortina
+LAVAREDO|Tre Cime di ...
+MOTTARONE|Monte tra Lago Maggiore e Lago d'Orta
+SIBILLINI|Monti tra Marche e Umbria
+VETTORE|Cima dei Sibillini
+FALTERONA|Monte dove nasce l'Arno
+FUMAIOLO|Monte dove nasce il Tevere
+MATESE|Massiccio tra Molise e Campania
+OLONA|Fiume di Milano e Varese
+SERIO|Fiume di Bergamo
+BREMBO|Fiume della Valle Brembana
+CHIESE|Fiume del lago d'Idro
+TREBBIA|Fiume di Bobbio
+TARO|Fiume della Val ..., funghi porcini
+RUBICONE|Cesare lo attraversò
+MARECCHIA|Fiume di Rimini
+ESINO|Fiume di Jesi
+ATERNO|Fiume dell'Aquila
+GARIGLIANO|Fiume tra Lazio e Campania
+BRADANO|Fiume lucano
+SINNI|Fiume lucano
+BELICE|Valle siciliana del terremoto del 1968
+ALCANTARA|Gole siciliane
+FLUMENDOSA|Fiume sardo
+NATISONE|Fiume di Cividale
+VOGHERA|Città dell'Oltrepò
+TORTONA|Città piemontese dei baci di dama
+ACQUI|... Terme, piemontese
+MONDOVI|Città piemontese (senza accento)
+PINEROLO|Città piemontese della cavalleria
+CHIERI|Città piemontese vicino a Torino
+SARZANA|Città ligure della Lunigiana
+BIBIONE|Spiaggia veneta
+LIGNANO|... Sabbiadoro
+ABANO|... Terme, vicino a Padova
+SCHIO|Città vicentina della lana
+SASSUOLO|Città emiliana delle piastrelle
+VIGNOLA|Città emiliana delle ciliegie
+FABRIANO|Città marchigiana della carta
+FERMO|Capoluogo marchigiano
+LANCIANO|Città abruzzese del miracolo eucaristico
+AVEZZANO|Città della Marsica
+CASSINO|Ai piedi di Montecassino
+MILAZZO|Porto per le Eolie
+ACIREALE|Carnevale siciliano
+CALTAGIRONE|Città siciliana delle ceramiche
+BAGHERIA|Città delle ville barocche vicino a Palermo
+MONREALE|Duomo dei mosaici d'oro
+CORLEONE|Paese siciliano del Padrino
+IGLESIAS|Città sarda delle miniere
+[strucna]
+GALLARATE|Città vicino a Malpensa
+SARONNO|Città degli amaretti
+LEGNANO|Città lombarda della battaglia del 1176
+VARAZZE|Spiaggia ligure
+SESTRI|... Levante
+ORTONA|Porto abruzzese
+SORA|Città ciociara sul Liri
+EBOLI|Città salernitana
+AGROPOLI|Porta del Cilento
+PALINURO|Capo del nocchiero di Enea
+SAPRI|La spigolatrice di ...
+VENOSA|Patria di Orazio
+BITONTO|Città pugliese degli ulivi
+FASANO|Città pugliese dello zoo safari
+MANDURIA|Patria del Primitivo
+GALATINA|Città del tarantismo
+NARDO|Città salentina (senza accento)
+PATTI|Città messinese
+LICATA|Città agrigentina sul mare
+CARBONIA|Città sarda fondata nel 1938
+TEMPIO|... Pausania
+ARZACHENA|Comune della Costa Smeralda
+NETO|Fiume calabrese
+PLATANI|Fiume siciliano
+COGHINAS|Fiume e lago sardo
+ENZA|Fiume tra Parma e Reggio
