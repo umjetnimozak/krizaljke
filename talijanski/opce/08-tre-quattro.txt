@@ -392,7 +392,7 @@ RAPA|Testa di ...|L
 RAZZA|Specie|L
 REGINA|Delle api|L
 RENE|Filtra il sangue|L
-RESA|Arrendersi|S
+RESA|L'atto di arrendersi|S
 RESTO|Si riceve alla cassa|L
 RETTA|Linea dritta|L
 RICCO|Benestante|L

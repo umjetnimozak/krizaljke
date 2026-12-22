@@ -74,7 +74,7 @@ DONI|Regali|L
 DOSE|Quantità di medicina|S
 DOTE|Qualità, o beni della sposa|S
 DUCA|Nobile sopra il conte|S
-EDILE|Muratore, edile|S
+EDILE|Del settore delle costruzioni|S
 EGLI|Pronome di terza persona|S
 ELICA|Gira sul motore dell'aereo|S
 ELITE|Gruppo scelto|S

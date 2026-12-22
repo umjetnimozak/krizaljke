@@ -44,7 +44,7 @@ PRESO|Afferrato|L
 PROVATO|Messo alla prova|L
 RESO|Restituito|S
 RIMASTO|Restato|L
-RISO|Ridere|L
+RISO|Risata|L
 ROTTA|Spezzata|L
 SALITO|Montato|L
 SCELTO|Selezionato|L
@@ -161,7 +161,7 @@ ROTONDO|Tondo|L
 RUVIDO|Il contrario di liscio|L
 SACRO|Il contrario di profano|L
 SALATO|Il conto, quando è caro|L
-SANA|Salute|L
+SANA|In buona salute (femm.)|L
 SCURO|Il contrario di chiaro|L
 SECCA|Risposta ...|L
 SEMPLICE|Facile|L
