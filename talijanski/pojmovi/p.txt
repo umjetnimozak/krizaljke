@@ -175,7 +175,7 @@ MONTALE|Ossi di seppia
 QUASIMODO|Ed è subito sera
 SVEVO|La coscienza di Zeno
 DELEDDA|Grazia, Nobel sarda
-ECO|Il nome della rosa
+ECO|Scrisse Il nome della rosa
 MORAVIA|Gli indifferenti
 PAVESE|La luna e i falò
 LEVI|Primo, Se questo è un uomo

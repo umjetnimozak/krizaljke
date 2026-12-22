@@ -178,7 +178,6 @@ TENOR|Tenore, troncato|T
 VALOR|Valore, troncato|S
 VAPOR|Vapore, troncato|S
 AFFAR|Affare, troncato|S
-APRIL|Aprile, troncato|S
 BARBIER|Barbiere, troncato|S
 BRUCIAR|Bruciare, troncato|S
 CARCER|Carcere, troncato|S
@@ -190,7 +189,6 @@ PORTIER|Portiere, troncato|S
 QUARTIER|Quartiere, troncato|S
 SCIATOR|Sciatore, troncato|S
 SCRITTOR|Scrittore, troncato|S
-TRATTOR|Trattore, troncato|S
 VENDITOR|Venditore, troncato|S
 CIVIL|Civile, troncato|S
 COMUN|Comune, troncato|S
@@ -204,11 +202,3 @@ MUOR|Muore, troncato|S
 TIEN|Tiene, troncato|S
 VIEN|Viene, troncato|S
 VUOL|Vuole, troncato|S
-ETTOR|Ettore, troncato|T
-IREN|Irene, troncato|T
-VENER|Venere, troncato|S
-ERCOL|Ercole, troncato|S
-UDIN|Udine, troncato|T
-TEVER|Tevere, troncato|S
-LIGUR|Ligure, troncato|T
-CIL|Cile, troncato|T

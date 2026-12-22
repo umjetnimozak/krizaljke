@@ -5,7 +5,7 @@ VENIRE|Il contrario di andare|L
 FARE|Il verbo più usato in cucina e in ufficio|L
 DIRE|Tra il ... e il fare c'è di mezzo il mare|L
 DARE|Il contrario di avere|L
-STARE|Come ... ? Bene, grazie|L
+STARE|Lasciar ..., non insistere|L
 AVERE|Possedere|L
 ESSERE|Amletico dilemma: ... o non essere|L
 VEDERE|Si fa con gli occhi|L

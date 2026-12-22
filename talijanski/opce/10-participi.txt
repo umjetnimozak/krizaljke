@@ -195,67 +195,67 @@ VIVO|In vita|L
 VUOTA|Sgombra|L
 ZOPPO|Cammina male|L
 CALA|Diminuisce|L
-CANTA|Lui ...|L
-CERCA|Lui ...|L
-CORRE|Lui ...|L
-CREDE|Lui ...|L
-DEVE|Lui ...|L
-DICE|Lui ...|L
-DORME|Lui ...|L
+CANTA|Lui ... (cantare)|L
+CERCA|Lui ... (cercare)|L
+CORRE|Lui ... (correre)|L
+CREDE|Lui ... (credere)|L
+DEVE|Lui ... (dovere)|L
+DICE|Lui ... (dire)|L
+DORME|Lui ... (dormire)|L
 FINISCE|Tutto è bene quel che ...|L
-GIOCA|Lui ...|L
-GUARDA|Lui ...|L
-LAVORA|Lui ...|L
+GIOCA|Lui ... (giocare)|L
+GUARDA|Lui ... (guardare)|L
+LAVORA|Lui ... (lavorare)|L
 LEGGE|Lui ... un libro|L
-MANGIA|Lui ...|L
-METTE|Lui ...|L
-MUORE|Lui ...|L
+MANGIA|Lui ... (mangiare)|L
+METTE|Lui ... (mettere)|L
+MUORE|Lui ... (morire)|L
 NASCE|Il sole ...|L
-PARLA|Lui ...|L
+PARLA|Lui ... (parlare)|L
 PASSA|Tutto ...|L
-PENSA|Lui ...|L
-PERDE|Lui ...|L
+PENSA|Lui ... (pensare)|L
+PERDE|Lui ... (perdere)|L
 PIACE|Mi ...|L
-PORTA|Lui ...|L
-PRENDE|Lui ...|L
-RESTA|Lui ...|L
+PORTA|Lui ... (portare)|L
+PRENDE|Lui ... (prendere)|L
+RESTA|Lui ... (restare)|L
 SALE|Lui ... le scale|L
-SCRIVE|Lui ...|L
+SCRIVE|Lui ... (scrivere)|L
 SEMBRA|Pare|L
-SENTE|Lui ...|L
+SENTE|Lui ... (sentire)|L
 SERVE|È utile|L
 SOFFRE|Patisce|L
 SUONA|Il telefono ...|L
-TIENE|Lui ...|L
-TORNA|Lui ...|L
+TIENE|Lui ... (tenere)|L
+TORNA|Lui ... (tornare)|L
 TROVA|Chi cerca ...|L
-VEDE|Lui ...|L
-VIENE|Lui ...|L
+VEDE|Lui ... (vedere)|L
+VIENE|Lui ... (venire)|L
 VINCE|Chi la dura la ...|L
-VIVE|Lui ...|L
+VIVE|Lui ... (vivere)|L
 VOLA|Il tempo ...|L
-VUOLE|Lui ...|L
-AMANO|Loro ...|L
-CANTANO|Loro ...|L
-CORRONO|Loro ...|L
-DORMONO|Loro ...|L
-GIOCANO|Loro ...|L
-LEGGONO|Loro ...|L
-PARLANO|Loro ...|L
-VIVONO|Loro ...|L
-VOGLIONO|Loro ...|L
-AMIAMO|Noi ...|L
+VUOLE|Lui ... (volere)|L
+AMANO|Loro ... (amare)|L
+CANTANO|Loro ... (cantare)|L
+CORRONO|Loro ... (correre)|L
+DORMONO|Loro ... (dormire)|L
+GIOCANO|Loro ... (giocare)|L
+LEGGONO|Loro ... (leggere)|L
+PARLANO|Loro ... (parlare)|L
+VIVONO|Loro ... (vivere)|L
+VOGLIONO|Loro ... (volere)|L
+AMIAMO|Noi ... (amare)|L
 ANDIAMO|Su, ...!|L
-CANTIAMO|Noi ...|L
-FACCIAMO|Noi ...|L
-VEDIAMO|Noi ...|L
-AMATE|Voi ...|L
-ANDATE|Voi ...|L
-SAPETE|Voi ...|L
-VOLETE|Voi ...|L
-ARRIVA|Lui ...|L
+CANTIAMO|Noi ... (cantare)|L
+FACCIAMO|Noi ... (fare)|L
+VEDIAMO|Noi ... (vedere)|L
+AMATE|Voi ... (amare)|L
+ANDATE|Voi ... (andare)|L
+SAPETE|Voi ... (sapere)|L
+VOLETE|Voi ... (volere)|L
+ARRIVA|Lui ... (arrivare)|L
 ASPETTA|... un momento!|L
-BALLA|Lui ...|L
+BALLA|Lui ... (ballare)|L
 BRUCIA|Scotta|L
 CAMBIA|Muta|L
 CHIAMA|Telefona|L
@@ -263,23 +263,23 @@ CHIEDE|Domanda|L
 COSTA|Ha un prezzo|L
 CUOCE|Bolle in pentola|L
 ENTRA|Avanti, ...!|L
-ESCO|Io ...|L
+ESCO|Io ... (uscire)|L
 FUMA|Il camino ...|L
 GIRA|La testa ...|L
 LAVA|Pulisce|L
-NUOTA|Lui ...|L
+NUOTA|Lui ... (nuotare)|L
 PAGA|Stipendio|L
 PIOVE|Governo ladro|L
 RIDE|Ride bene chi ... ultimo|L
-SALTA|Lui ...|L
+SALTA|Lui ... (saltare)|L
 SBAGLIA|Chi non fa non ...|L
-SPERA|Lui ...|L
-STUDIA|Lui ...|L
+SPERA|Lui ... (sperare)|L
+STUDIA|Lui ... (studiare)|L
 TACE|Chi ... acconsente|L
-TEME|Lui ...|L
+TEME|Lui ... (temere)|L
 TIRA|Il vento ...|L
 VALE|Ne ... la pena|L
 VOTA|Alle elezioni|L
-OSA|Lui ...|S
-ODIA|Lui ...|S
+OSA|Lui ... (osare)|S
+ODIA|Lui ... (odiare)|S
 UNISCE|Collega|L

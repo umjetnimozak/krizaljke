@@ -73,7 +73,7 @@ OHM|Unità di misura della resistenza|S
 OLE|Grido di incitamento spagnolo|L
 ONU|Nazioni Unite|S
 ORO|Il metallo del primo posto|L
-OSE|Audace, osé|S
+OSE|Audace, spinto (senza accento)|S
 OVA|Uova, in latino|T
 OVO|Uovo, nel linguaggio poetico|T
 PAN|Dio greco dei boschi|S
