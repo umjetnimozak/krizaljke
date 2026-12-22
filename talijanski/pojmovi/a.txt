@@ -1,0 +1,271 @@
+# Calcio e sport
+[opca]
+CALCIO|Lo sport più amato in Italia
+GOL|Fa esultare la curva
+RIGORE|Tiro dagli undici metri
+PORTIERE|Para i tiri
+ATTACCANTE|Segna i gol
+DIFENSORE|Ferma gli avversari
+CENTROCAMPISTA|Gioca in mezzo al campo
+ALLENATORE|Il mister
+ARBITRO|Fischia i falli
+FALLO|Lo fischia l'arbitro
+CARTELLINO|Giallo o rosso
+FUORIGIOCO|Lo segnala il guardalinee
+CORNER|Calcio d'angolo
+TRAVERSA|Parte alta della porta
+PALO|Montante della porta
+RETE|Il gol, o la porta
+STADIO|San Siro o l'Olimpico
+CURVA|Settore degli ultras
+DERBY|Sfida cittadina
+SCUDETTO|Si cuce sulla maglia del campione d'Italia
+SERIEA|Il massimo campionato (in una parola)
+COPPA|Italia, o dei Campioni
+CHAMPIONS|La coppa dalle grandi orecchie
+MONDIALI|Si giocano ogni quattro anni
+AZZURRI|La nazionale italiana
+JUVENTUS|La Vecchia Signora
+INTER|Squadra nerazzurra
+MILAN|Squadra rossonera
+ROMA|Squadra giallorossa della capitale
+LAZIO|Squadra biancoceleste
+NAPOLI|Squadra partenopea
+FIORENTINA|Squadra viola
+TORO|Il Torino, per i tifosi
+GENOA|Il club più antico d'Italia
+SAMP|La Sampdoria, in breve
+ATALANTA|La Dea di Bergamo
+TIFOSO|Sostiene la squadra
+ULTRAS|Tifosi più accesi
+MAGLIA|Numero dieci
+PALLONE|Si calcia
+PARTITA|Novanta minuti più recupero
+TEMPO|Primo o secondo
+PAREGGIO|Uno a uno
+VITTORIA|Tre punti
+SCONFITTA|Zero punti
+CLASSIFICA|Chi sta in testa?
+CAMPIONATO|Torneo annuale
+MISTER|Così si chiama l'allenatore
+VAR|Rivede le azioni al video
+TOTTI|Il capitano giallorosso, numero 10
+BAGGIO|Il Divin Codino
+MALDINI|Bandiera rossonera
+BUFFON|Portiere campione del mondo nel 2006
+PIRLO|Regista del 2006, il Maestro
+DELPIERO|Pinturicchio bianconero (in una parola)
+ZOFF|Portiere campione del mondo nel 1982
+ROSSI|Paolo, Pablito
+GIRO|D'Italia, la corsa rosa
+TOUR|Il giro di Francia
+CICLISMO|Sport di Coppi e Bartali
+FERRARI|Il Cavallino Rampante
+FORMULA|Uno, la regina dei motori
+MONZA|Tempio della velocità
+PILOTA|Corre in Formula 1
+MOTOGP|Campionato delle moto (in una parola)
+ROSSI|Valentino, il Dottore
+TENNIS|Sport di Sinner
+SINNER|Jannik, campione altoatesino del tennis
+RACCHETTA|Si usa nel tennis
+SET|Parte di una partita di tennis
+ACE|Servizio vincente
+PALLAVOLO|Volley
+BASKET|Pallacanestro
+CANESTRO|Vale due o tre punti
+SCI|Sport di Tomba
+TOMBA|Alberto, la Bomba
+NUOTO|Sport di Pellegrini
+PELLEGRINI|Federica, la Divina del nuoto
+OLIMPIADI|Si svolgono ogni quattro anni
+MEDAGLIA|D'oro, d'argento o di bronzo
+ORO|Medaglia del primo
+PODIO|Primo, secondo e terzo
+MARATONA|Quarantadue chilometri
+CORSA|Atletica su pista
+SALTO|In alto o in lungo
+RECORD|Primato
+ATLETA|Sportivo
+SQUADRA|Undici giocatori nel calcio
+RUGBY|Sport della palla ovale
+GOLF|Sport delle buche
+BOXE|Pugilato
+JUDO|Arte marziale giapponese
+KARATE|Arte marziale delle cinture
+SCHERMA|Sport di fioretto e sciabola
+VELA|Regata
+CANOA|Si pagaia
+PALESTRA|Ci si allena
+ARBITRI|Fischietti
+[teska]
+CATENACCIO|Difesa a oltranza all'italiana
+TRIPLETTA|Tre gol dello stesso giocatore
+DOPPIETTA|Due gol dello stesso giocatore
+AUTOGOL|Gol nella propria porta
+PANCHINA|Ci siedono le riserve
+RISERVA|Non è titolare
+TITOLARE|Gioca dal primo minuto
+LIBERO|Ruolo di Franco Baresi
+REGISTA|Imposta il gioco a centrocampo
+BOMBER|Attaccante che segna molto
+TREQUARTISTA|Gioca dietro le punte
+TERZINO|Difensore laterale
+STOPPER|Difensore centrale marcatore
+CROSS|Traversone
+DRIBBLING|Scarto dell'avversario
+TACCO|Colpo di ...
+ROVESCIATA|Gol in sforbiciata all'indietro
+PUNIZIONE|Calcio piazzato
+BARRIERA|Si mette davanti alla punizione
+RECUPERO|Minuti in più
+SUPPLEMENTARI|Dopo i novanta minuti
+RIGORI|Lotteria finale
+MERCATO|Si comprano giocatori
+PROCURATORE|Agente del calciatore
+INGAGGIO|Stipendio del calciatore
+SANSIRO|Stadio di Milano (in una parola)
+OLIMPICO|Stadio di Roma
+MARADONA|Stadio di Napoli e Pibe de Oro
+FRANCHI|Stadio di Firenze
+BIANCONERI|Juventini
+ROSSONERI|Milanisti
+NERAZZURRI|Interisti
+GIALLOROSSI|Romanisti
+BIANCOCELESTI|Laziali
+VIOLA|Fiorentini
+GRANATA|Torinisti
+BLUCERCHIATI|Sampdoriani
+PARTENOPEI|Napoletani, in campo
+BARESI|Franco, libero rossonero
+SCIREA|Gaetano, libero gentiluomo
+RIVERA|Gianni, il Golden Boy
+MAZZOLA|Sandro, bandiera nerazzurra
+RIVA|Gigi, Rombo di Tuono
+MEAZZA|Peppino, a lui è intitolato San Siro
+ZANETTI|Javier, capitano nerazzurro
+CANNAVARO|Fabio, Pallone d'Oro 2006
+GROSSO|Fabio, rigore decisivo a Berlino
+MATERAZZI|Marco, gol in finale a Berlino
+LIPPI|Marcello, CT campione nel 2006
+BEARZOT|Enzo, CT campione nel 1982
+SACCHI|Arrigo, profeta di Fusignano
+ANCELOTTI|Carlo, re delle Champions
+TRAPATTONI|Giovanni, il Trap
+MANCINI|Roberto, CT campione d'Europa nel 2021
+SPALLETTI|Luciano, scudetto col Napoli
+CONTE|Antonio, allenatore pugliese
+BRERA|Gianni, giornalista inventore di parole
+COPPI|Fausto, il Campionissimo
+BARTALI|Gino, Giusto tra le nazioni
+PANTANI|Marco, il Pirata
+GIMONDI|Felice, campione del Giro
+NIBALI|Vincenzo, lo Squalo dello Stretto
+MAGLIAROSA|Simbolo del Giro (in una parola)
+TAPPA|Frazione del Giro
+VOLATA|Sprint finale
+GREGARIO|Aiuta il capitano in bici
+STELVIO|Passo mitico del Giro
+LAUDA|Niki, ferrarista campione
+SCHUMACHER|Michael, sette titoli mondiali in Formula 1
+LECLERC|Charles, pilota monegasco Ferrari
+MARANELLO|Sede della Ferrari
+IMOLA|Circuito Enzo e Dino Ferrari
+MUGELLO|Circuito toscano delle moto
+DUCATI|Moto rossa bolognese
+AGOSTINI|Giacomo, quindici titoli mondiali in moto
+BIAGGI|Max, il Corsaro
+PANATTA|Adriano, Roland Garros 1976
+SCHIAVONE|Francesca, Roland Garros 2010
+PENNETTA|Flavia, US Open 2015
+COMPAGNONI|Deborah, sciatrice olimpionica
+TAMBERI|Gianmarco, salto in alto con la barba a metà
+JACOBS|Marcell, oro nei cento metri a Tokyo
+MENNEA|Pietro, la Freccia del Sud
+BOLT|Fulmine giamaicano
+VALENTINO|Rossi di nome
+MESSI|La Pulce argentina
+PELE|O Rei del calcio (senza accento)
+CRUIJFF|Profeta del gol olandese
+PALLONEDORO|Premio al miglior calciatore (in una parola)
+CALCETTO|Calcio a cinque
+BOCCE|Si giocano sul campo di sabbia
+BILIARDO|Stecca e buche
+SCOPONE|Scientifico, gioco di carte
+[strucna]
+ZONAMISTA|Modulo all'italiana (in una parola)
+TIKITAKA|Possesso palla spagnolo (in una parola)
+PRESSING|Pressione alta
+RIPARTENZA|Contropiede
+CONTROPIEDE|Azione rapida dopo il recupero palla
+MEDIANO|Ruolo di Oriali, cantato da Ligabue
+ORIALI|Lele, una vita da mediano
+PIOLA|Silvio, primatista di gol in Serie A
+NORDAHL|Gunnar, svedese del Gre-No-Li
+GRENOLI|Trio svedese del Milan (in una parola)
+SIVORI|Omar, angelo dalla faccia sporca
+CHARLES|John, gigante buono bianconero
+PLATINI|Michel, Le Roi
+ZICO|Galinho di Udinese
+FALCAO|Divino della Roma
+VANBASTEN|Cigno di Utrecht (in una parola)
+GULLIT|Tulipano nero
+RIJKAARD|Terzo olandese del Milan di Sacchi
+SCHILLACI|Totò, notti magiche del 1990
+VIALLI|Gianluca, gemello del gol di Mancini
+ZOLA|Gianfranco, Magic Box
+NESTA|Alessandro, difensore elegante
+CABRINI|Antonio, il Bell'Antonio
+TARDELLI|Marco, urlo del 1982
+ALTOBELLI|Spillo, gol nella finale 1982
+POZZO|Vittorio, CT di due Mondiali
+VALCAREGGI|Ferruccio, CT campione d'Europa 1968
+HERRERA|Helenio, il Mago della Grande Inter
+ROCCO|Nereo, il Paron
+LIEDHOLM|Nils, il Barone
+CAPELLO|Fabio, allenatore di Milan e Real
+ZEMAN|Zdenek, il boemo del 4-3-3
+SARRI|Maurizio, il sarrismo
+GASPERINI|Gian Piero, Europa League con l'Atalanta
+BINDA|Alfredo, campionissimo degli anni Venti
+GIRARDENGO|Costante, primo campionissimo
+MOSER|Francesco, record dell'ora 1984
+SARONNI|Beppe, iridato a Goodwood
+CIPOLLINI|Mario, Re Leone delle volate
+BUGNO|Gianni, doppio iridato
+GANNA|Filippo, Top Ganna del record dell'ora
+NUVOLARI|Tazio, il Mantovano Volante
+ASCARI|Alberto, due volte campione del mondo con la Ferrari
+ALBORETO|Michele, pilota Ferrari degli anni Ottanta
+PATRESE|Riccardo, pilota padovano della Williams
+FANGIO|Juan Manuel, argentino pentacampione
+MIGLIA|Mille ..., corsa storica
+TARGAFLORIO|Corsa siciliana (in una parola)
+GUZZI|Moto di Mandello del Lario
+APRILIA|Moto di Noale
+MVAGUSTA|Marchio di moto di Varese (in una parola)
+PIETRANGELI|Nicola, re della terra rossa
+BERRETTINI|Matteo, finalista a Wimbledon
+MUSETTI|Lorenzo, rovescio a una mano
+PAOLINI|Jasmine, finalista a Parigi e Londra
+SETTEBELLO|Nazionale di pallanuoto
+PALLANUOTO|Sport del Settebello
+VELASCO|Julio, generazione di fenomeni del volley
+ZORZI|Andrea, Zorro del volley
+BELLUTTI|Antonella, due ori olimpici nel ciclismo su pista
+VEZZALI|Valentina, regina del fioretto
+DIFRANCISCA|Elisa, fioretto d'oro (in una parola)
+CAGNOTTO|Tania, tuffi
+DIBIASI|Klaus, Angelo biondo dei tuffi (in una parola)
+THOENI|Gustav, campione di sci
+DEFLORIAN|Manuela, fondista olimpionica
+BELMONDO|Stefania, regina del fondo
+ZOEGGELER|Armin, il Cannibale dello slittino
+FONTANA|Arianna, short track
+DORANDO|Pietri, maratoneta di Londra 1908
+BORDIN|Gelindo, oro nella maratona a Seul
+BALDINI|Stefano, oro nella maratona ad Atene
+SIMEONI|Sara, oro a Mosca 1980 nel salto in alto
+DORIO|Gabriella, oro nei 1500 a Los Angeles
+
+GOGGIA|Sofia, campionessa olimpica di discesa

@@ -1,0 +1,302 @@
+# Storia e arte
+[opca]
+ROMA|Fondata nel 753 a.C., secondo la tradizione
+ROMOLO|Fondatore di Roma
+REMO|Gemello di Romolo
+LUPA|Allattò i gemelli
+CESARE|Giulio, attraversò il Rubicone
+AUGUSTO|Primo imperatore
+NERONE|Imperatore dell'incendio di Roma
+COLOSSEO|Anfiteatro Flavio
+FORO|Romano, cuore dell'antica Roma
+SENATO|Assemblea dei patrizi
+LEGIONE|Unità dell'esercito romano
+GLADIATORE|Combatteva nell'arena
+IMPERO|Romano
+POMPEI|Città sepolta dal Vesuvio
+DANTE|Autore della Divina Commedia
+PETRARCA|Cantò Laura nel Canzoniere
+BOCCACCIO|Autore del Decameron
+MANZONI|I promessi sposi
+LEOPARDI|L'infinito
+FOSCOLO|Dei Sepolcri
+PIRANDELLO|Sei personaggi in cerca d'autore
+VERGA|I Malavoglia
+COLLODI|Papà di Pinocchio
+CALVINO|Il barone rampante
+LEONARDO|Da Vinci, genio universale
+GIOCONDA|Monna Lisa
+MICHELANGELO|Cappella Sistina
+RAFFAELLO|Scuola di Atene
+DAVID|Statua di Michelangelo
+DONATELLO|Scultore fiorentino, e tartaruga ninja
+GIOTTO|Campanile di Firenze
+BOTTICELLI|La nascita di Venere
+CARAVAGGIO|Maestro della luce e dell'ombra
+TIZIANO|Pittore veneziano del colore
+BERNINI|Colonnato di San Pietro
+SISTINA|Cappella del Giudizio
+RINASCIMENTO|Età d'oro dell'arte fiorentina
+BAROCCO|Stile di Bernini e Borromini
+MEDICI|Signori di Firenze
+LORENZO|Il Magnifico, de' Medici
+GARIBALDI|L'eroe dei due mondi
+MAZZINI|Giuseppe, Giovine Italia
+CAVOUR|Camillo Benso, conte
+MILLE|Spedizione dei ...
+RISORGIMENTO|Unificazione d'Italia
+UNITA|D'Italia, 1861 (senza accento)
+TRICOLORE|Bandiera verde, bianca e rossa
+COSTITUZIONE|Entrata in vigore nel 1948
+MARCOPOLO|Il Milione (in una parola)
+COLOMBO|Scoprì l'America
+VESPUCCI|Amerigo, diede il nome al continente
+GALILEO|Eppur si muove
+VOLTA|Inventò la pila
+MARCONI|Inventore della radio
+FERMI|Enrico, fisico nucleare
+MONTESSORI|Maria, metodo educativo
+PAPA|Vescovo di Roma
+VATICANO|Stato pontificio
+CROCIATE|Guerre per la Terra Santa
+CASTELLO|Medievale
+CAVALIERE|Medievale con l'armatura
+MEDIOEVO|Età di mezzo
+ETRUSCHI|Popolo antico della Toscana
+GRECI|Fondarono la Magna Grecia
+TEMPIO|Greco
+MUSEO|Uffizi o Vaticani
+UFFIZI|Galleria di Firenze
+LOUVRE|Museo che ospita la Gioconda
+AFFRESCO|Pittura sul muro fresco
+MOSAICO|Fatto di tessere
+STATUA|Scultura
+BUSTO|Scultura di testa e spalle
+CUPOLA|Del Brunelleschi
+DUOMO|Cattedrale
+CAMPANILE|Torre della chiesa
+BASILICA|Di San Pietro
+PITTORE|Dipinge
+SCULTORE|Scolpisce
+POETA|Scrive versi
+ROMANZO|Opera narrativa
+INFERNO|Prima cantica
+PARADISO|Terza cantica
+PURGATORIO|Seconda cantica
+BEATRICE|Guida di Dante in Paradiso
+VIRGILIO|Guida di Dante all'Inferno
+RENZO|Promesso sposo
+LUCIA|Promessa sposa
+INNOMINATO|Personaggio senza nome dei Promessi sposi
+ABBONDIO|Don, curato pauroso
+[teska]
+ANNIBALE|Attraversò le Alpi con gli elefanti
+CARTAGINE|Rivale di Roma
+SCIPIONE|L'Africano
+SPARTACO|Gladiatore ribelle
+CICERONE|Grande oratore
+CATILINA|Congiurato contro cui parlò Cicerone
+POMPEO|Rivale di Cesare
+BRUTO|Tra i congiurati delle Idi di marzo
+IDI|Di marzo, fatali a Cesare
+TRAIANO|Imperatore della Colonna
+ADRIANO|Imperatore del Vallo e di Castel Sant'Angelo
+MARCAURELIO|Imperatore filosofo (in una parola)
+COSTANTINO|Imperatore dell'editto di Milano
+CALIGOLA|Imperatore che voleva fare console il suo cavallo
+TIBERIO|Imperatore ritiratosi a Capri
+VESPASIANO|Imperatore della tassa sui gabinetti
+TITO|Imperatore, figlio di Vespasiano
+PANTHEON|Tempio di tutti gli dei
+APPIA|Regina delle strade
+ACQUEDOTTO|Portava l'acqua
+TERME|Di Caracalla
+CARACALLA|Terme di Roma
+CONSOLE|Magistrato romano annuale
+TRIBUNO|Della plebe
+PLEBE|Popolo romano
+PATRIZI|Nobili romani
+LONGOBARDI|Popolo germanico in Italia
+CARLOMAGNO|Incoronato nell'anno 800 (in una parola)
+FEDERICO|II di Svevia, Stupor mundi
+BARBAROSSA|Federico, sconfitto a Legnano
+LEGNANO|Battaglia del 1176
+GUELFI|Partigiani del Papa
+GHIBELLINI|Partigiani dell'imperatore
+COMUNI|Età dei ...
+SIGNORIE|Dopo i Comuni
+VISCONTI|Signori di Milano
+SFORZA|Ludovico il Moro
+GONZAGA|Signori di Mantova
+ESTENSI|Signori di Ferrara
+MONTEFELTRO|Federico, duca di Urbino
+MALATESTA|Signori di Rimini
+BORGIA|Cesare, il Valentino
+SAVONAROLA|Falò delle vanità
+MACHIAVELLI|Il Principe
+GUICCIARDINI|Storia d'Italia
+ARIOSTO|Orlando furioso
+TASSO|Gerusalemme liberata
+BRUNELLESCHI|Cupola di Santa Maria del Fiore
+GHIBERTI|Porta del Paradiso
+MASACCIO|Cappella Brancacci
+BEATOANGELICO|Frate pittore (in una parola)
+MANTEGNA|Cristo morto
+PIERODELLAFRANCESCA|Pittore della Flagellazione (in una parola)
+VERROCCHIO|Maestro di Leonardo
+PERUGINO|Maestro di Raffaello
+BELLINI|Giovanni, pittore veneziano
+GIORGIONE|La tempesta
+TINTORETTO|Pittore veneziano della Scuola di San Rocco
+VERONESE|Paolo, Cena in casa di Levi
+CANALETTO|Vedute di Venezia
+TIEPOLO|Affreschi luminosi veneziani
+BORROMINI|Rivale di Bernini
+CANOVA|Amore e Psiche
+PALLADIO|Ville venete
+VASARI|Vite dei più eccellenti pittori
+CELLINI|Perseo
+CIMABUE|Maestro di Giotto
+DUCCIO|Maestà di Siena
+SIMONE|Martini, pittore senese
+LORENZETTI|Buon governo di Siena
+MODIGLIANI|Colli lunghi
+DECHIRICO|Pittura metafisica (in una parola)
+MORANDI|Giorgio, nature morte di bottiglie
+BOCCIONI|Futurista, Forme uniche della continuità nello spazio
+BALLA|Giacomo, futurista
+FUTURISMO|Movimento di Marinetti
+MARINETTI|Fondatore del Futurismo
+CARDUCCI|Giosuè, primo italiano Nobel per la letteratura
+PASCOLI|X Agosto
+DANNUNZIO|Il Vate (in una parola)
+UNGARETTI|M'illumino d'immenso
+MONTALE|Ossi di seppia
+QUASIMODO|Ed è subito sera
+SVEVO|La coscienza di Zeno
+DELEDDA|Grazia, Nobel sarda
+ECO|Il nome della rosa
+MORAVIA|Gli indifferenti
+PAVESE|La luna e i falò
+LEVI|Primo, Se questo è un uomo
+SCIASCIA|Il giorno della civetta
+TOMASI|Di Lampedusa, Il Gattopardo
+FALLACI|Oriana, giornalista
+MERINI|Alda, poetessa dei Navigli
+GOLDONI|La locandiera
+ALFIERI|Volli, sempre volli
+PARINI|Il Giorno
+VITTORIO|Emanuele II, primo re d'Italia
+SAVOIA|Casa reale
+BORBONI|Re delle Due Sicilie
+TEANO|Incontro con il re
+CAPRERA|Isola di Garibaldi
+PIAVE|Fiume della Grande Guerra
+CAPORETTO|Disfatta del 1917
+VITTORIOVENETO|Vittoria del 1918 (in una parola)
+MATTEOTTI|Deputato ucciso nel 1924
+RESISTENZA|Lotta partigiana
+PARTIGIANO|Combatteva in montagna
+LIBERAZIONE|Venticinque aprile
+DEGASPERI|Padre della Repubblica (in una parola)
+EINAUDI|Luigi, presidente economista
+PERTINI|Sandro, presidente partigiano
+[strucna]
+TARQUINIO|Il Superbo, ultimo re di Roma
+NUMA|Pompilio, re sacerdote
+SERVIO|Tullio, re delle mura
+ANCO|Marzio, re di Roma
+TULLO|Ostilio, re guerriero
+ORAZI|Contro i Curiazi
+CURIAZI|Contro gli Orazi
+CINCINNATO|Tornò all'aratro
+GRACCHI|Tiberio e Gaio, tribuni riformatori
+MARIO|Gaio, console sette volte
+SILLA|Dittatore rivale di Mario
+CRASSO|Il più ricco di Roma
+LUCULLO|Banchetti proverbiali
+MECENATE|Protettore delle arti
+AGRIPPA|Costruì il primo Pantheon
+LIVIA|Moglie di Augusto
+GIULIA|Figlia di Augusto
+ODOACRE|Depose l'ultimo imperatore d'Occidente
+TEODORICO|Re ostrogoto di Ravenna
+GIUSTINIANO|Imperatore del Corpus iuris
+TEODOLINDA|Regina longobarda di Monza
+ALBOINO|Re longobardo
+DESIDERIO|Ultimo re longobardo
+MATILDE|Di Canossa
+CANOSSA|Umiliazione di Enrico IV
+ARNOLFO|Di Cambio, architetto
+ORCAGNA|Loggia dei Lanzi
+UCCELLO|Paolo, Battaglia di San Romano
+LIPPI|Filippo, frate pittore
+GOZZOLI|Benozzo, Cavalcata dei Magi
+GHIRLANDAIO|Maestro di Michelangelo
+POLLAIOLO|Fratelli artisti fiorentini
+SIGNORELLI|Luca, affreschi di Orvieto
+PINTURICCHIO|Libreria Piccolomini
+CORREGGIO|Cupola del Duomo di Parma
+PARMIGIANINO|Madonna dal collo lungo
+PONTORMO|Deposizione manierista
+BRONZINO|Ritratti medicei
+ROSSO|Fiorentino, manierista
+LOTTO|Lorenzo, pittore veneto
+CARPACCIO|Vittore, e piatto di carne cruda
+CARRACCI|Fratelli bolognesi
+RENI|Guido, pittore bolognese
+GUERCINO|Pittore di Cento
+GENTILESCHI|Artemisia, Giuditta e Oloferne
+ARTEMISIA|Gentileschi di nome
+JUVARRA|Filippo, Basilica di Superga
+GUARINI|Guarino, Cappella della Sindone
+VANVITELLI|Reggia di Caserta
+PIRANESI|Carceri d'invenzione
+HAYEZ|Il bacio
+FATTORI|Giovanni, macchiaiolo
+MACCHIAIOLI|Pittori toscani a macchia
+SEGANTINI|Pittore delle Alpi
+PELLIZZA|Il Quarto Stato
+SEVERINI|Gino, futurista cortonese
+CARRA|Carlo, metafisico (senza accento)
+SIRONI|Paesaggi urbani
+BURRI|Alberto, i Cretti
+FONTANA|Lucio, i tagli
+CASTIGLIONE|Baldassarre, Il Cortegiano
+BEMBO|Pietro, Prose della volgar lingua
+POLIZIANO|Stanze per la giostra
+PULCI|Morgante
+BOIARDO|Orlando innamorato
+BRUNO|Giordano, arso in Campo de' Fiori
+CAMPANELLA|La città del Sole
+VICO|Corsi e ricorsi
+BECCARIA|Dei delitti e delle pene
+VERRI|Fratelli del Caffè
+GOZZI|Carlo, Turandot fiabesca
+METASTASIO|Librettista arcade
+MONTI|Vincenzo, traduttore dell'Iliade
+PORTA|Carlo, poeta milanese
+BELLI|Sonetti romaneschi
+NIEVO|Confessioni di un italiano
+FOGAZZARO|Piccolo mondo antico
+DEAMICIS|Cuore (in una parola)
+SALGARI|Sandokan
+CAPUANA|Verismo siciliano
+SERAO|Matilde, giornalista napoletana
+GOZZANO|Le buone cose di pessimo gusto
+SABA|Umberto, Trieste
+CAMPANA|Dino, Canti orfici
+SBARBARO|Camillo, Pianissimo
+GADDA|Quer pasticciaccio brutto
+BUZZATI|Il deserto dei Tartari
+LANDOLFI|Tommaso, racconti fantastici
+GINZBURG|Natalia, Lessico famigliare
+MORANTE|Elsa, La Storia
+BASSANI|Il giardino dei Finzi-Contini
+FENOGLIO|Una questione privata
+VITTORINI|Conversazione in Sicilia
+SILONE|Fontamara
+BIANCIARDI|La vita agra
+VOLPONI|Memoriale
+TABUCCHI|Sostiene Pereira
+FERRANTE|Elena, L'amica geniale

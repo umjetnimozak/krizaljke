@@ -1,0 +1,271 @@
+# Cucina e vini — parole brevi
+[opca]
+SALE|Si mette nell'acqua della pasta
+PEPE|Nero, macinato
+OLIO|Si versa a crudo
+PANE|Si fa la scarpetta
+BURRO|Si spalma sulle fette
+UOVA|Si sbattono per la frittata
+LATTE|Per il cappuccino
+MIELE|Dolcifica il tè
+TORTA|Di compleanno
+FARINA|Doppio zero
+LIEVITO|Fa crescere l'impasto
+IMPASTO|Della pizza
+FORMA|Di parmigiano
+FETTA|Di torta
+SPICCHIO|D'aglio
+GRAPPOLO|D'uva
+TAZZA|Di tè
+CUCINA|Italiana
+CENA|Pasto serale
+PRANZO|Pasto di mezzogiorno
+SPUNTINO|Merenda veloce
+MERENDA|Pane e Nutella
+SUSHI|Pesce crudo giapponese
+KEBAB|Carne girata allo spiedo
+HAMBURGER|Panino americano
+TOAST|Prosciutto e formaggio tostati
+FRITTO|Misto all'italiana
+LESSO|Bollito
+STUFATO|Carne cotta a lungo
+BRODO|Di gallina
+ZUPPA|Inglese, dolce al cucchiaio
+CREMA|Pasticcera
+BUDINO|Dolce al cucchiaio
+GELATI|Gusti
+CONO|Cialda del gelato
+CIALDA|Del cono
+COPPA|Di gelato
+GUSTO|Pistacchio, nocciola...
+LIMONE|Gusto di sorbetto
+FRAGOLA|Gusto di gelato rosso
+CACAO|Amaro in polvere
+CAFFE|Corto o lungo (senza accento)
+CEDRO|Agrume calabrese
+ARANCE|Di Sicilia
+PESCA|Frutto vellutato
+ALBICOCCA|Frutto arancione estivo
+CILIEGIE|Una tira l'altra
+UVA|Da tavola
+FICHI|D'India
+MELONE|Col prosciutto
+ANGURIA|Cocomero
+NOCI|Frutta secca
+CASTAGNE|Caldarroste
+POLLO|Alla diavola
+MANZO|Carne bovina
+MAIALE|Carne suina
+AGNELLO|Pasquale
+VITELLO|Tonnato
+TACCHINO|Carne bianca
+SPIGOLA|Branzino
+ORATA|Pesce pregiato all'acqua pazza
+SALMONE|Affumicato
+TONNO|Rosso di Sicilia
+POLPO|Con le patate
+SEPPIE|Col nero
+TRIGLIA|Pesce rosso del Mediterraneo
+SOGLIOLA|Alla mugnaia
+CAROTA|Ortaggio arancione
+SEDANO|Nel soffritto
+PATATA|Lessa o fritta
+CAVOLO|Ortaggio d'inverno
+PISELLI|Legumi verdi
+FAVE|Col pecorino
+INSALATA|Mista
+RUCOLA|Insalata piccante
+FUNGO|Porcino
+RISO|Arborio o Carnaroli
+MAIS|Granturco
+ORZO|Al posto del caffè
+FARRO|Cereale antico
+AVENA|Fiocchi d'...
+GRANO|Duro, per la pasta
+SEMOLA|Di grano duro
+PASTICCINI|Della domenica
+BIGNE|Con la crema (senza accento)
+BABA|Al rum (senza accento)
+CANNOLO|Siciliano
+SALAME|Di cioccolato, dolce
+FRITTELLE|Di Carnevale
+FRAPPE|Chiacchiere, a Roma
+FRUTTA|Di stagione
+MACEDONIA|Frutta a pezzi
+SPREMUTA|D'arancia
+SUCCO|Di frutta
+ACQUA|Liscia o gassata
+VINO|Della casa
+ROSSO|Vino da carne
+BIANCO|Vino da pesce
+ROSATO|Vino rosa
+BOLLICINE|Spumante
+CALICE|Bicchiere da vino
+BRINDISI|Alla salute!
+TAPPO|Di sughero
+CANTINA|Ci si conserva il vino
+BOTTE|Di rovere
+VIGNA|Vigneto
+VENDEMMIA|Raccolta dell'uva
+SOMMELIER|Esperto di vini
+CHEF|Capo cuoco
+GOURMET|Buongustaio
+FORCHETTA|Buona ... : chi mangia volentieri
+[teska]
+GNOCCO|Fritto emiliano
+SUGHERO|Materiale dei tappi
+DECANTER|Caraffa per far respirare il vino
+TANNINO|Rende astringente il vino rosso
+BOUQUET|Profumo del vino
+ANNATA|Anno di vendemmia
+BARRIQUE|Piccola botte di rovere
+MOSTO|Succo d'uva da fermentare
+VINACCE|Bucce dell'uva spremuta
+ALAMBICCO|Per distillare la grappa
+DIGESTIVO|Liquore dopo pasto
+AMARETTO|Liquore alla mandorla
+BITTER|Aperitivo amaro
+CROSTINI|Pane tostato per antipasto
+TARTINE|Piccole fette farcite
+OLIVE|Ascolane, ripiene e fritte
+ASCOLANE|Olive ripiene e fritte
+PINZIMONIO|Verdure crude intinte nell'olio
+CROCCHE|Crocchette napoletane di patate (senza accento)
+FRITTATINA|Di pasta, napoletana
+SFINCIONE|Pizza palermitana alta
+SCHIACCIATA|Focaccia toscana
+CRESCIONE|Piadina ripiena romagnola
+TIGELLE|Pane modenese
+CRESCENTINA|Gnocco fritto, a Bologna
+TORTELLO|Di zucca
+RAVIOLO|Di magro
+CANEDERLI|Gnocchi di pane altoatesini
+SPATZLE|Gnocchetti tirolesi
+RISI|... e bisi, piatto veneto
+BISI|Piselli, in veneziano
+SARDE|In saor, veneziane
+SAOR|Marinata veneziana con cipolle
+BIGOLI|In salsa
+FEGATO|Alla veneziana
+BOLLITO|Misto piemontese
+BRASATO|Al Barolo
+FINANZIERA|Piatto piemontese di frattaglie
+TAJARIN|Tagliolini piemontesi
+VITELLO|Tonnato piemontese
+CARNE|Cruda all'albese
+FASSONA|Razza bovina piemontese
+CHIANINA|Razza bovina toscana
+CINTA|Senese, maiale pregiato
+FIORENTINA|Bistecca alta
+PEPOSO|Stufato toscano al pepe
+LAMPREDOTTO|Street food fiorentino
+PORCHETTA|Di Ariccia
+ABBACCHIO|Agnello romano
+CODA|Alla vaccinara
+CARCIOFO|Alla giudia
+FIORI|Di zucca fritti
+SUPPLI|Al telefono (senza accento)
+PIZZETTA|Rossa romana
+GENOVESE|Sugo napoletano di cipolle
+RAGU|Napoletano della domenica
+SARTU|Timballo di riso napoletano (senza accento)
+CASATIELLO|Torta rustica pasquale napoletana
+MOZZARELLA|In carrozza
+FRIARIELLI|Con la salsiccia
+TAGLIATA|Di manzo
+CARPACCIO|Carne cruda sottile, nato all'Harry's Bar
+BELLINI|Aperitivo dell'Harry's Bar
+RISOTTO|Al nero di seppia
+ARANCINA|Al femminile, a Palermo
+CAPONATA|Di melanzane
+PASTA|Alla Norma
+NORMA|Pasta con melanzane e ricotta salata
+SARDE|Pasta con le ..., palermitana
+COUSCOUS|Di pesce trapanese
+CANNOLI|Di Piana degli Albanesi
+GRANITA|Di mandorla
+FRUTTA|Martorana
+MARTORANA|Frutta di marzapane
+MARZAPANE|Pasta di mandorle
+TORRONE|Croccante natalizio
+PORCEDDU|Maialino sardo arrosto
+CARASAU|Pane sardo sottile
+GUTTIAU|Carasau con olio e sale
+FREGULA|Pasta sarda
+MIRTO|Bacche di Sardegna
+[strucna]
+GARUM|Salsa di pesce dei Romani
+MULSUM|Vino col miele dei Romani
+APICIO|Autore del De re coquinaria
+ARTUSI|Pellegrino, La scienza in cucina
+SCAPPI|Bartolomeo, cuoco dei Papi
+MARCHESI|Gualtiero, padre della nuova cucina
+BOTTURA|Massimo, chef dell'Osteria Francescana
+CRACCO|Carlo, chef milanese
+CANNAVACCIUOLO|Antonino, chef di Villa Crespi
+BASTIANICH|Joe, imprenditore della ristorazione
+VISSANI|Gianfranco, chef umbro
+ROMITO|Niko, chef abruzzese
+SCABIN|Davide, chef piemontese
+STOCCAFISSO|Merluzzo essiccato
+MOSCIAME|Filetto di tonno essiccato
+LUMACHE|Alla bourguignonne, o di Cherasco
+OCA|Salame d'..., di Mortara
+CICCIOLI|Residui del grasso di maiale
+STRUTTO|Grasso di maiale
+SUGNA|Strutto, al sud
+LARDO|D'Arnad
+VIOLINO|Prosciutto di capra della Valchiavenna
+BITTO|Formaggio di Valtellina
+CASERA|Formaggio valtellinese
+PUZZONE|... di Moena
+BASTARDO|... del Grappa, formaggio
+MORLACCO|Formaggio del Grappa
+PIAVE|Formaggio bellunese
+OSTRICHE|Molluschi da Champagne
+CANESTRATO|Pecorino pugliese
+MARZOLINO|Pecorino toscano
+RAVIGGIOLO|Formaggio fresco romagnolo
+SQUACQUERONE|Formaggio romagnolo cremoso
+CASATELLA|Formaggio trevigiano
+GRANA|Padano
+SBRINZ|Formaggio svizzero duro
+TOMA|Formaggio piemontese
+ROBIOLA|Di Roccaverano
+BRA|Formaggio e città di Slow Food
+SLOWFOOD|Movimento di Carlo Petrini (in una parola)
+PETRINI|Carlo, fondatore di Slow Food
+EATALY|Mercato del cibo di Oscar Farinetti
+SAGRANTINO|Di Montefalco
+PIGATO|Bianco ligure
+ROSSESE|Di Dolceacqua
+ORMEASCO|Dolcetto ligure
+RUCHE|Rosso piemontese di Castagnole (senza accento)
+FREISA|Rosso piemontese
+GRIGNOLINO|Rosso chiaro piemontese
+TIMORASSO|Bianco dei Colli Tortonesi
+ERBALUCE|Bianco di Caluso
+CORTESE|Vitigno del Gavi
+GAVI|Bianco piemontese
+NOSIOLA|Bianco trentino
+LAGREIN|Rosso altoatesino
+SCHIAVA|Rosso altoatesino leggero
+RIBOLLA|Gialla, friulana
+FRIULANO|Ex Tocai
+PICOLIT|Passito friulano
+VERDICCHIO|Bianco marchigiano
+PECORINO|Anche un vitigno abruzzese
+MONTEPULCIANO|D'Abruzzo
+TREBBIANO|Bianco diffusissimo
+NEGROAMARO|Rosso salentino
+SUSUMANIELLO|Rosso pugliese
+GAGLIOPPO|Rosso del Cirò
+CIRO|Vino calabrese (senza accento)
+FRAPPATO|Rosso siciliano leggero
+GRILLO|Bianco siciliano
+CATARRATTO|Bianco siciliano
+INZOLIA|Bianco siciliano
+CARRICANTE|Bianco dell'Etna
+MALVASIA|Delle Lipari
+MOSCATO|D'Asti
+BRACHETTO|D'Acqui

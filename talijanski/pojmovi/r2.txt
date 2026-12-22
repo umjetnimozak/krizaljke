@@ -1,0 +1,222 @@
+# Musica italiana — parole brevi
+[opca]
+NOTE|Sul pentagramma
+SOL|Quinta nota
+CHIAVE|Di violino
+PENTAGRAMMA|Cinque righe
+ACCORDO|Più note insieme
+ASSOLO|Pezzo solista
+DUETTO|Canzone a due voci
+TERZETTO|Tre voci
+QUARTETTO|Quattro musicisti
+BANDA|Del paese
+FANFARA|Dei bersaglieri
+TAMBURO|Si batte
+PIATTI|Della batteria
+CASSA|Della batteria
+BASSO|Elettrico a quattro corde
+TASTIERA|Elettronica
+CLARINETTO|Strumento ad ancia
+OBOE|Strumento ad ancia doppia
+FAGOTTO|Strumento grave ad ancia doppia
+CORNO|Inglese
+TROMBONE|A coulisse
+TUBA|Ottone grave
+VIOLA|Ad arco
+CELLO|Violoncello, in breve
+CONTRABBASSO|Il più grande degli archi
+ARCO|Si passa sulle corde
+CORDA|Della chitarra
+PLETTRO|Pizzica le corde
+AMPLI|Amplificatore
+CASSE|Diffusori acustici
+CUFFIA|Per ascoltare
+VINILE|Disco nero
+NASTRO|Musicassetta
+WALKMAN|Lettore portatile
+SPOTIFY|Musica in streaming
+VIDEOCLIP|Video della canzone
+TOUR|Serie di concerti
+LIVE|Dal vivo
+UNPLUGGED|Acustico
+STADIO|Concerto all'aperto
+ARENA|Concerto estivo
+PALCO|Del concerto
+BIS|Ancora una!
+STECCA|Nota sbagliata
+STONARE|Cantare male
+INTONATO|Canta bene
+VOCE|Del cantante
+FALSETTO|Voce acutissima
+CORISTA|Canta nel coro
+SOLISTA|Canta da solo
+MAESTRO|D'orchestra
+LIRICA|Opera
+OPERETTA|Opera leggera
+MUSICAL|Spettacolo cantato e ballato
+JINGLE|Motivetto pubblicitario
+TORMENTONE|Canzone dell'estate
+SANREMO|Kermesse della canzone
+DIRETTORE|Artistico
+PREMIO|Della critica
+FESTIVAL|Della canzone
+OSCAR|Musica da film
+COLONNA|Sonora
+CORO|Dell'Antoniano
+NINNA|... nanna
+FILASTROCCA|Canzoncina per bambini
+INNO|Nazionale
+MARCIA|Nuziale
+SERENATA|Sotto il balcone
+BALLATA|Canzone narrativa
+CANZONE|Napoletana
+OSOLEMIO|Canzone napoletana (in una parola)
+FUNICULI|... funiculà
+MARECHIARO|Canzone napoletana
+SANTALUCIA|Canzone napoletana (in una parola)
+VOLARE|Nel blu dipinto di blu
+AZZURRO|Il pomeriggio è troppo ...
+ROMAGNA|Mia, liscio
+CIAO|... amore ciao, di Tenco
+BELLA|... ciao
+MAMMA|Son tanto felice
+FIGARO|Qua, Figaro là
+VAPENSIERO|Coro del Nabucco (in una parola)
+NESSUNDORMA|Aria di Turandot (in una parola)
+CARMEN|Opera di Bizet
+[teska]
+CROSSOVER|Lirica pop
+ILVOLO|Trio di Grande amore (in una parola)
+BAROCCO|Musica di Vivaldi
+CONCERTO|Grosso, barocco
+SONATA|Per pianoforte
+SUITE|Insieme di danze
+CANONE|Imitazione tra voci
+FUGA|Composizione contrappuntistica
+MADRIGALE|Polifonia rinascimentale
+MOTTETTO|Polifonia sacra
+REQUIEM|Messa per i defunti
+ORATORIO|Opera sacra non scenica
+CAMERATA|De' Bardi, nascita dell'opera
+RECITATIVO|Parlato cantato dell'opera
+CABALETTA|Parte veloce dell'aria
+ROMANZA|Aria lirica
+OUVERTURE|Introduzione orchestrale (senza accento)
+PRELUDIO|Inizio
+INTERMEZZO|Di Cavalleria rusticana
+FINALE|Atto conclusivo
+LOGGIONE|Pubblico critico della Scala
+PLATEA|Posti in basso
+GALLERIA|Posti in alto
+PALCHETTO|Posto privato a teatro
+FENICE|Teatro di Venezia
+SANCARLO|Teatro di Napoli (in una parola)
+REGIO|Teatro di Parma o di Torino
+MASSIMO|Teatro di Palermo
+COMUNALE|Teatro di Bologna
+PETRUZZELLI|Teatro di Bari
+CARLOFELICE|Teatro di Genova (in una parola)
+OPERADIROMA|Teatro Costanzi (in una parola)
+ARENADIVERONA|Lirica all'aperto (in una parola)
+PUCCINIANO|Di Puccini
+VERDIANO|Di Verdi
+TORRE|Del Lago, festival pucciniano
+BUSSETO|Paese di Verdi
+RONCOLE|Frazione natale di Verdi
+LUCCA|Città di Puccini e Boccherini
+PESARO|Città di Rossini
+CATANIA|Città di Bellini
+BERGAMO|Città di Donizetti
+CREMONA|Città di Monteverdi e Stradivari
+LIVORNO|Città di Mascagni
+VENEZIA|Città di Vivaldi
+GENOVA|Città di Paganini
+VIOLETTA|Protagonista della Traviata
+ALFREDO|Amante di Violetta
+MIMI|Della Bohème (senza accento)
+RODOLFO|Poeta della Bohème
+CAVARADOSSI|Pittore della Tosca
+SCARPIA|Barone cattivo della Tosca
+CALAF|Principe di Turandot
+LIU|Schiava di Turandot (senza accento)
+NORMA|Sacerdotessa di Bellini
+RADAMES|Guerriero dell'Aida
+AMNERIS|Rivale di Aida
+JAGO|Perfido dell'Otello
+DESDEMONA|Moglie di Otello
+GILDA|Figlia di Rigoletto
+DUCA|Di Mantova
+NEMORINO|Una furtiva lagrima
+DULCAMARA|Ciarlatano dell'Elisir
+ROSINA|Una voce poco fa
+FIGARO|Barbiere di Siviglia
+ALMAVIVA|Conte del Barbiere
+CANIO|Ridi, pagliaccio
+SANTUZZA|Cavalleria rusticana
+TURIDDU|Cavalleria rusticana
+MANRICO|Trovatore
+TROVATORE|Il ..., di Verdi
+AIDA|Celeste ...
+GIOCONDA|Di Ponchielli
+MANON|Lescaut, di Puccini
+TOSCA|Vissi d'arte
+CANTAUTORATO|Genere di De André e Guccini
+GENOVESE|Scuola dei cantautori
+BEAT|Musica dei complessi anni Sessanta
+PROG|Rock progressivo
+PUNK|Rock ribelle
+INDIE|Musica indipendente
+TRAP|Rap con l'autotune
+AUTOTUNE|Correzione vocale
+REGGAE|Musica giamaicana
+DISCO|Dance anni Settanta
+ITALODISCO|Dance italiana anni Ottanta
+SPAGHETTI|... western, musiche di Morricone
+[strucna]
+GUIDO|D'Arezzo, inventò le note
+AREZZO|Guido d'...
+PALESTRINA|Giovanni Pierluigi da ..., polifonia
+GESUALDO|Carlo, principe madrigalista
+FRESCOBALDI|Girolamo, organista
+ALBINONI|Tomaso, Adagio
+LOCATELLI|Pietro, violinista bergamasco
+CLEMENTI|Muzio, Gradus ad Parnassum
+PAISIELLO|Giovanni, Barbiere prima di Rossini
+CIMAROSA|Domenico, Il matrimonio segreto
+JOMMELLI|Niccolò, scuola napoletana
+PICCINNI|Niccolò, rivale di Gluck
+BUSONI|Ferruccio, pianista compositore
+CASELLA|Alfredo, compositore
+PIZZETTI|Ildebrando, compositore
+ZANDONAI|Riccardo, Francesca da Rimini
+ALFANO|Franco, completò Turandot
+SCIARRINO|Salvatore, compositore contemporaneo
+EINAUDI|Ludovico, pianista minimalista
+ALLEVI|Giovanni, pianista
+PIOVANI|Nicola, Oscar per La vita è bella
+ORTOLANI|Riz, More
+TROVAJOLI|Armando, Roma nun fa' la stupida stasera
+FUSCO|Giovanni, colonne sonore
+CIPRIANI|Stelvio, Anonimo veneziano
+GOBLIN|Band di Profondo rosso
+CAROSONE|Renato, Tu vuo' fa' l'americano
+MUROLO|Roberto, canzone napoletana
+BRUNI|Sergio, chitarra napoletana
+DANIELE|Pino, Napule è
+NAPULE|... è, di Pino Daniele
+SENESE|James, sax di Napoli Centrale
+AVITABILE|Enzo, Napoli
+ALMAMEGRETTA|Band napoletana dub
+NCCP|Nuova Compagnia di Canto Popolare
+BUSCAGLIONE|Fred, Che bambola
+DORELLI|Johnny, crooner
+TAJOLI|Luciano, Al di là
+BERTI|Orietta, Fin che la barca va
+ZANICCHI|Iva, l'aquila di Ligonchio
+MILVA|La pantera di Goro
+GORO|Paese di Milva
+NADA|Ma che freddo fa
+CASELLI|Caterina, Nessuno mi può giudicare
+PAVONE|Rita, Gian Burrasca
+DONAGGIO|Pino, Io che non vivo
+ALICE|Per Elisa

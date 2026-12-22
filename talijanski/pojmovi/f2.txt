@@ -1,0 +1,236 @@
+# Cinema e TV — parole brevi
+[opca]
+DIVO|Star del cinema
+STAR|Stella di Hollywood
+FAN|Ammiratore
+RUOLO|Parte dell'attore
+CAST|Elenco degli attori
+SCENA|Ultima ...
+CAMERA|Cinepresa, macchina da presa
+ZOOM|Ingrandimento
+RIPRESA|Inquadratura
+MONTAGGIO|Taglio delle scene
+COLONNA|Sonora
+TRAMA|Intreccio
+EPISODIO|Puntata
+STAGIONE|Della serie
+FINALE|Di stagione
+PILOTA|Primo episodio
+SITCOM|Commedia a episodi
+SOAP|Opera, telenovela
+GIALLO|Thriller all'italiana
+NOIR|Film poliziesco cupo
+FANTASY|Genere di draghi e magia
+THRILLER|Film di suspense
+CULT|Film di culto
+REMAKE|Rifacimento
+PREQUEL|Racconta il prima
+SAGA|Serie di film
+KOLOSSAL|Film colossale
+CORTO|Cortometraggio
+TRAILER|Anteprima
+PRIMA|Serata d'esordio
+TAPPETO|Rosso
+GLOBO|D'oro
+PALMA|D'oro
+ORSO|D'oro di Berlino
+LEONE|D'oro di Venezia
+DAVID|Di Donatello, premio
+NASTRO|D'argento, premio
+FESTIVAL|Del cinema
+GIURIA|Assegna i premi
+CINEMA|Multisala
+SALA|Buia
+BIGLIETTO|Intero o ridotto
+POPCORN|Al burro
+STREAMING|Visione online
+NETFLIX|Piattaforma della N rossa
+RAI|Viale Mazzini
+METEO|Previsioni del tempo
+QUIZ|Domande e risposte
+GIOCO|A premi
+PACCHI|Affari tuoi
+VARIETA|Spettacolo televisivo (senza accento)
+BALLERINE|Del varietà
+COMICO|Fa ridere
+BATTUTA|Comica
+SKETCH|Scenetta comica
+SATIRA|Comicità politica
+CONDUTTORE|Presentatore
+OSPITE|In studio
+STUDIO|Televisivo
+PUBBLICO|In sala
+APPLAUSI|Del pubblico
+DIRETTA|Live
+REPLICA|Ritrasmissione
+PALINSESTO|Programmazione
+PRIMETIME|Prima serata (in una parola)
+AUDIENCE|Ascolti
+SHARE|Percentuale d'ascolto
+AUDITEL|Misura gli ascolti
+ANTENNA|Parabolica
+SCHERMO|Piatto
+CANALE|Tematico
+RETE|Televisiva
+ALBERTO|Sordi di nome
+SOPHIA|Loren di nome
+MARCELLO|Mastroianni di nome
+FEDERICO|Fellini di nome
+ROBERTO|Benigni di nome
+MONICA|Vitti di nome
+CLAUDIA|Cardinale di nome
+TOTO|Antonio de Curtis (senza accento)
+VITTORIO|Gassman di nome
+CARLO|Verdone di nome
+MASSIMO|Troisi di nome
+CHECCO|Zalone di nome
+PAOLA|Cortellesi di nome
+NANNI|Moretti di nome
+OSCAR|Statuetta dorata
+ACADEMY|Assegna gli Oscar
+HOLLYWOOD|Mecca del cinema
+MICKEY|Topolino in inglese
+DUMBO|Elefantino volante
+BAMBI|Cerbiatto Disney
+SIMBA|Re Leone
+NEMO|Pesce pagliaccio
+SHREK|Orco verde
+KUNGFU|... Panda (in una parola)
+TOPOGIGIO|Topolino di gomma della tv (in una parola)
+CALIMERO|Pulcino nero
+HEIDI|Bambina delle Alpi
+LUPIN|Ladro gentiluomo dei cartoni
+GOLDRAKE|Robot dei cartoni
+MAZINGA|Robot dei cartoni
+TARTARUGHE|Ninja
+PUFFI|Folletti blu
+PUFFETTA|La puffa più famosa
+GARGAMELLA|Nemico dei puffi
+[teska]
+TELEFONI|Bianchi, commedie degli anni Trenta
+PEPLUM|Film di gladiatori e mitologia
+MACISTE|Forzuto del cinema muto
+GIALLI|Film di Argento e Bava
+POLIZIOTTESCO|Genere anni Settanta
+COMMEDIASEXY|Genere anni Settanta (in una parola)
+FENECH|Edwige, regina della commedia sexy
+CELENTANO|Adriano, Il bisbetico domato
+MUTI|Ornella, Il bisbetico domato
+BOLDI|Massimo, cinepanettoni
+DESICA|Christian, cinepanettoni
+ABATANTUONO|Diego, terrunciello
+SALEMME|Vincenzo, commedie napoletane
+SIANI|Alessandro, Benvenuti al Sud
+BISIO|Claudio, Benvenuti al Sud
+ALBANESE|Antonio, Cetto La Qualunque
+CETTO|La Qualunque
+GUZZANTI|Corrado, comico satirico
+LITTIZZETTO|Luciana, comica torinese
+CROZZA|Maurizio, imitatore genovese
+BRIGNANO|Enrico, comico romano
+PROIETTI|Gigi, A me gli occhi, please
+CELESTINI|Ascanio, teatro di narrazione
+BENIGNI|TuttoDante
+PAOLINI|Marco, Il racconto del Vajont
+RAME|Franca, moglie di Fo
+STREHLER|Giorgio, Piccolo Teatro
+PICCOLO|Teatro di Milano
+GRASSI|Paolo, fondatore del Piccolo
+ARLECCHINO|Servitore di due padroni
+PULCINELLA|Maschera napoletana
+COLOMBINA|Maschera servetta
+PANTALONE|Maschera veneziana
+BALANZONE|Dottore bolognese
+BRIGHELLA|Maschera bergamasca
+GIANDUJA|Maschera torinese
+MENEGHINO|Maschera milanese
+STENTERELLO|Maschera fiorentina
+RUGANTINO|Maschera romana
+DOPPIAGGIO|Voci italiane dei film
+AMENDOLA|Ferruccio, voce di De Niro
+CINEMATOGRAFO|Invenzione dei Lumière
+LUMIERE|Fratelli del cinematografo (senza accento)
+MELIES|Viaggio nella Luna (senza accento)
+CHAPLIN|Charlot
+CHARLOT|Vagabondo col bastone
+KEATON|Buster, faccia di pietra
+STANLIO|E Ollio
+OLLIO|E Stanlio
+MARX|Fratelli comici
+HITCHCOCK|Psyco
+PSYCO|Doccia di Hitchcock
+KUBRICK|Arancia meccanica
+SCORSESE|Taxi Driver
+SPIELBERG|Lo squalo
+LUCAS|Guerre stellari
+CAMERON|Avatar
+TARANTINO|Pulp Fiction
+COPPOLA|Il padrino
+PADRINO|Il ..., film di Coppola
+CORLEONE|Vito, il padrino
+DENIRO|Robert, Toro scatenato (in una parola)
+PACINO|Al, Michael Corleone
+BRANDO|Marlon, il padrino
+STREEP|Meryl, regina degli Oscar
+HEPBURN|Audrey, Vacanze romane
+VACANZE|Romane
+MONROE|Marilyn
+GARBO|Greta, la Divina
+BOGART|Casablanca
+CASABLANCA|Suonala ancora, Sam
+TITANIC|Undici Oscar
+AVATAR|Popolo blu di Cameron
+MATRIX|Pillola rossa o blu
+JOKER|Nemico di Batman
+GOTHAM|Città di Batman
+GODZILLA|Mostro giapponese
+KINGKONG|Gorilla gigante (in una parola)
+ROCKY|Balboa
+RAMBO|Reduce di Stallone
+TERMINATOR|Tornerò
+HANNIBAL|Lecter
+FORREST|Gump
+GUMP|Forrest
+[strucna]
+CINEGIORNALE|Notiziario al cinema d'epoca
+LUCE|Istituto ..., cinegiornali
+CENTROSPERIMENTALE|Scuola di cinema (in una parola)
+VENEZIA|Mostra più antica del mondo, dal 1932
+LIDO|Sede della Mostra
+GRANDEBELLEZZA|La ..., di Sorrentino (in una parola)
+GAMBARDELLA|Jep, la grande bellezza
+DIVO|Il ..., di Sorrentino su Andreotti
+YOUTH|Film di Sorrentino in inglese
+HABEMUS|... papam, di Moretti
+PALOMBELLA|... rossa, di Moretti
+APRILE|Film di Moretti del 1998
+BIANCA|Film di Moretti con la Nutella
+ECCEBOMBO|Film di Moretti del 1978 (in una parola)
+SOGNI|D'oro, di Moretti
+ZAVATTINI|Cesare, Ladri di biciclette
+AMIDEI|Sergio, sceneggiatore
+AGE|E Scarpelli
+SCARPELLI|Age e ...
+BENVENUTI|Leo, sceneggiatore
+DEBERNARDI|Piero, sceneggiatore (in una parola)
+MAGNI|Luigi, Nell'anno del Signore
+SERGIOLEONE|Regista di Per un pugno di dollari (in una parola)
+CORBUCCI|Sergio, Django
+DJANGO|Pistolero di Corbucci
+SOLLIMA|Sergio, Faccia a faccia
+TESSARI|Duccio, Una pistola per Ringo
+RINGO|Una pistola per ...
+SPENCER|Bud, gigante buono
+HILL|Terence, occhi azzurri
+FULCI|Lucio, horror
+DEODATO|Ruggero, Cannibal Holocaust
+LENZI|Umberto, poliziottesco
+MILIAN|Tomas, il Monnezza
+MONNEZZA|Personaggio di Milian
+FANTOZZIANO|Grottesco, da Villaggio
+VILLAGGIO|Paolo, Fantozzi
+FILINI|Ragioniere amico di Fantozzi
+PINA|Moglie di Fantozzi
+MARIANGELA|Figlia di Fantozzi
+CORAZZATA|Potëmkin, stroncata da Fantozzi
+MEGADIRETTORE|Galattico, in Fantozzi (in una parola)

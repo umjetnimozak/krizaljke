@@ -1,0 +1,266 @@
+# Musica italiana
+[opca]
+MUSICA|Note in armonia
+CANZONE|Si canta
+CANTANTE|Canta sul palco
+CORO|Canta in gruppo
+BAND|Gruppo musicale
+CONCERTO|Musica dal vivo
+PALCO|Ci sale il cantante
+MICROFONO|Si canta dentro
+CHITARRA|Sei corde
+PIANOFORTE|Tasti bianchi e neri
+VIOLINO|Si suona con l'archetto
+BATTERIA|Piatti e tamburi
+TROMBA|Strumento a fiato di ottone
+FLAUTO|Strumento a fiato traverso
+ARPA|Strumento degli angeli
+NOTA|Do, re, mi...
+RITMO|Battito della musica
+MELODIA|Motivo musicale
+RITORNELLO|Si ripete nella canzone
+STROFA|Parte della canzone
+DISCO|Album
+ALBUM|Raccolta di canzoni
+SINGOLO|Canzone lanciata da sola
+HIT|Successo in classifica
+RADIO|Trasmette le canzoni
+SANREMO|Festival della canzone italiana
+FESTIVAL|Di Sanremo
+ARISTON|Teatro del Festival
+OPERA|Melodramma
+ARIA|Brano solista dell'opera
+TENORE|Voce maschile acuta
+SOPRANO|Voce femminile acuta
+BARITONO|Voce maschile media
+BASSO|Voce più grave
+VERDI|Compositore della Traviata
+PUCCINI|Compositore della Bohème
+ROSSINI|Compositore del Barbiere di Siviglia
+VIVALDI|Le quattro stagioni
+PAVAROTTI|Luciano, Big Luciano
+BOCELLI|Andrea, tenore di Lajatico
+SCALA|Teatro dell'opera di Milano
+ARENA|Di Verona, l'opera d'estate
+TRAVIATA|Violetta canta in quest'opera
+AIDA|Opera egizia di Verdi
+TOSCA|Opera di Puccini
+BOHEME|Opera di Puccini (senza accento)
+NABUCCO|Va' pensiero
+VASCO|Rossi, il Blasco
+LIGABUE|Luciano, Certe notti
+JOVANOTTI|Lorenzo, Penso positivo
+RAMAZZOTTI|Eros, Più bella cosa
+PAUSINI|Laura, La solitudine
+MINA|Tigre di Cremona
+BATTISTI|Lucio, Emozioni
+DALLA|Lucio, Caruso
+DEANDRE|Fabrizio, Bocca di rosa (in una parola)
+DEGREGORI|Francesco, Il Principe (in una parola)
+VENDITTI|Antonello, Notte prima degli esami
+MODUGNO|Domenico, Nel blu dipinto di blu
+VOLARE|Oh oh, cantare oh oh oh
+CELENTANO|Adriano, il Molleggiato
+MORANDI|Gianni, In ginocchio da te
+ZUCCHERO|Fornaciari, bluesman emiliano
+TIZIANOFERRO|Cantante di Latina (in una parola)
+MANESKIN|Band romana vincitrice dell'Eurovision
+EUROVISION|Gara canora europea
+RAP|Musica parlata in rima
+POP|Musica leggera commerciale
+ROCK|Musica con chitarre elettriche
+JAZZ|Musica improvvisata nata a New Orleans
+BLUES|Musica malinconica afroamericana
+TANGO|Ballo argentino
+VALZER|Ballo in tre tempi
+TARANTELLA|Ballo popolare del sud
+LISCIO|Ballo romagnolo
+KARAOKE|Si canta sulla base
+STONATO|Canta fuori tono
+APPLAUSO|Battimani
+BIS|Ancora!
+FAN|Ammiratore
+CUFFIE|Si mettono per ascoltare
+PLAYLIST|Lista di canzoni
+CAPOLAVORO|Opera somma
+INNO|Di Mameli
+MAMELI|Goffredo, Fratelli d'Italia
+OSANNA|Inno di lode
+[teska]
+GUCCINI|Francesco, la Locomotiva
+CONTE|Paolo, Azzurro
+PAOLI|Gino, Il cielo in una stanza
+TENCO|Luigi, Vedrai vedrai
+ENDRIGO|Sergio, Canzone per te
+BINDI|Umberto, Il nostro concerto
+LAUZI|Bruno, Ritornerai
+FOSSATI|Ivano, La costruzione di un amore
+BATTIATO|Franco, La cura
+CARMENCONSOLI|Cantantessa catanese (in una parola)
+NANNINI|Gianna, Bello e impossibile
+BERTE|Loredana, Non sono una signora (senza accento)
+MIAMARTINI|Almeno tu nell'universo (in una parola)
+ORNELLA|Vanoni di nome
+VANONI|Ornella, L'appuntamento
+PATTY|Pravo di nome
+PRAVO|Patty, La bambola
+MINGARDI|Andrea, cantante bolognese
+BAGLIONI|Claudio, Questo piccolo grande amore
+COCCIANTE|Riccardo, Margherita
+FOGLI|Riccardo, Storie di tutti i giorni
+RAF|Self Control
+POOH|Band di Pensiero
+NOMADI|Band di Io vagabondo
+STADIO|Band di Gaetano Curreri
+LITFIBA|Band di Piero Pelù
+PELU|Piero, voce dei Litfiba (senza accento)
+NEGRITA|Band aretina
+AFTERHOURS|Band di Manuel Agnelli
+SUBSONICA|Band torinese
+VERDENA|Band bergamasca
+ELIO|... e le Storie Tese
+GIORGIA|Come saprei
+ELISA|Luce (tramonti a nord est)
+ANNALISA|Mon amour
+MENGONI|Marco, L'essenziale
+MAHMOOD|Soldi
+BLANCO|Brividi con Mahmood
+ULTIMO|Cantautore romano di Pianeti
+ANGELINA|Mango, La noia
+GEOLIER|Rapper napoletano
+LAZZA|Rapper milanese, Cenere
+SFERA|... Ebbasta
+FEDEZ|Rapper milanese
+MARRACASH|Rapper della Barona
+CAPAREZZA|Rapper pugliese, Fuori dal tunnel
+ARTICOLO|... 31, gruppo rap milanese
+MAX|Pezzali, ex 883
+PEZZALI|Max, ex 883
+CARUSO|Enrico, tenore napoletano, e canzone di Dalla
+GIGLI|Beniamino, tenore
+CALLAS|Maria, la Divina
+TEBALDI|Renata, voce d'angelo
+FRENI|Mirella, soprano modenese
+MONTEVERDI|Claudio, Orfeo
+PERGOLESI|Giovanni Battista, Stabat Mater
+DONIZETTI|Gaetano, L'elisir d'amore
+BELLINI|Vincenzo, Norma
+NORMA|Opera di Bellini
+RIGOLETTO|La donna è mobile
+OTELLO|Opera di Verdi da Shakespeare
+FALSTAFF|Ultima opera di Verdi
+TURANDOT|Nessun dorma
+BUTTERFLY|Madama ...
+MASCAGNI|Pietro, Cavalleria rusticana
+LEONCAVALLO|Ruggero, Pagliacci
+PAGLIACCI|Ridi, pagliaccio
+CORELLI|Arcangelo, violinista barocco
+PAGANINI|Niccolò, non ripete
+SCARLATTI|Domenico, sonate per clavicembalo
+SALIERI|Antonio, rivale di Mozart
+BOCCHERINI|Luigi, Minuetto
+MORRICONE|Ennio, Il buono, il brutto, il cattivo
+ALLEGRO|Tempo vivace
+ADAGIO|Tempo lento
+ANDANTE|Tempo moderato
+PIANO|Suonare piano
+FORTE|Suonare forte
+CRESCENDO|Aumentando il volume
+LIBRETTO|Testo dell'opera
+MAESTRO|Dirige l'orchestra
+BACCHETTA|Del direttore d'orchestra
+ORCHESTRA|Filarmonica
+SINFONIA|Composizione per orchestra
+PRIMADONNA|Cantante principale (in una parola)
+CANTAUTORE|Scrive e canta le sue canzoni
+MANDOLINO|Strumento napoletano
+ORGANETTO|Fisarmonica popolare
+FISARMONICA|Strumento di Castelfidardo
+ZAMPOGNA|Strumento natalizio dei pastori
+OCARINA|Flauto di terracotta di Budrio
+TAMMORRA|Tamburo campano
+PIZZICA|Ballo salentino
+TARANTA|Notte della ..., a Melpignano
+[strucna]
+ZECCHINO|... d'Oro, festival dei bambini
+ANTONIANO|Bologna, coro dello Zecchino d'Oro
+TOPOGIGIO|Pupazzo della tv (in una parola)
+VILLA|Claudio, il reuccio
+RABAGLIATI|Alberto, Ba ba baciami piccina
+TRIO|... Lescano, sorelle canterine
+LESCANO|Trio di sorelle degli anni Trenta
+NILLA|Pizzi di nome
+PIZZI|Nilla, prima vincitrice di Sanremo
+CINQUETTI|Gigliola, Non ho l'età
+CANTAGIRO|Manifestazione canora itinerante
+FESTIVALBAR|Estate in musica (in una parola)
+EQUIPE|... 84, beat italiano
+CAMALEONTI|Band beat di Applausi
+NEWTROLLS|Band genovese di Concerto grosso (in una parola)
+PFM|Premiata Forneria Marconi
+ORME|Le ..., rock progressivo veneto
+BANCO|... del Mutuo Soccorso
+AREA|Band di Demetrio Stratos
+STRATOS|Demetrio, voce degli Area
+CCCP|Fedeli alla linea
+CSI|Consorzio Suonatori Indipendenti
+FERRETTI|Giovanni Lindo, voce dei CCCP
+RUGGERI|Enrico, Mistero
+CRISTICCHI|Simone, Ti regalerò una rosa
+SILVESTRI|Daniele, Salirò
+FABI|Niccolò, cantautore romano
+GAZZE|Max, cantautore romano (senza accento)
+BRUNORI|Sas, cantautore calabrese
+CALCUTTA|Cantautore di Latina
+COSMO|Cantautore elettronico di Ivrea
+LEVANTE|Cantautrice siciliana
+DIODATO|Fai rumore
+COLAPESCE|... e Dimartino
+DIMARTINO|Colapesce e ...
+ERMAL|Meta, Non mi avete fatto niente
+AMOROSO|Alessandra, cantante salentina
+EMMA|Marrone, Non è l'inferno
+NEGRAMARO|Band salentina di Giuliano Sangiorgi
+SANGIORGI|Giuliano, voce dei Negramaro
+BOOMDABASH|Band reggae salentina (in una parola)
+TAZENDA|Band sarda
+LIBERATO|Rapper napoletano dal volto nascosto
+CLEMENTINO|Rapper campano
+NEFFA|Cantante e rapper, Aspettando il sole
+TARTINI|Giuseppe, il Trillo del diavolo
+VIOTTI|Giovanni Battista, violinista piemontese
+SPONTINI|Gaspare, La vestale
+CHERUBINI|Luigi, Medea
+CILEA|Francesco, Adriana Lecouvreur
+GIORDANO|Umberto, Andrea Chénier
+BOITO|Arrigo, Mefistofele e librettista di Verdi
+PONCHIELLI|Amilcare, La Gioconda
+CATALANI|Alfredo, La Wally
+WALLY|La ..., opera di Catalani
+RESPIGHI|Ottorino, I pini di Roma
+MALIPIERO|Gian Francesco, compositore veneziano
+DALLAPICCOLA|Luigi, Il prigioniero
+NONO|Luigi, compositore d'avanguardia
+BERIO|Luciano, Sinfonia
+MADERNA|Bruno, direttore e compositore
+TOSCANINI|Arturo, direttore della Scala
+ABBADO|Claudio, direttore milanese
+MUTI|Riccardo, direttore napoletano
+GIULINI|Carlo Maria, direttore
+POLLINI|Maurizio, pianista
+MICHELANGELI|Arturo Benedetti, pianista
+ACCARDO|Salvatore, violinista
+GOBBI|Tito, baritono
+DELMONACO|Mario, tenore (in una parola)
+DISTEFANO|Giuseppe, tenore siciliano (in una parola)
+BERGONZI|Carlo, tenore verdiano
+SCOTTO|Renata, soprano
+RICCIARELLI|Katia, soprano
+BARTOLI|Cecilia, mezzosoprano
+LIUTO|Strumento rinascimentale a corde
+SPINETTA|Piccolo clavicembalo
+CEMBALO|Clavicembalo
+VIOLA|Strumento ad arco più grande del violino
+STRADIVARI|Antonio, liutaio cremonese
+GUARNERI|Famiglia di liutai cremonesi
+AMATI|Famiglia di liutai cremonesi, la più antica

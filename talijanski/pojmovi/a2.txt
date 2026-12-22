@@ -1,0 +1,291 @@
+# Calcio e sport — parole brevi
+[opca]
+GOL|Rete!
+PALLA|Rotonda
+SQUADRA|Undici in campo
+MISTER|Allenatore
+PORTA|Si difende
+RETE|Gonfiata dal pallone
+CAMPO|Verde rettangolo
+PRATO|Erba del campo
+PANCA|Riserve
+FISCHIO|Dell'arbitro
+FALLO|Da rigore
+ROSSO|Cartellino dell'espulsione
+GIALLO|Cartellino dell'ammonizione
+TIRO|In porta
+PARATA|Del portiere
+PASSAGGIO|Palla al compagno
+COLPO|Di testa
+TESTA|Colpo di ...
+PIEDE|Destro o sinistro
+TACCO|Colpo di ...
+CROSS|Palla in area
+AREA|Di rigore
+DISCHETTO|Del rigore
+CORNER|Angolo
+FASCIA|Del capitano
+CAPITANO|Porta la fascia
+TIFO|Sugli spalti
+SPALTI|Gradinate
+CURVA|Sud o Nord
+CORO|Della curva
+SCIARPA|Del tifoso
+COPPA|Alzata dal capitano
+TITOLO|Di campione
+GIRONE|Di andata o di ritorno
+ANDATA|Prima partita
+RITORNO|Seconda partita
+FINALE|Partita decisiva
+SEMIFINALE|Prima della finale
+DERBY|Della Madonnina
+GARA|Partita
+SFIDA|Duello
+PUNTI|Tre per la vittoria
+ZERO|A ... : nessun gol
+PALI|Della porta
+RIGORI|Si tirano dal dischetto
+TUFFO|Del portiere
+PRESA|Del portiere
+TACKLE|Intervento in scivolata
+DRIBBLING|Finta
+SCATTO|Allungo veloce
+CORSA|Atletica
+PISTA|Atletica
+STAFFETTA|Quattro per cento
+TESTIMONE|Si passa nella staffetta
+VOLATA|Arrivo in gruppo
+SPRINT|Accelerazione finale
+FUGA|Nel ciclismo
+GRUPPO|Plotone
+MAGLIA|Rosa
+BICI|Da corsa
+PEDALE|Si spinge
+SELLA|Ci si siede
+RUOTA|Di bici
+CASCO|In testa
+PODIO|Per i primi tre
+ORO|Medaglia
+ARGENTO|Medaglia del secondo
+BRONZO|Medaglia del terzo
+RECORD|Mondiale
+TRAGUARDO|Arrivo
+PARTENZA|Start
+VIA|Pronti, partenza ...!
+FISCHIETTO|Dell'arbitro
+CRONO|Tempo cronometrato
+GIRO|Della pista
+BOX|Ai ..., in Formula 1
+POLE|Prima posizione in griglia
+GRIGLIA|Di partenza
+CURVA|Parabolica
+PILOTA|Al volante
+CASCO|Del pilota
+MOTO|Da corsa
+TENNIS|Sport con la rete e la racchetta
+RETE|Del tennis
+PALLINA|Gialla
+SERVIZIO|Battuta
+ACE|Servizio imprendibile
+SMASH|Schiacciata nel tennis
+SET|Partita a sei giochi
+MATCH|Incontro
+PUNTO|Quindici, trenta, quaranta
+VOLLEY|Pallavolo
+SCHIACCIATA|Colpo d'attacco nel volley
+MURO|Difesa a rete nel volley
+CANESTRO|Basket
+TRIPLA|Tiro da tre
+DUNK|Schiacciata nel basket
+PALESTRA|Allenamento
+ATLETA|Sportivo
+SPORT|Attività fisica
+GINNASTICA|Corpo libero
+TRAVE|Attrezzo di ginnastica
+ANELLI|Attrezzo di ginnastica
+CAVALLO|Con maniglie
+NUOTO|In vasca
+VASCA|Olimpionica
+TUFFO|Dal trampolino
+STILE|Libero
+DORSO|Stile di nuoto
+RANA|Stile di nuoto
+DELFINO|Stile di nuoto
+SCI|Alpino o di fondo
+SLALOM|Gigante o speciale
+DISCESA|Libera
+PISTA|Nera
+SLITTA|Bob
+PATTINI|Sul ghiaccio
+HOCKEY|Su ghiaccio
+GOLF|Buca
+BUCA|Del golf
+MAZZA|Del golf
+PUTT|Colpo sul green
+GREEN|Prato della buca
+BOXE|Ring
+RING|Quadrato del pugile
+GUANTONI|Del pugile
+JUDO|Tatami
+KARATE|Kata
+SCHERMA|Pedana
+FIORETTO|Arma della scherma
+SCIABOLA|Arma della scherma
+SPADA|Arma della scherma
+VELA|Regata
+REMI|Canottaggio
+CANOA|Pagaia
+SURF|Tavola sulle onde
+RUGBY|Meta
+META|Nel rugby
+MISCHIA|Nel rugby
+[teska]
+INZAGHI|Pippo, re del fuorigioco, o Simone allenatore
+SINNER|Jannik di San Candido
+DAVIS|Coppa vinta dall'Italia per la prima volta nel 1976
+SUAREZ|Luis, Pallone d'Oro 1960 col Barcellona, poi all'Inter
+TOTTI|Francesco, er Pupone
+PIBE|De oro, Maradona
+ZICO|Galinho
+KAKA|Pallone d'Oro rossonero (senza accento)
+SHEVA|Shevchenko, in breve
+VIERI|Bobo, bomber
+IMMOBILE|Ciro, bomber laziale
+BARELLA|Nicolò, centrocampista sardo
+DONNARUMMA|Gianluigi, portiere
+CHIELLINI|Giorgio, difensore bianconero
+BONUCCI|Leonardo, difensore bianconero
+INSIGNE|Lorenzo, tiro a giro
+VERRATTI|Marco, regista pescarese
+JORGINHO|Regista italo-brasiliano
+CHIESA|Federico, figlio d'arte
+ZAMBROTTA|Gianluca, terzino del 2006
+GATTUSO|Rino, Ringhio
+ALLEGRI|Massimiliano, allenatore livornese
+RANIERI|Claudio, miracolo Leicester
+MOURINHO|Lo Special One
+SCUDETTO|Titolo tricolore
+TRICOLORE|Coccarda della Coppa Italia
+SERIEB|Cadetteria (in una parola)
+CADETTI|Serie B
+PRIMAVERA|Campionato giovanile
+UNDER|Nazionale giovanile
+EUROPEI|Campionato d'Europa
+WEMBLEY|Stadio della vittoria europea del 2021
+BERLINO|Sede della finale mondiale 2006
+MADRID|Sede della finale mondiale 1982
+CAMPIONI|Del mondo
+REAL|Madrid
+BARCA|Barcellona, in breve (senza accento)
+BAYERN|Monaco
+AJAX|Squadra di Amsterdam
+CELTIC|Squadra di Glasgow
+RANGERS|Squadra di Glasgow
+BOCA|Juniors di Buenos Aires
+RIVER|Plate
+CHELSEA|Squadra londinese
+ARSENAL|Gunners
+ANFIELD|Stadio del Liverpool
+CAMPNOU|Stadio del Barcellona (in una parola)
+BERNABEU|Stadio del Real (senza accento)
+MARACANA|Stadio di Rio (senza accento)
+DALLARA|Stadio di Bologna
+BENTEGODI|Stadio di Verona (in una parola)
+MARASSI|Stadio di Genova
+FRIULI|Stadio di Udine
+TARDINI|Stadio di Parma
+PARABOLICA|Curva di Monza
+LESMO|Curve di Monza
+ASCARI|Variante di Monza
+TAMBURELLO|Curva di Imola
+RIVAZZA|Curva di Imola
+TOSA|Curva di Imola
+ACQUEMINERALI|Curva di Imola (in una parola)
+POLEPOSITION|Prima casella (in una parola)
+PITSTOP|Sosta ai box (in una parola)
+SAFETYCAR|Vettura di sicurezza (in una parola)
+DRS|Ala mobile in F1
+MONOPOSTO|Auto di Formula 1
+SCUDERIA|Ferrari, team
+CAVALLINO|Rampante
+TIFOSI|Rossi di Monza
+GIRO|Di Lombardia
+SANREMO|Milano-...
+ROUBAIX|Parigi-...
+STRADEBIANCHE|Classica senese (in una parola)
+TIRRENO|...-Adriatico
+FIANDRE|Giro delle ...
+LOMBARDIA|Il ..., classica delle foglie morte
+GHISALLO|Madonna dei ciclisti
+MORTIROLO|Salita del Giro
+ZONCOLAN|Salita friulana
+STELVIO|Passo spesso Cima Coppi del Giro
+COPPI|Cima ..., la più alta del Giro
+CRONOMETRO|Prova contro il tempo
+MAGLIANERA|Ultimo in classifica (in una parola)
+MAGLIAGIALLA|Del Tour (in una parola)
+IRIDATO|Campione del mondo
+FOGNINI|Fabio, tennista ligure
+ERRANI|Sara, doppio
+FOROITALICO|Internazionali di Roma (in una parola)
+WIMBLEDON|Erba londinese
+ROLANDGARROS|Terra di Parigi (in una parola)
+USOPEN|Slam di New York (in una parola)
+[strucna]
+COVERCIANO|Centro tecnico federale
+FIGC|Federazione italiana gioco calcio
+LEGA|Calcio Serie A
+CALCIOPOLI|Scandalo del 2006
+TOTOCALCIO|Schedina del tredici
+TREDICI|Vincita al Totocalcio
+SCHEDINA|Uno, ics, due
+SISAL|Totocalcio storica
+NOVANTESIMO|Programma di Paolo Valenti
+VALENTI|Paolo, Novantesimo minuto
+CARIOCA|Brasiliano
+MARTELLINI|Nando, campioni del mondo!
+PIZZUL|Bruno, telecronista
+CARESSA|Fabio, telecronista
+CIOTTI|Sandro, Tutto il calcio minuto per minuto
+AMERI|Enrico, radiocronista
+FERRETTI|Mario: «Un uomo solo è al comando»
+ZAVOLI|Sergio, Processo alla tappa
+GALEAZZI|Giampiero, canottaggio
+ABBAGNALE|Fratelli del canottaggio
+CAMPAGNOLO|Cambi per bici
+BIANCHI|Bici celeste
+COLNAGO|Bici di Cambiago
+PINARELLO|Bici trevigiane
+WILIER|Bici di Bassano
+DESROSA|Bici milanesi (in una parola)
+ALFONSINA|Strada, unica donna al Giro
+CRONOSCALATA|Gara in salita contro il tempo
+SAMPDORIA|Club blucerchiato
+SPAL|Club di Ferrara
+VERCELLI|Pro ...
+CASALE|Scudetto del 1914
+NOVESE|Scudetto del 1922
+LUCCHESE|Rossoneri toscani
+CAGLIARI|Scudetto del 1970
+VERONA|Scudetto del 1985
+SAMP|Scudetto del 1991
+LAZIALI|Scudetto del 1974 e del 2000
+VIOLA|Scudetti del 1956 e del 1969
+TORINO|Grande Torino di Superga
+SUPERGA|Tragedia del 1949
+LOIK|Ezio, Grande Torino
+BACIGALUPO|Valerio, portiere del Grande Torino
+GABETTO|Guglielmo, Grande Torino
+OSSOLA|Franco, Grande Torino
+PULICI|Paolo, Puliciclone
+GRAZIANI|Ciccio, gemello del gol granata
+CAUSIO|Franco, il Barone
+BETTEGA|Roberto, Bobby gol
+ANASTASI|Pietro, Pietruzzu
+BONINSEGNA|Roberto, Bonimba
+FACCHETTI|Giacinto, terzino goleador
+BURGNICH|Tarcisio, la Roccia
+JAIR|Ala brasiliana della Grande Inter
+CORSO|Mario, il piede sinistro di Dio
+ALTAFINI|José, Mazola
+SCHIAFFINO|Pepe, regista uruguaiano

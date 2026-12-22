@@ -1,0 +1,325 @@
+# Cucina e vini — RISPOSTA|definizione, per livello: [opca] facile, [teska] media, [strucna] difficile
+[opca]
+PIZZA|Margherita, la regina di Napoli
+PASTA|Si scola al dente
+PESTO|Salsa genovese al basilico
+RAGU|Sugo alla bolognese
+TIRAMISU|Dolce al mascarpone e caffè
+LASAGNE|Pasta al forno a strati
+RISOTTO|Alla milanese, con lo zafferano
+GELATO|Cono o coppetta
+ESPRESSO|Caffè ristretto al bar
+CAPPUCCINO|Caffè con latte schiumato, mai dopo pranzo
+CORNETTO|Brioche della colazione al bar
+BRIOCHE|Cornetto, al nord
+PANETTONE|Dolce natalizio milanese
+PANDORO|Dolce natalizio veronese
+COLOMBA|Dolce di Pasqua
+MOZZARELLA|Formaggio della caprese
+PARMIGIANO|Si grattugia sulla pasta
+GORGONZOLA|Formaggio erborinato lombardo
+RICOTTA|Ripieno dei cannoli
+MASCARPONE|Formaggio cremoso del tiramisù
+PROSCIUTTO|Crudo di Parma o di San Daniele
+SALAME|Si affetta per l'antipasto
+MORTADELLA|Salume bolognese con il pistacchio
+SPAGHETTI|Lunghi, alla carbonara
+PENNE|Pasta corta all'arrabbiata
+FUSILLI|Pasta a spirale
+RAVIOLI|Pasta ripiena
+TORTELLINI|Pasta ripiena in brodo, bolognese
+GNOCCHI|Di patate, si mangiano il giovedì a Roma
+POLENTA|Farina di mais cotta, piatto del nord
+MINESTRONE|Zuppa di verdure
+BRUSCHETTA|Pane tostato con pomodoro
+FOCACCIA|Pane ligure all'olio
+GRISSINI|Bastoncini di pane torinesi
+CANNOLO|Dolce siciliano con la ricotta
+ARANCINO|Palla di riso fritta siciliana
+CAPRESE|Insalata con mozzarella e pomodoro
+CARBONARA|Pasta con guanciale, uovo e pecorino
+AMATRICIANA|Pasta con guanciale e pomodoro
+OLIO|Extravergine d'oliva
+ACETO|Balsamico di Modena
+BASILICO|Erba regina del pesto
+ORIGANO|Profuma la pizza
+AGLIO|Si mette nel soffritto
+CIPOLLA|Base del soffritto
+POMODORO|San Marzano, il re della salsa
+SUGO|Condimento rosso della pasta
+SALSA|Di pomodoro
+VINO|Rosso o bianco
+CHIANTI|Vino rosso toscano
+PROSECCO|Bollicine venete
+SPUMANTE|Si stappa a Capodanno
+GRAPPA|Distillato di vinacce
+LIMONCELLO|Liquore della costiera amalfitana
+AMARO|Digestivo dopo pranzo
+APEROL|Si usa per lo spritz
+SPRITZ|Aperitivo arancione veneto
+NEGRONI|Cocktail di gin, bitter e vermut
+BIRRA|Bionda o rossa
+CAFFE|Si prende al bar (senza accento)
+MOKA|Caffettiera italiana
+TAZZINA|Per l'espresso
+FORNO|A legna, per la pizza
+PADELLA|Per friggere
+PENTOLA|Per la pasta
+MESTOLO|Per il sugo
+SCOLAPASTA|Si usa per scolare
+TAGLIERE|Per affettare
+GRATTUGIA|Per il formaggio
+ANTIPASTO|Si mangia prima del primo
+PRIMO|Pasta o risotto, nel menù
+SECONDO|Carne o pesce, nel menù
+CONTORNO|Verdure accanto al secondo
+DOLCE|Fine pasto
+FRUTTA|Si mangia alla fine
+TRATTORIA|Locale alla buona
+OSTERIA|Locale dove si beve vino
+PIZZERIA|Forno a legna e margherite
+GELATERIA|Coni e coppette
+ENOTECA|Negozio di vini
+CUOCO|Chef
+CAMERIERE|Porta i piatti
+CONTO|Si chiede alla fine
+MANCIA|Si lascia al cameriere
+MENU|Elenco dei piatti
+RICETTA|Della nonna
+FRITTATA|Uova in padella
+POLPETTE|Di carne, al sugo
+COTOLETTA|Alla milanese, impanata
+ARROSTO|Carne al forno
+BISTECCA|Alla fiorentina
+PANINO|Imbottito
+TRAMEZZINO|Panino triangolare
+PIADINA|Romagnola, si farcisce
+CALZONE|Pizza chiusa
+MARGHERITA|Pizza tricolore
+MARINARA|Pizza con aglio e origano
+FRITTO|Misto di pesce
+CALAMARI|Fritti ad anelli
+COZZE|Alla marinara
+VONGOLE|Spaghetti alle ...
+SCAMPI|Crostacei pregiati
+GAMBERI|Crostacei rosa
+TONNO|In scatola
+ACCIUGHE|Sotto sale
+BACCALA|Merluzzo salato (senza accento)
+MELANZANE|Alla parmigiana
+ZUCCHINE|Fiori di ..., fritti
+PEPERONI|Rossi e gialli
+CARCIOFI|Alla romana
+FAGIOLI|Pasta e ...
+LENTICCHIE|Si mangiano a Capodanno
+CECI|Legumi della farinata
+PATATE|Al forno
+FUNGHI|Porcini
+TARTUFO|Bianco d'Alba
+MIELE|Delle api
+NUTELLA|Crema alla nocciola
+BISCOTTI|Da inzuppare
+CROSTATA|Torta con la marmellata
+TORTA|Della nonna
+CANNOLI|Siciliani con la ricotta
+SFOGLIATELLA|Dolce napoletano a strati
+BABA|Dolce napoletano al rum (senza accento)
+PANNA|Cotta, dolce
+ZABAIONE|Crema di uova e marsala
+CIOCCOLATO|Fondente
+GELATI|Coni
+GRANITA|Siciliana, con la brioche
+SORBETTO|Al limone
+[teska]
+PECORINO|Formaggio di pecora, romano o sardo
+GUANCIALE|Salume della carbonara
+PANCETTA|Salume dal maiale, a dadini
+NDUJA|Salume calabrese piccante spalmabile
+BRESAOLA|Salume valtellinese di manzo
+SPECK|Prosciutto affumicato altoatesino
+LARDO|Di Colonnata
+BURRATA|Formaggio pugliese dal cuore cremoso
+STRACCIATELLA|Gelato con scaglie di cioccolato, o cuore di burrata
+FONTINA|Formaggio valdostano
+TALEGGIO|Formaggio lombardo a crosta lavata
+ASIAGO|Formaggio veneto DOP
+SCAMORZA|Formaggio a pera, anche affumicato
+PROVOLONE|Formaggio a pasta filata
+STRACCHINO|Formaggio morbido lombardo
+OSSOBUCO|Specialità milanese di stinco di vitello
+SALTIMBOCCA|Alla romana, con salvia e prosciutto
+CACCIUCCO|Zuppa di pesce livornese
+RIBOLLITA|Zuppa toscana di pane e verdure
+PANZANELLA|Insalata toscana di pane raffermo
+PAPPARDELLE|Pasta larga, al cinghiale
+TAGLIATELLE|Pasta lunga emiliana al ragù
+ORECCHIETTE|Pasta pugliese con le cime di rapa
+TROFIE|Pasta ligure col pesto
+BUCATINI|All'amatriciana
+RIGATONI|Con la pajata, a Roma
+PACCHERI|Pasta napoletana grande
+CANNELLONI|Pasta ripiena al forno
+TORTELLI|Di zucca, mantovani
+CAPPELLETTI|Pasta ripiena romagnola
+AGNOLOTTI|Pasta ripiena piemontese
+PIZZOCCHERI|Pasta di grano saraceno valtellinese
+GRICIA|Pasta romana con guanciale e pecorino
+CACIOEPEPE|Pasta romana con formaggio e pepe (in una parola)
+VITELLOTONNATO|Antipasto piemontese (in una parola)
+BAGNACAUDA|Salsa calda piemontese all'aglio (in una parola)
+PEPERONATA|Contorno di peperoni stufati
+CAPONATA|Melanzane in agrodolce siciliane
+PARMIGIANA|Di melanzane
+SUPPLI|Crocchette romane di riso (senza accento)
+FARINATA|Torta di ceci ligure
+CECINA|Farinata, a Livorno
+PANELLE|Frittelle palermitane di ceci
+CASSATA|Dolce siciliano con la ricotta e i canditi
+PASTIERA|Dolce napoletano di Pasqua
+CANTUCCI|Biscotti toscani alle mandorle
+AMARETTI|Biscotti di Saronno
+PANFORTE|Dolce senese
+TORRONE|Di Cremona
+ZEPPOLE|Si mangiano per San Giuseppe
+CHIACCHIERE|Dolci di Carnevale
+STRUFFOLI|Palline di miele natalizie napoletane
+SEMIFREDDO|Dessert gelato
+AFFOGATO|Gelato con il caffè versato sopra
+MACCHIATO|Caffè con un po' di latte
+CORRETTO|Caffè con la grappa
+RISTRETTO|Caffè con poca acqua
+LUNGO|Caffè con più acqua
+GINSENG|Caffè dolce in tazzina
+BAROLO|Il re dei vini piemontesi
+BARBARESCO|Vino piemontese di nebbiolo
+BRUNELLO|Di Montalcino
+AMARONE|Della Valpolicella
+LAMBRUSCO|Rosso frizzante emiliano
+VERMENTINO|Bianco sardo e ligure
+NEBBIOLO|Il vitigno del Barolo
+SANGIOVESE|Vitigno del Chianti
+PRIMITIVO|Rosso pugliese di Manduria
+FRANCIACORTA|Metodo classico lombardo
+MARSALA|Vino liquoroso siciliano
+VERMUT|Vino aromatizzato torinese
+SAMBUCA|Liquore all'anice, con la mosca
+NOCINO|Liquore di noci
+AMARETTO|Liquore di Saronno
+CAMPARI|Bitter rosso milanese
+BELLINI|Aperitivo veneziano con la pesca
+VINSANTO|Si beve con i cantucci (in una parola)
+DOC|Sigla di vino a denominazione d'origine
+DOCG|Sigla della denominazione garantita
+DOP|Sigla di prodotto a origine protetta
+IGP|Sigla di indicazione geografica protetta
+SOFFRITTO|Cipolla, carota e sedano
+BATTUTO|Trito di lardo e aromi
+BESCIAMELLA|Salsa bianca delle lasagne
+MANTECARE|Rendere cremoso il risotto
+SCOLARE|Togliere l'acqua alla pasta
+SFUMARE|Bagnare col vino e far evaporare
+TOSTARE|Si fa col riso prima del brodo
+IMPANARE|Passare nel pangrattato
+GRIGLIA|Per la carne alla brace
+BRACE|Carbone ardente
+SPIEDO|Per arrostire girando
+MATTARELLO|Stende la sfoglia
+SFOGLIA|Pasta tirata col mattarello
+TAGLIERE|Di salumi e formaggi
+ZAFFERANO|Colora il risotto alla milanese
+ROSMARINO|Profuma le patate al forno
+SALVIA|Col burro, sui tortelli
+ALLORO|Foglia nel ragù
+PREZZEMOLO|Sta dappertutto, come certa gente
+PEPERONCINO|Rende piccante l'arrabbiata
+CAPPERI|Di Pantelleria
+PINOLI|Nel pesto
+NOCCIOLE|Del Piemonte
+PISTACCHI|Di Bronte
+MANDORLE|Di Avola
+RADICCHIO|Rosso di Treviso
+RUCOLA|Insalata dal sapore piccante
+CICORIA|Verdura amara
+FINOCCHIO|Ortaggio digestivo
+[strucna]
+CULATELLO|Salume pregiato di Zibello
+COTECHINO|Si mangia con le lenticchie a Capodanno
+ZAMPONE|Piede di maiale ripieno modenese
+SOPPRESSATA|Salume calabrese
+CAPOCOLLO|Coppa, al sud
+FINOCCHIONA|Salame toscano al finocchio
+COPPA|Salume di collo di maiale
+CASTELMAGNO|Formaggio piemontese DOP di montagna
+BITTO|Formaggio valtellinese stagionato
+CACIOCAVALLO|Formaggio a pasta filata appeso a coppie
+CASUMARZU|Formaggio sardo con le larve (in una parola)
+FIORE|... sardo, pecorino DOP
+MONTASIO|Formaggio friulano
+RASCHERA|Formaggio piemontese DOP
+PAJATA|Intestino di vitello, alla romana
+CORATELLA|Frattaglie d'agnello romane
+TRIPPA|Alla fiorentina, o alla romana
+LAMPREDOTTO|Panino fiorentino di trippa
+ARROSTICINI|Spiedini d'agnello abruzzesi
+BOTTARGA|Uova di muggine sarde
+ANOLINI|Pasta ripiena parmigiana in brodo
+CASONCELLI|Pasta ripiena bergamasca
+CULURGIONES|Pasta ripiena sarda
+MALLOREDDUS|Gnocchetti sardi
+PICI|Spaghettoni toscani fatti a mano
+STROZZAPRETI|Pasta romagnola attorcigliata
+BIGOLI|Spaghettoni veneti
+CORZETTI|Medaglioni di pasta liguri
+SAGNE|Pasta abruzzese e salentina
+FREGOLA|Pasta sarda a palline tostata
+SEADAS|Dolce sardo fritto col miele
+BUCCELLATO|Dolce natalizio siciliano ai fichi
+FRITTOLE|Frittelle veneziane di Carnevale
+BICERIN|Bevanda torinese di caffè e cioccolato
+GIANDUIOTTO|Cioccolatino torinese
+ZUPPAINGLESE|Dolce al cucchiaio con l'alchermes (in una parola)
+ALCHERMES|Liquore rosso dei dolci
+MARITOZZO|Panino dolce romano con la panna
+SFOGLIATA|Riccia o frolla, a Napoli
+FRAPPE|Chiacchiere, a Roma
+CASTAGNACCIO|Torta toscana di farina di castagne
+BACI|... Perugina, cioccolatini col biglietto
+TAGLIOLINI|Pasta sottile al tartufo
+AGLIONE|Aglio gigante della Val di Chiana
+CARDO|Ortaggio della bagna cauda
+PUNTARELLE|Cicoria romana con le acciughe
+CIME|... di rapa, con le orecchiette
+SCAROLA|Indivia nella pizza napoletana
+FRIARIELLI|Broccoletti napoletani
+LUPINI|Legumi salati da sgranocchiare
+CICERCHIA|Legume antico marchigiano
+FARRO|Cereale antico della Garfagnana
+GRANO|Saraceno, dei pizzoccheri
+AGLIANICO|Vitigno campano del Taurasi
+NEROAVOLA|Vitigno siciliano (in una parola)
+REFOSCO|Vitigno rosso friulano
+TEROLDEGO|Vitigno rosso trentino
+SAGRANTINO|Vitigno di Montefalco
+CANNONAU|Rosso sardo
+VERNACCIA|Bianco di San Gimignano
+GRECO|Di Tufo, bianco campano
+FIANO|Di Avellino, bianco
+PASSITO|Vino da uve appassite, di Pantelleria
+RECIOTO|Passito veneto
+SCIACCHETRA|Passito delle Cinque Terre (senza accento)
+DOLCETTO|Rosso piemontese, non dolce
+BARBERA|Rosso piemontese d'Asti
+ARNEIS|Bianco del Roero
+LUGANA|Bianco del Garda
+SOAVE|Bianco veronese
+VALPOLICELLA|Rosso veronese
+RIPASSO|Valpolicella passata sulle vinacce dell'Amarone
+TAURASI|Rosso irpino
+ETNA|Vini del vulcano
+ZIBIBBO|Moscato di Alessandria siciliano
+MIRTO|Liquore sardo di bacche
+GENEPY|Liquore alpino d'artemisia
+FERNET|Amaro milanese
+CYNAR|Amaro al carciofo
+CHINOTTO|Bibita amara di agrumi
+SBRISOLONA|Torta mantovana friabile

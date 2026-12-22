@@ -1,0 +1,410 @@
+# Parole italiane di 4 lettere
+CASA|Ci si abita|L
+SOLE|Splende di giorno|L
+MARE|Distesa d'acqua salata|L
+PANE|Si compra dal fornaio|L
+NASO|Sta in mezzo alla faccia|L
+LUNA|Il satellite della Terra|L
+OASI|Verde nel deserto|S
+ASTA|Vendita al miglior offerente|S
+ORCA|Cetaceo bianco e nero|S
+ROSA|Fiore con le spine|L
+GATO|Gatto, in spagnolo|T
+CANE|Il migliore amico dell'uomo|L
+TOPO|Lo insegue il gatto|L
+LUPO|Ulula alla luna|L
+ORSO|Ama il miele e va in letargo|L
+VOLO|Viaggio in aereo|L
+TRENO|Viaggia sui binari|L
+NAVE|Solca i mari|L
+AUTO|La macchina, in breve|L
+MOTO|Ha due ruote e un motore|L
+BICI|Bicicletta, in breve|L
+TAXI|Auto pubblica con tassametro|L
+ARTE|Pittura, scultura, musica...|L
+AMORE|Fa girare il mondo|L
+VITA|Il contrario della morte|L
+ANNO|Dodici mesi|L
+MESE|Circa trenta giorni|L
+DOMA|Si fa ai cavalli selvaggi|S
+NOTE|Do, re, mi, fa...|L
+NOTA|Appunto o suono|L
+VOCE|La usa il cantante|L
+CORO|Canta in gruppo|L
+ARIA|La respiriamo|L
+ACQUA|Si beve quando si ha sete|L
+FUMO|Esce dal camino|L
+NEVE|Bianca e fredda, cade d'inverno|L
+GELO|Freddo intenso|L
+VENTO|Muove le foglie|L
+ALBA|Il sorgere del sole|L
+SERA|Viene dopo il pomeriggio|L
+NOTTE|Tempo di dormire|L
+OGGI|Non ieri né domani|L
+IERI|Il giorno prima di oggi|L
+DOPO|Più tardi|L
+MOLTO|Tanto|L
+POCO|Non molto|L
+TUTTO|Ogni cosa|L
+NULLA|Niente|L
+OGNI|Ciascuno|L
+ALTO|Il contrario di basso|L
+BASSO|Il contrario di alto|L
+LUNGO|Il contrario di corto|L
+NERO|Il colore del carbone|L
+ROSSO|Il colore del fuoco|L
+BLU|Il colore del mare profondo|L
+OLIO|Condisce l'insalata|L
+SALE|Si mette nell'acqua della pasta|L
+SUGO|Condimento della pasta|L
+RISO|Si usa per il risotto|L
+MELA|Una al giorno toglie il medico di torno|L
+PERA|Frutto a forma di goccia|L
+FICO|Frutto estivo, ma anche "che figata"|L
+KIWI|Frutto verde peloso|L
+LIME|Agrume verde del mojito|S
+TORTA|Si spengono le candeline sopra|L
+DOLCE|Fine pasto zuccherato|L
+CENA|Pasto serale|L
+MENU|Lista delle portate|L
+OSTE|Il padrone dell'osteria|S
+CUOCO|Lavora ai fornelli|L
+PIZZA|Margherita o quattro stagioni|L
+POLLO|Si mangia arrosto|L
+UOVO|Prima di lui la gallina, o viceversa?|L
+LATTE|Bianco, si beve a colazione|L
+TAZZA|Contiene il cappuccino|L
+TÈ|Bevanda inglese delle cinque|L
+BIRRA|Bionda o rossa, si beve fresca|L
+VINO|Rosso o bianco, dalla vite|L
+ODORE|Lo sente il naso|L
+ORTO|Ci si coltivano le verdure|L
+PRATO|Distesa d'erba|L
+BOSCO|Pieno di alberi|L
+LAGO|Specchio d'acqua circondato da terra|L
+ISOLA|Terra circondata dal mare|L
+MONTE|Montagna|L
+COLLE|Piccola altura|L
+VALLE|Sta tra due monti|L
+RIVA|Sponda del fiume|L
+LIDO|Spiaggia attrezzata|L
+ONDA|Arriva sulla spiaggia|L
+PORTO|Ci attraccano le navi|L
+FARO|Guida le navi di notte|L
+VELA|La gonfia il vento|L
+REMO|Spinge la barca|L
+ANCORA|Tiene ferma la nave|L
+ROTTA|Direzione di navigazione|S
+MAPPA|Carta geografica|L
+GUIDA|Ti accompagna in visita|L
+VIALE|Strada alberata|L
+PONTE|Unisce due sponde|L
+TORRE|Quella di Pisa pende|L
+MURO|Parete|L
+TETTO|Copre la casa|L
+SALA|Stanza grande|L
+LETTO|Ci si dorme|L
+SOFA|Divano (senza accento)|S
+SEDIA|Ha quattro gambe ma non cammina|L
+TAVOLO|Ci si mangia sopra|L
+PORTA|Si apre e si chiude|L
+VASO|Contiene i fiori|L
+LAMPADA|Fa luce sul comodino|L
+SPECCHIO|Riflette la tua immagine|L
+CHIAVE|Apre la porta|L
+CODA|La muove il cane contento|L
+PELO|Lo perde il gatto sul divano|L
+ZAMPA|Piede dell'animale|L
+NIDO|Casa degli uccellini|L
+ALI|Servono per volare|L
+BECCO|Bocca dell'uccello|L
+GALLO|Canta all'alba|L
+CAVALLO|Nitrisce|L
+MUCCA|Fa muu e dà il latte|L
+CAPRA|Bela e ama le rocce|L
+PECORA|Dà la lana|L
+MULO|Testardo per antonomasia|L
+ASINO|Raglia|L
+RANA|Gracida nello stagno|L
+ROSPO|Bacialo: forse diventa principe|L
+LEONE|Il re della savana|L
+TIGRE|Felino a strisce|L
+ZEBRA|Cavallo a righe|L
+FOCA|Batte le pinne sugli scogli|L
+DELFINO|Il più simpatico del mare|L
+SQUALO|Pesce temuto dai bagnanti|L
+TONNO|Pesce in scatola|L
+POLPO|Ha otto tentacoli|L
+CIGNO|Elegante uccello bianco del lago|L
+GUFO|Uccello notturno saggio|L
+CORVO|Uccello nero gracchiante|L
+MERLO|Uccello nero dal becco giallo|S
+VESPA|Punge, ma è anche uno scooter|L
+FORMICA|Lavora tutta l'estate, cicala no|L
+MOSCA|Insetto fastidioso a tavola|L
+RAGNO|Tesse la tela|L
+LUMACA|Lenta, con la casa sulle spalle|L
+VERME|Lo usa il pescatore come esca|L
+ERBA|Verde, sul prato|L
+FOGLIA|Cade in autunno|L
+RAMO|Parte dell'albero|L
+RADICE|Sta sotto terra|L
+SEME|Da lui nasce la pianta|L
+FIORE|Lo cogli in giardino|L
+GIGLIO|Fiore simbolo di Firenze|S
+VIOLA|Fiore e colore|L
+PINO|Albero delle pigne|L
+ABETE|Albero di Natale|L
+OLMO|Albero dei viali|S
+ULIVO|Dà le olive|L
+QUERCIA|Albero delle ghiande|L
+PALMA|Albero dei datteri|L
+ROCCIA|Pietra grande|L
+SASSO|Piccola pietra|L
+SABBIA|Ricopre la spiaggia|L
+FANGO|Terra bagnata|L
+POLVERE|Si toglie con lo straccio|L
+FUOCO|Brucia|L
+FIAMMA|Lingua di fuoco|L
+CALDO|Il contrario di freddo|L
+FREDDO|Il contrario di caldo|L
+TEPORE|Calore piacevole|S
+CIELO|Azzurro sopra di noi|L
+STELLA|Brilla di notte|L
+NUBE|Nuvola|L
+PIOGGIA|Cade dalle nuvole|L
+TUONO|Segue il lampo|L
+LAMPO|Precede il tuono|L
+IRIDE|Arcobaleno, oppure parte dell'occhio|S
+OCCHIO|Ci vedi con questo|L
+BOCCA|Ci mangi con questa|L
+DENTE|Lo controlla il dentista|L
+LABBRO|Si tinge col rossetto|L
+VISO|Faccia|L
+COLLO|Unisce testa e corpo|L
+SPALLA|Ci si piange sopra|L
+BRACCIO|Va dalla spalla alla mano|L
+MANO|Ha cinque dita|L
+DITO|Indica|L
+PIEDE|Lo metti nella scarpa|L
+GAMBA|Serve per camminare|L
+PANCIA|Brontola quando hai fame|L
+CUORE|Batte|L
+OSSO|Il cane lo sotterra|L
+PELLE|Ricopre il corpo|L
+SANGUE|Rosso, nelle vene|L
+SONNO|Lo hai la sera|L
+SOGNO|Lo fai dormendo|L
+RISO|Ridere, ma anche il chicco bianco|L
+PIANTO|Lacrime|L
+GIOIA|Felicità|L
+NOIA|Quando non succede niente|L
+ANSIA|Preoccupazione agitata|L
+PAURA|Te la fa il film horror|L
+CORAGGIO|Lo ha l'eroe|L
+FAME|Si ha prima di pranzo|L
+SETE|Si ha dopo la corsa|L
+IDEA|Lampadina accesa in testa|L
+DUBBIO|Incertezza|L
+CAOS|Grande disordine|L
+ORDINE|Ogni cosa al suo posto|L
+REGOLA|Si deve rispettare|L
+LEGGE|La fa il Parlamento|L
+CODICE|Raccolta di leggi o di numeri segreti|S
+GIUDICE|Emette la sentenza|L
+PENA|Castigo|L
+MULTA|Te la fa il vigile|L
+TASSA|La paghi allo Stato|L
+SOLDI|Non fanno la felicità, dicono|L
+EURO|La moneta italiana|L
+CONTO|Si chiede al cameriere|L
+PREZZO|Quanto costa|L
+SCONTO|Prezzo ridotto|L
+SALDI|Tempo di sconti nei negozi|L
+NEGOZIO|Ci si fanno acquisti|L
+CASSA|Ci si paga|L
+BANCA|Custodisce i risparmi|L
+CARTA|Ci si scrive sopra|L
+PENNA|Ci si scrive|L
+LIBRO|Si legge|L
+PAGINA|Si gira leggendo|L
+RIGA|Linea di testo|L
+PAROLA|Gruppo di lettere con un senso|L
+LETTERA|Si spedisce, oppure è una A|L
+FRASE|Ha soggetto e verbo|L
+TEMA|Compito in classe di italiano|L
+VOTO|Si prende a scuola|L
+SCUOLA|Ci vanno gli studenti|L
+CLASSE|Aula piena di alunni|L
+BANCO|Ci si siede a scuola|L
+GESSO|Scrive sulla lavagna|L
+ZAINO|Si porta sulle spalle|L
+GITA|Piccolo viaggio scolastico|L
+ESAME|Fa venire l'ansia agli studenti|L
+LAUREA|Si festeggia con la corona d'alloro|L
+TESI|Si discute alla laurea|S
+PROF|Insegnante, in breve|L
+ALUNNO|Studente|L
+AMICO|Chi lo trova trova un tesoro|L
+NEMICO|Il contrario di amico|L
+SPOSO|Aspetta all'altare|L
+NOZZE|Matrimonio|L
+FESTA|Si fa per il compleanno|L
+REGALO|Si scarta con gioia|L
+DONO|Regalo|L
+AUGURI|Si fanno al compleanno|L
+BACIO|Si dà con le labbra|L
+ABBRACCIO|Si dà con le braccia|L
+SORRISO|Curva gentile delle labbra|L
+CIAO|Saluto informale|L
+BUONO|Il contrario di cattivo|L
+BELLO|Il contrario di brutto|L
+BRUTTO|Il contrario di bello|L
+NUOVO|Mai usato|L
+VECCHIO|Ha molti anni|L
+GIOVANE|Ha pochi anni|L
+GRANDE|Il contrario di piccolo|L
+PICCOLO|Il contrario di grande|L
+FORTE|Robusto|L
+DEBOLE|Senza forza|L
+VELOCE|Rapido|L
+LENTO|Come la lumaca|L
+FACILE|Il contrario di difficile|L
+PIENO|Il contrario di vuoto|L
+VUOTO|Il contrario di pieno|L
+CARO|Costoso, oppure amato|L
+POVERO|Senza soldi|L
+RICCO|Pieno di soldi|L
+FELICE|Contento|L
+TRISTE|Il contrario di allegro|L
+STANCO|Ha bisogno di riposo|L
+PIGRO|Odia la sveglia|L
+FURBO|Astuto come una volpe|L
+SAGGIO|Il vecchio della tribù|L
+MATTO|Pazzo|L
+PAZZO|Fuori di testa|L
+STRANO|Bizzarro|L
+UNICO|Solo nel suo genere|L
+PARI|Il contrario di dispari|L
+ZERO|Prima dell'uno|L
+UNO|Il primo numero|L
+OTTO|Due volte quattro|L
+NOVE|Tre volte tre|L
+DIECI|Il voto massimo a scuola|L
+CENTO|Dieci volte dieci|L
+MILLE|Dieci volte cento|L
+META|Obiettivo|L
+META|Obiettivo|L
+FINE|Conclusione|L
+INIZIO|Il contrario di fine|L
+PARTE|Pezzo di un tutto|L
+LATO|Il quadrato ne ha quattro|L
+PUNTO|Si mette alla fine della frase|L
+LINEA|Si traccia col righello|L
+FORMA|Aspetto esteriore|L
+PESO|Lo misura la bilancia|L
+METRO|Cento centimetri|L
+LITRO|Misura per l'acqua|L
+CHILO|Mille grammi|L
+GRADO|Unità della temperatura|L
+ORARIO|Tabella dei treni|L
+SVEGLIA|Suona al mattino, purtroppo|L
+TIMER|Conta il tempo in cucina|S
+RADIO|Si ascolta in macchina|L
+FILM|Si guarda al cinema|L
+FOTO|Immagine scattata|L
+VIDEO|Si guarda sullo schermo|L
+GIOCO|Si fa per divertirsi|L
+DADO|Ha sei facce|L
+CARTE|Si mescolano prima di giocare|L
+SCACCHI|Gioco con re e regina|L
+PALLA|È rotonda e rimbalza|L
+GOL|Fa esultare lo stadio|L
+TIFO|Lo fanno gli ultras|L
+SPORT|Calcio, tennis, nuoto...|L
+CORSA|Gara di velocità|L
+GARA|Competizione|L
+PREMIO|Si riceve vincendo|L
+COPPA|Trofeo da alzare al cielo|L
+MEDAGLIA|Oro, argento o bronzo|L
+RECORD|Primato|L
+SQUADRA|Gruppo di giocatori|L
+ARBITRO|Fischia i falli|L
+FALLO|Lo fischia l'arbitro|L
+RETE|La porta del calcio, o internet|L
+CAMPO|Si gioca a calcio qui|L
+PISTA|Si corre qui|L
+SALTO|Si fa in alto o in lungo|L
+NUOTO|Sport in piscina|L
+SCI|Sport sulla neve|L
+TENNIS|Racchetta e pallina gialla|L
+GOLF|Sport con buche e mazze|L
+YOGA|Disciplina indiana di respiro e posizioni|L
+DIETA|Inizia sempre lunedì|L
+PALESTRA|Ci si allena|L
+MEDICO|Visita i pazienti|L
+FARMACO|Medicina|L
+TOSSE|Fa coff coff|L
+FEBBRE|Si misura col termometro|L
+CEROTTO|Si mette sulla ferita|L
+DOTTORE|Il medico|L
+NONNO|Racconta storie di una volta|L
+NONNA|Fa le tagliatelle la domenica|L
+MAMMA|C'è solo lei|L
+PAPA|Il capo della Chiesa cattolica|L
+BABBO|Papà, in Toscana|S
+FIGLIO|Lo ha il genitore|L
+SORELLA|Figlia degli stessi genitori|L
+CUGINO|Figlio dello zio|L
+NIPOTE|Figlio del figlio o del fratello|L
+SUOCERA|Madre del coniuge, protagonista di barzellette|L
+BIMBO|Bambino|L
+BEBE|Neonato (senza accento)|S
+ADULTO|Non più bambino|L
+UOMO|Maschio adulto|L
+DONNA|Femmina adulta|L
+GENTE|Molte persone|L
+FOLLA|Tanta gente insieme|L
+CITTA|Più grande del paese (senza accento)|L
+PAESE|Piccolo centro abitato, o nazione|L
+PIAZZA|Ci si incontra in centro|L
+CHIESA|Ci si va a messa|L
+DUOMO|Cattedrale|L
+MUSEO|Custodisce opere d'arte|L
+TEATRO|Ci si va per vedere uno spettacolo|L
+CINEMA|Ci si va per vedere un film|L
+STADIO|Ci si va per la partita|L
+OSPEDALE|Ci lavorano medici e infermieri|L
+UFFICIO|Ci si lavora alla scrivania|L
+FABBRICA|Ci lavorano gli operai|L
+LAVORO|Si fa per guadagnare|L
+CAPO|Il superiore in ufficio|L
+FERIE|Vacanze dal lavoro|L
+PAUSA|Momento di riposo|L
+CAFFE|Si beve al bar (senza accento)|L
+BARISTA|Fa il cappuccino|L
+GELATO|Cono o coppetta|L
+SPIAGGIA|Ci si prende il sole|L
+OMBRELLONE|Ripara dal sole in spiaggia|L
+VACANZA|Periodo di riposo e viaggi|L
+VIAGGIO|Partenza e arrivo|L
+VALIGIA|Si fa prima di partire|L
+HOTEL|Albergo|L
+TENDA|Si monta in campeggio|L
+TRENI|Più convogli ferroviari|L
+STAZIONE|Ci si prende il treno|L
+BINARIO|Ci passa il treno|L
+BIGLIETTO|Si timbra prima di salire|L
+AEREO|Vola alto|L
+PILOTA|Guida l'aereo|L
+VIGILE|Dirige il traffico|L
+SEMAFORO|Rosso, giallo e verde|L
+TRAFFICO|Ingorgo di auto|L
+STRADA|Ci passano le auto|L
+CURVA|Non è dritta|L
+FRENO|Ferma la macchina|L
+RUOTA|È rotonda e gira|L
+MOTORE|Fa andare l'auto|L
+BENZINA|Carburante|L
+GARAGE|Ci si parcheggia l'auto|L
+CHIESA|Luogo di culto cristiano|L

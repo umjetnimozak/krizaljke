@@ -14,3 +14,10 @@
 - [Križaljke](https://mojekrizaljke.eu/): odabir težine, veličine i tema te rješavanje
 - [Privatnost](https://mojekrizaljke.eu/privatnost.html)
 - Kontakt: kontakt@mojekrizaljke.eu
+
+## Versione italiana
+
+Cruciverba classici gratis in italiano (schema all'americana), da risolvere nel browser o stampare in A4. Tre difficoltà (Facile, Medio, Difficile), tre misure (11 × 11, 13 × 13, 15 × 15) e da uno a tre temi: Cultura generale, Cinema e TV, Musica italiana, Storia e arte, Calcio e sport, Cucina e vini, Geografia d'Italia. Definizioni e schemi sono composti dall'intelligenza artificiale.
+
+- [Cruciverba](https://mojekrizaljke.eu/it/)
+- [Privacy](https://mojekrizaljke.eu/it/privacy.html)

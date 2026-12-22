@@ -1,0 +1,234 @@
+# Parole di media difficoltà
+ABACO|Antico strumento per contare|S
+ACERO|Albero dalla foglia canadese|S
+ACINO|Chicco dell'uva|S
+ADAGIO|Lentamente, in musica|S
+AGAVE|Pianta grassa della tequila|S
+AGRO|Aspro, acido|S
+AIRONE|Uccello dalle lunghe zampe che pesca nello stagno|S
+ALCE|Grosso cervo del nord|S
+ALIBI|Dimostra che non eri sul luogo del delitto|S
+ALLORO|Corona del poeta e del laureato|S
+ALPACA|Lama dal pelo pregiato|S
+AMACA|Letto sospeso tra due alberi|S
+AMBRA|Resina fossile dorata|S
+ANANAS|Frutto tropicale con la corona|L
+ANATRA|Fa qua qua|L
+ANICE|Pianta dal sapore di liquirizia|S
+ANTRO|Caverna|S
+APICE|Il punto più alto|S
+ARANCIA|Agrume da spremuta|L
+ARENA|Anfiteatro, come quello di Verona|S
+ARGANO|Macchina per sollevare pesi|T
+ARGILLA|Terra da vasaio|S
+ARIETE|Il primo segno dello zodiaco|S
+ARNIA|Casa delle api|S
+AROMA|Profumo di cucina|S
+ARPA|Strumento a corde degli angeli|S
+ARSENALE|Deposito di armi|S
+ASSE|Tavola di legno o linea di rotazione|S
+ASTRO|Corpo celeste|S
+ATLANTE|Libro di carte geografiche|S
+ATOMO|Particella elementare della materia|S
+ATRIO|Ingresso di un palazzo|S
+AURA|Alone luminoso|S
+AVARO|Il personaggio di Molière che non spende|S
+AVENA|Cereale del porridge|S
+AZALEA|Fiore della festa della mamma|S
+BAITA|Casetta di montagna|S
+BALENA|Il più grande mammifero marino|L
+BAULE|Grande cassa da viaggio|S
+BAZAR|Mercato orientale|S
+BIGNE|Pasticcino ripieno di crema (senza accento)|S
+BIVIO|Punto in cui la strada si divide|S
+BORA|Vento di Trieste|S
+BRACE|Carbone ardente del barbecue|S
+BUSSOLA|Indica il nord|S
+CACAO|Seme del cioccolato|L
+CALICE|Bicchiere da vino|S
+CAMMELLO|Ha due gobbe|L
+CANAPA|Fibra tessile vegetale|S
+CANOA|Barca leggera a pagaia|S
+CAPPA|Mantello, o aspiratore in cucina|S
+CARATO|Misura la purezza dell'oro|S
+CASCO|Protegge la testa in moto|L
+CASTORO|Costruisce dighe nel fiume|S
+CEDRO|Grande agrume, o albero del Libano|S
+CERA|Si scioglie dalla candela|L
+CERVO|Ha grandi corna ramificate|L
+CICALA|Canta d'estate e non lavora|L
+CICOGNA|Porta i bambini, dicono|L
+CILIEGIA|Una tira l'altra|L
+CIPRESSO|Albero dei cimiteri e dei viali toscani|S
+CIRCO|Clown, acrobati e tendone|L
+CLAN|Gruppo familiare|S
+COBRA|Serpente dal cappuccio|S
+COCCO|Noce tropicale|L
+COMETA|Ha la coda luminosa|L
+CONDOR|Grande avvoltoio delle Ande|S
+CORALLO|Forma la barriera tropicale|S
+COZZA|Mollusco nero da impepata|S
+CRATERE|Bocca del vulcano|S
+CROSTA|Parte esterna del pane|L
+DAINO|Cervo dal mantello maculato|S
+DATTERO|Frutto della palma|S
+DIGA|Sbarra il fiume|S
+DOGE|Antico capo di Venezia|S
+DUNA|Collina di sabbia|S
+EDERA|Rampicante sempreverde|S
+EDEN|Paradiso terrestre|S
+ELMO|Copricapo del guerriero|S
+EMBLEMA|Simbolo|S
+EPOCA|Periodo storico|S
+EREDE|Riceve l'eredità|S
+ERMO|Solitario, come il colle di Leopardi|T
+EROE|Compie gesta valorose|L
+ESCA|Attira il pesce|S
+ESODO|Fuga di massa, anche ad agosto in autostrada|S
+ESTATE|La stagione delle vacanze|L
+ETICHETTA|Indica il prezzo|S
+FAGIANO|Uccello dalla lunga coda colorata|S
+FALCO|Rapace dalla vista acuta|S
+FARFALLA|Era un bruco|L
+FARO|Illumina la costa|L
+FENICE|Rinasce dalle sue ceneri|S
+FIENO|Erba secca per il bestiame|S
+FIORDO|Insenatura norvegese|S
+FLAUTO|Strumento a fiato|S
+FOCACCIA|Pane ligure all'olio|L
+FOLATA|Colpo di vento|S
+FONTE|Sorgente|S
+FORZIERE|Contiene il tesoro|S
+FRAGOLA|Frutto rosso coi semi fuori|L
+GABBIANO|Uccello del porto|L
+GAZZA|Ladra, nell'opera di Rossini|S
+GECO|Piccolo rettile che cammina sui muri|S
+GEMMA|Pietra preziosa, o germoglio|S
+GHIANDA|Frutto della quercia|S
+GIARA|Grande vaso di terracotta|S
+GIRAFFA|Ha il collo lunghissimo|L
+GIUBBOTTO|Giacca imbottita|L
+GONDOLA|Barca veneziana|L
+GROTTA|Caverna|L
+GUFO|Uccello notturno|L
+IENA|Ride nella savana|S
+IGLOO|Casa di ghiaccio|S
+INCHIOSTRO|Liquido della penna|L
+ISTRICE|Roditore pieno di aculei|S
+LAMA|Parte tagliente del coltello, o animale andino|S
+LANA|Si ricava dalle pecore|L
+LANTERNA|Lume portatile|S
+LAVA|Esce dal vulcano|L
+LEGNA|Si mette nel camino|L
+LEPRE|Corre veloce nei campi|L
+LIBECCIO|Vento da sud-ovest|T
+LICEO|Scuola superiore|L
+LIMONE|Agrume giallo e aspro|L
+LINCE|Ha la vista acuta|S
+LIRA|Antica moneta italiana|L
+LOTO|Fiore sacro orientale|S
+LUCCIOLA|Insetto luminoso|L
+MAGO|Fa sparire il coniglio|L
+MAREA|Sale e scende col mare|S
+MARMO|Pietra di Carrara|S
+MASCHERA|Si indossa a Carnevale|L
+MELONE|Frutto estivo con il prosciutto|L
+MIELE|Lo fanno le api|L
+MIRTO|Liquore sardo|S
+MOLO|Banchina del porto|S
+MUMMIA|Antico corpo egizio bendato|L
+MUSA|Ispira il poeta|S
+NANO|Ce ne sono sette con Biancaneve|L
+NEBBIA|Nasconde la pianura padana|L
+NETTARE|Bevanda degli dei|S
+NINFA|Divinità dei boschi|S
+NOCE|Frutto col guscio duro|L
+NODO|Si fa alla cravatta|L
+OASI|Verde nel deserto|S
+OBOE|Strumento a fiato ad ancia doppia|S
+ODISSEA|Viaggio lungo e travagliato|S
+OLIVA|Va nel Martini|L
+OMBRA|Ti segue al sole|L
+ONICE|Pietra dura a strati|T
+OPALE|Pietra iridescente|S
+ORACOLO|Quello di Delfi prediceva il futuro|S
+ORAFO|Lavora l'oro|S
+ORBITA|Percorso del pianeta|S
+ORCO|Mangia i bambini nelle fiabe|L
+ORZO|Si beve al posto del caffè|S
+OSTRICA|Può contenere una perla|S
+OTARIA|Leone marino|T
+PAGODA|Tempio orientale a più piani|S
+PALCO|Sul ... salgono gli attori|L
+PANDA|Mangia bambù|L
+PAPAVERO|Fiore rosso dei campi|S
+PAVONE|Fa la ruota|L
+PERLA|Nasce nell'ostrica|L
+PIRATA|Ha la benda e il pappagallo|L
+PIUMA|Leggera come una ...|L
+POLLINE|Fa starnutire in primavera|S
+POZZO|Si scava per l'acqua|L
+PRUGNA|Frutto viola|L
+PUMA|Felino americano|S
+QUARZO|Minerale degli orologi|S
+RADAR|Rileva gli aerei|S
+RAGU|Sugo bolognese (senza accento)|L
+RENNA|Tira la slitta di Babbo Natale|L
+RICCIO|Ha gli aculei, anche di mare|L
+ROBOT|Macchina automatica|L
+RONDINE|Annuncia la primavera|L
+RUBINO|Gemma rossa|S
+RUGIADA|Gocce del mattino sull'erba|S
+SAGA|Lunga storia epica|S
+SALICE|Il piangente sta sulla riva|S
+SALMONE|Risale il fiume|L
+SANDALO|Calzatura estiva|L
+SARDINA|Pigiata in scatola|L
+SATIRO|Mezzo uomo e mezzo capra|S
+SAUNA|Bagno di vapore finlandese|S
+SCIROCCO|Vento caldo del sud|S
+SEPPIA|Ha il nero per la pasta|S
+SFINGE|Pone enigmi in Egitto|S
+SIRENA|Metà donna metà pesce|L
+SLITTA|Va sulla neve|L
+SOGLIOLA|Pesce piatto|S
+SOMARO|Asino, anche lo studente svogliato|L
+STAMBECCO|Capra delle Alpi dalle lunghe corna|S
+STRUZZO|Nasconde la testa sotto la sabbia, dicono|L
+SUSINA|Prugna|S
+TALPA|Scava gallerie e ci vede poco|L
+TARTARUGA|Lenta, con il guscio|L
+TASSO|Animale che scava la tana, o tasso d'interesse|S
+TIMO|Erba aromatica|S
+TOGA|Veste del giudice o del romano|S
+TOTEM|Palo scolpito dei nativi americani|S
+TRAMONTO|Il sole che scende|L
+TRIBU|Gruppo etnico (senza accento)|S
+TRIFOGLIO|Se ha quattro foglie porta fortuna|L
+TRONO|Sedia del re|L
+TUCANO|Uccello dal grande becco colorato|S
+TULIPANO|Fiore olandese|L
+TUNDRA|Pianura gelata del nord|S
+UFO|Disco volante|L
+UGOLA|Pende in fondo alla gola|S
+ULULATO|Verso del lupo|S
+UNICORNO|Cavallo col corno|L
+URAGANO|Tempesta violenta|S
+URNA|Si vota inserendovi la scheda|S
+UTOPIA|Ideale irraggiungibile|S
+VAMPIRO|Succhia il sangue|L
+VANIGLIA|Aroma del gelato|L
+VELLUTO|Tessuto morbido|S
+VENDEMMIA|Raccolta dell'uva|S
+VESUVIO|Vulcano di Napoli|L
+VIOLINO|Si suona con l'archetto|L
+VIPERA|Serpente velenoso|S
+VISONE|Pelliccia pregiata|S
+VOLPE|Astuta per definizione|L
+VULCANO|Erutta lava|L
+ZAFFIRO|Gemma blu|S
+ZAINO|Si porta in spalla|L
+ZANZARA|Ronza e punge di notte|L
+ZATTERA|Imbarcazione di tronchi|S
+ZENIT|Punto del cielo sopra la testa|T
+ZUCCA|Diventa carrozza per Cenerentola|L

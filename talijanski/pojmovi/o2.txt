@@ -1,0 +1,322 @@
+# Cultura generale — parole brevi
+[opca]
+ORO|Metallo prezioso
+ARGENTO|Metallo lucente
+RAME|Metallo dei fili elettrici
+ZINCO|Metallo grigio
+ELIO|Gas dei palloncini
+NEON|Gas delle insegne
+AZOTO|Gas più abbondante nell'aria
+CARBONIO|Elemento della vita
+IDROGENO|Elemento più leggero
+URANIO|Elemento radioattivo
+ATOMO|Nucleo ed elettroni
+CELLULA|Unità dei viventi
+GENE|Unità ereditaria
+SANGUE|Gruppo ...
+OSSO|Femore, per esempio
+MUSCOLO|Bicipite, per esempio
+CUORE|Muscolo che batte
+POLMONE|Respira
+FEGATO|Organo della bile
+RENE|Organo del filtro
+PELLE|L'organo più esteso
+OCCHIO|Organo della vista
+PIANETA|Mercurio, Venere, Terra...
+STELLA|Cadente
+COMETA|Di Halley
+GALASSIA|Via Lattea
+ORBITA|Della Luna
+ECLISSI|Oscuramento
+EQUATORE|Linea a metà del globo
+POLO|Nord o Sud
+TROPICO|Del Cancro
+OCEANO|Atlantico
+CONTINENTE|Europa
+DESERTO|Gobi
+VULCANO|Stromboli
+TERREMOTO|Scossa
+URAGANO|Ciclone tropicale
+ARCOBALENO|Sette colori
+NEBBIA|Fitta
+GRANDINE|Chicchi di ghiaccio
+FULMINE|Saetta
+MAMMIFERO|Allatta i piccoli
+RETTILE|Lucertola
+ANFIBIO|Rana
+UCCELLO|Ha le piume
+INSETTO|Ape
+PESCE|Ha le branchie
+DINOSAURO|Estinto da milioni di anni
+MAMMUT|Elefante preistorico
+NUMERO|Pi greco
+ZERO|Numero nullo
+DIECI|Una decina
+DOZZINA|Dodici
+CENTO|Un centinaio
+MILIONE|Mille migliaia
+SOMMA|Addizione
+DIFFERENZA|Sottrazione
+PRODOTTO|Moltiplicazione
+QUOZIENTE|Divisione
+CERCHIO|Rotondo
+QUADRATO|Quattro lati uguali
+TRIANGOLO|Tre lati
+CUBO|Sei facce
+SFERA|Palla
+ANGOLO|Retto
+RETTA|Linea infinita
+EURO|Moneta
+DOLLARO|Moneta americana
+STERLINA|Moneta inglese
+RUBLO|Moneta russa
+BANCA|Centrale
+BORSA|Di Milano
+TASSE|Fisco
+INFLAZIONE|Aumento dei prezzi
+STATO|Italiano
+LEGGE|Elettorale
+VOTO|Elezioni
+URNA|Elettorale
+SCHEDA|Elettorale
+SENATORE|A vita
+DEPUTATO|Onorevole
+MINISTRO|Del governo
+GOVERNO|Esecutivo
+PREMIER|Capo del governo
+PARTITO|Politico
+SINDACATO|Dei lavoratori
+SCIOPERO|Astensione dal lavoro
+PENSIONE|Dopo il lavoro
+LAUREA|Triennale o magistrale
+DIPLOMA|Di maturità
+MATURITA|Esame di Stato (senza accento)
+ESAME|Orale
+LIBRO|Giallo
+ROMANZO|Rosa
+GIALLO|Mondadori
+FUMETTO|Nuvolette
+GIORNALE|Quotidiano
+RIVISTA|Periodico
+EDICOLA|Vende i giornali
+BIBLIOTECA|Prestito
+MUSEO|Visita
+TEATRO|Spettacolo
+OPERA|Lirica
+ORCHESTRA|Sinfonica
+FILM|Pellicola
+FOTO|Scatto
+ARTE|Moderna
+MODA|Sfilata
+DESIGN|Italiano
+CUCINA|Mediterranea
+DIETA|Mediterranea
+SPORT|Nazionale
+GIOCO|Dell'oca
+DAMA|Gioco con le pedine
+SCACCHI|Scacco matto
+REGINA|Pezzo più forte degli scacchi
+TORRE|Pezzo degli scacchi
+ALFIERE|Pezzo diagonale degli scacchi
+CAVALLO|Salta a L negli scacchi
+PEDONE|Pezzo più piccolo degli scacchi
+MATTO|Scacco ...
+ARROCCO|Mossa di re e torre
+DADI|Si tirano
+CARTE|Da gioco
+JOLLY|Carta matta
+ASSO|Di cuori
+CUORI|Seme rosso
+QUADRI|Seme rosso
+FIORI|Seme nero
+PICCHE|Seme nero
+COPPE|Seme napoletano
+DENARI|Seme napoletano
+SPADE|Seme napoletano
+BASTONI|Seme napoletano
+SETTEBELLO|Sette di denari a scopa
+PRIMIERA|Punto a scopa
+[teska]
+ZODIACO|Oroscopo
+OROSCOPO|Previsione astrale
+ASCENDENTE|Segno che sorge
+LUNARIO|Calendario della luna
+SOLSTIZIO|D'estate o d'inverno
+EQUINOZIO|Di primavera
+BISESTILE|Anno di 366 giorni
+CALENDE|Alle ... greche
+GREGORIANO|Calendario attuale
+METRICO|Sistema decimale
+ETTARO|Diecimila metri quadrati
+QUINTALE|Cento chili
+TONNELLATA|Mille chili
+MIGLIO|Unità di misura
+NODO|Velocità in mare
+PIEDE|Unità inglese
+POLLICE|Unità di misura del televisore
+CALORIA|Energia del cibo
+WATT|Unità di potenza
+VOLT|Unità di tensione
+AMPERE|Unità di corrente (senza accento)
+HERTZ|Unità di frequenza
+KELVIN|Gradi assoluti
+CELSIUS|Gradi centigradi
+JOULE|Unità di energia
+NEWTON|Unità di forza
+PASCAL|Unità di pressione
+DECIBEL|Unità del suono
+GIGA|Miliardo, prefisso
+MEGA|Milione, prefisso
+MICRO|Milionesimo, prefisso
+NANO|Miliardesimo, prefisso
+PIGRECO|Tre virgola quattordici (in una parola)
+TEOREMA|Di Pitagora
+IPOTENUSA|Lato opposto all'angolo retto
+CATETO|Lato del triangolo rettangolo
+RADICE|Quadrata
+POTENZA|Elevamento
+LOGARITMO|Esponente di una base
+EQUAZIONE|Con l'incognita
+INCOGNITA|La x
+FRAZIONE|Un mezzo, un terzo
+PERCENTUALE|Per cento
+MEDIA|Aritmetica
+STATISTICA|Scienza dei dati
+ALGEBRA|Lettere e numeri
+GEOMETRIA|Figure e solidi
+FISICA|Scienza della natura
+CHIMICA|Scienza delle sostanze
+BIOLOGIA|Scienza della vita
+BOTANICA|Scienza delle piante
+ZOOLOGIA|Scienza degli animali
+GEOLOGIA|Scienza della Terra
+ASTRONOMIA|Scienza degli astri
+FILOSOFIA|Amore della sapienza
+PSICOLOGIA|Scienza della mente
+LOGICA|Ragionamento corretto
+ETICA|Morale
+ESTETICA|Del bello
+RETORICA|Arte del dire
+METAFORA|Figura retorica
+IPERBOLE|Esagerazione retorica
+ANAFORA|Ripetizione retorica
+ONOMATOPEA|Bau, miao, tic tac
+OSSIMORO|Ghiaccio bollente
+ACROSTICO|Iniziali in colonna
+ENDECASILLABO|Verso di undici sillabe
+SONETTO|Quattordici versi
+TERZINA|Strofa di Dante
+OTTAVA|Rima, dell'Ariosto
+HAIKU|Poesia giapponese breve
+SAGGIO|Testo argomentativo
+NOVELLA|Racconto breve
+FAVOLA|Con la morale
+ESOPO|Favolista greco
+FEDRO|Favolista latino
+RODARI|Gianni, Favole al telefono
+ANDERSEN|La sirenetta
+GRIMM|Fratelli di Cappuccetto Rosso
+PERRAULT|Cenerentola e il Gatto con gli stivali
+CENERENTOLA|Perde la scarpetta
+BIANCANEVE|E i sette nani
+CAPPUCCETTO|Rosso
+RAPERONZOLO|Lunghe trecce
+ALADINO|Lampada magica
+SINBAD|Marinaio delle Mille e una notte
+PETERPAN|Isola che non c'è (in una parola)
+NARNIA|Le cronache di ...
+HOBBIT|Bilbo Baggins
+HOGWARTS|Scuola di magia
+SHERLOCK|Holmes di nome
+WATSON|Amico di Holmes
+POIROT|Investigatore di Agatha Christie
+MAIGRET|Commissario di Simenon
+DRACULA|Conte vampiro
+FRANKENSTEIN|Mostro di Mary Shelley
+ZORRO|Volpe mascherata
+TINTIN|Reporter col ciuffo
+[strucna]
+BORGES|L'Aleph
+KAFKA|La metamorfosi
+PROUST|Alla ricerca del tempo perduto
+JOYCE|Ulisse
+TOLSTOJ|Guerra e pace
+DOSTOEVSKIJ|Delitto e castigo
+CECHOV|Il giardino dei ciliegi
+GOGOL|Le anime morte
+PUSKIN|Evgenij Onegin
+GOETHE|Faust
+SCHILLER|Inno alla gioia
+HEINE|Poeta tedesco romantico
+RILKE|Elegie duinesi
+MANN|Thomas, La montagna incantata
+HESSE|Siddharta
+BRECHT|L'opera da tre soldi
+IBSEN|Casa di bambola
+STRINDBERG|La signorina Julie
+ZOLA|J'accuse
+HUGO|I miserabili
+BALZAC|La commedia umana
+FLAUBERT|Madame Bovary
+STENDHAL|Il rosso e il nero
+DUMAS|I tre moschettieri
+VERNE|Ventimila leghe sotto i mari
+CAMUS|Lo straniero
+SARTRE|La nausea
+VOLTAIRE|Candido
+ROUSSEAU|Il contratto sociale
+MONTAIGNE|Saggi
+MOLIERE|Il malato immaginario (senza accento)
+RABELAIS|Gargantua
+DICKENS|Oliver Twist
+AUSTEN|Orgoglio e pregiudizio
+BRONTE|Cime tempestose (senza accento)
+WILDE|Il ritratto di Dorian Gray
+ORWELL|La fattoria degli animali
+HUXLEY|Il mondo nuovo
+TOLKIEN|Il signore degli anelli
+STEVENSON|L'isola del tesoro
+DEFOE|Robinson Crusoe
+SWIFT|I viaggi di Gulliver
+MELVILLE|Moby Dick
+TWAIN|Tom Sawyer
+HEMINGWAY|Il vecchio e il mare
+FITZGERALD|Il grande Gatsby
+STEINBECK|Furore
+SALINGER|Il giovane Holden
+KEROUAC|Sulla strada
+NABOKOV|Lolita
+MARQUEZ|Cent'anni di solitudine
+NERUDA|Poeta cileno
+LORCA|Poeta andaluso
+PESSOA|Il libro dell'inquietudine
+SARAMAGO|Cecità
+KANT|Critica della ragion pura
+HEGEL|Fenomenologia dello spirito
+MARX|Il capitale
+NIETZSCHE|Così parlò Zarathustra
+DESCARTES|Cogito ergo sum
+CARTESIO|Penso dunque sono
+SPINOZA|Etica
+LEIBNIZ|Monadologia
+HOBBES|Leviatano
+LOCKE|Empirista inglese
+HUME|Scettico scozzese
+FREUD|Interpretazione dei sogni
+JUNG|Inconscio collettivo
+PIAGET|Psicologo dello sviluppo
+EPICURO|Filosofo del piacere
+DIOGENE|Nella botte
+ERACLITO|Panta rei
+TALETE|Primo filosofo
+PITAGORA|Teorema
+EUCLIDE|Elementi
+ERODOTO|Padre della storia
+TUCIDIDE|Guerra del Peloponneso
+SOFOCLE|Edipo re
+ESCHILO|Orestea
+EURIPIDE|Medea
+ARISTOFANE|Le nuvole
+SAFFO|Poetessa di Lesbo
+PINDARO|Odi olimpiche
+ESIODO|Teogonia

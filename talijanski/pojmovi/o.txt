@@ -1,0 +1,262 @@
+# Cultura generale
+[opca]
+PINOCCHIO|Il burattino di Collodi
+GEPPETTO|Falegname papà di Pinocchio
+GRILLO|Parlante, coscienza di Pinocchio
+FATA|Turchina
+BEFANA|Vien di notte con le scarpe tutte rotte
+BABBONATALE|Porta i regali la notte di Natale (in una parola)
+VESPA|Lo scooter icona italiana
+FIAT|Cinquecento di Torino
+LAMBRETTA|Scooter rivale della Vespa
+FERRARI|Rosso di Maranello
+MOKA|Caffettiera di Bialetti
+BIALETTI|Omino coi baffi della moka
+NUTELLA|Crema spalmabile di Alba
+BARILLA|Dove c'è ..., c'è casa
+GUCCI|Maison fiorentina
+ARMANI|Re Giorgio della moda
+VERSACE|Medusa della moda
+VALENTINO|Il rosso della moda
+MODA|Milano ne è capitale
+EURO|Moneta dal 2002
+LIRA|Vecchia moneta italiana
+TRICOLORE|Verde, bianco e rosso
+INNO|Fratelli d'Italia
+PIZZA|Margherita, in onore della regina
+CAFFE|Espresso (senza accento)
+BAR|Ci si prende il caffè
+ITALIANO|Lingua di Dante
+DIALETTO|Lingua locale
+GESTO|Gli italiani parlano con le mani
+MAMMA|Mia!
+FERRAGOSTO|Quindici agosto
+CARNEVALE|Di Venezia o di Viareggio
+PALIO|Di Siena
+CALCIO|Storico fiorentino
+OSCAR|Premio del cinema
+NOBEL|Premio di Stoccolma
+OLIMPIADI|Giochi a cinque cerchi
+SOLE|Stella del sistema solare
+LUNA|Satellite
+MARTE|Pianeta rosso
+GIOVE|Pianeta gigante
+TERRA|Terzo pianeta
+ACQUA|H2O
+OSSIGENO|Si respira
+ORO|Simbolo Au
+ARGENTO|Simbolo Ag
+FERRO|Simbolo Fe
+ATOMO|Più piccolo dell'elemento
+CUORE|Batte nel petto
+CERVELLO|Pensa
+DNA|Codice della vita
+VIRUS|Microrganismo che si trasmette
+VACCINO|Previene le malattie
+MEDICO|Cura i malati
+EINSTEIN|Teoria della relatività
+NEWTON|La mela della gravità
+DARWIN|L'evoluzione delle specie
+MOZART|Il flauto magico
+BEETHOVEN|Nove sinfonie, l'ultima con l'Inno alla gioia
+SHAKESPEARE|Romeo e Giulietta
+CERVANTES|Don Chisciotte
+OMERO|Iliade e Odissea
+PLATONE|Allievo di Socrate
+SOCRATE|So di non sapere
+ARISTOTELE|Maestro di Alessandro Magno
+NAPOLEONE|Imperatore dei francesi
+PIRAMIDI|Di Giza
+SFINGE|Guardia delle piramidi
+COLOSSEO|Simbolo di Roma
+TORRE|Di Pisa
+EIFFEL|Torre di Parigi
+BIGBEN|Orologio di Londra (in una parola)
+STATUA|Della Libertà
+MURAGLIA|Cinese
+TITANIC|Affondò nel 1912
+EVEREST|Monte più alto del mondo
+NILO|Fiume più lungo d'Africa
+AMAZZONIA|Polmone verde
+ANTARTIDE|Continente di ghiaccio
+EUROPA|Continente dell'Italia
+AFRICA|Continente del Kilimangiaro
+ASIA|Continente più grande
+AMERICA|Scoperta da Colombo
+OCEANIA|Continente dell'Australia
+ALFABETO|Dalla A alla Z
+VOCALE|A, E, I, O, U
+CALENDARIO|Dodici mesi
+SETTIMANA|Sette giorni
+ORA|Sessanta minuti
+SECOLO|Cento anni
+MILLENNIO|Mille anni
+COMPUTER|Calcolatore
+INTERNET|Rete globale
+EMAIL|Posta elettronica
+SMARTPHONE|Telefono intelligente
+ROBOT|Automa
+SATELLITE|Orbita intorno alla Terra
+RAZZO|Va nello spazio
+ASTRONAUTA|Va nello spazio
+CRISTOFORETTI|Samantha, astronauta italiana
+[teska]
+GALVANI|Le rane e l'elettricità
+AVOGADRO|Numero della chimica
+MEUCCI|Antonio, pioniere del telefono
+FIBONACCI|Successione numerica
+TORRICELLI|Barometro
+MALPIGHI|Fondatore dell'istologia
+SPALLANZANI|Lazzaro, biologo
+LEVIMONTALCINI|Rita, Nobel per la medicina (in una parola)
+GOLGI|Camillo, Nobel per la medicina
+MAJORANA|Ettore, fisico scomparso
+CABIBBO|Nicola, fisico delle particelle
+PARISI|Giorgio, Nobel per la fisica 2021
+ZODIACO|Dodici segni
+ARIETE|Primo segno
+TORO|Segno di aprile e maggio
+GEMELLI|Segno di maggio e giugno
+CANCRO|Segno di giugno e luglio
+LEONE|Segno di luglio e agosto
+VERGINE|Segno di agosto e settembre
+BILANCIA|Segno di settembre e ottobre
+SCORPIONE|Segno di ottobre e novembre
+SAGITTARIO|Segno di novembre e dicembre
+CAPRICORNO|Segno di dicembre e gennaio
+ACQUARIO|Segno di gennaio e febbraio
+PESCI|Segno di febbraio e marzo
+TAROCCHI|Carte divinatorie
+SCOPA|Gioco di carte italiano
+BRISCOLA|Gioco di carte con il seme dominante
+TRESETTE|Gioco di carte napoletano
+TOMBOLA|Gioco natalizio dei numeri
+SMORFIA|Napoletana, sogni e numeri
+LOTTO|Estrazione dei numeri
+GRATTAEVINCI|Biglietto da grattare (in una parola)
+ENIGMISTICA|Arte delle parole crociate
+REBUS|Gioco di immagini e lettere
+ANAGRAMMA|Parola con le lettere rimescolate
+PALINDROMO|Si legge uguale al contrario
+SUDOKU|Rompicapo numerico
+SCARABEO|Gioco da tavolo con le lettere
+MONOPOLI|Gioco da tavolo immobiliare
+RISIKO|Conquista dei territori
+CLUEDO|Chi è l'assassino?
+COSTITUZIONE|Legge fondamentale
+SENATO|Palazzo Madama
+CAMERA|Montecitorio
+QUIRINALE|Colle del Presidente
+CHIGI|Palazzo sede del governo
+PARLAMENTO|Camera e Senato
+REFERENDUM|Si vota sì o no
+SINDACO|Primo cittadino
+PREFETTO|Rappresenta il governo in provincia
+REGIONE|Ce ne sono venti
+PROVINCIA|Sigla di due lettere sulla targa
+COMUNE|Ente locale
+CAPOLUOGO|Città principale
+TARGA|Dell'automobile
+PATENTE|Per guidare
+CODICEFISCALE|Sedici caratteri (in una parola)
+SPID|Identità digitale
+INPS|Pensioni
+IRPEF|Imposta sul reddito
+IMU|Imposta sulla casa
+ISTAT|Statistica nazionale
+CARABINIERI|Benemerita
+POLIZIA|Centotredici
+VIGILIDELFUOCO|Pompieri (in una parola)
+PROTEZIONECIVILE|Soccorso nelle emergenze (in una parola)
+ACCADEMIA|Della Crusca
+CRUSCA|Accademia della lingua
+TRECCANI|Enciclopedia italiana
+ZANICHELLI|Vocabolario dello Zingarelli
+ZINGARELLI|Vocabolario
+DEVOTO|... Oli, vocabolario
+GAZZETTA|Rosa dello sport
+CORRIERE|Della Sera
+REPUBBLICA|Quotidiano romano
+STAMPA|Quotidiano di Torino
+ANSA|Agenzia di stampa
+TOPOLINO|Settimanale a fumetti
+DIABOLIK|Ladro mascherato dei fumetti
+TEX|Ranger dei fumetti Bonelli
+DYLANDOG|Indagatore dell'incubo (in una parola)
+CORTOMALTESE|Marinaio di Pratt (in una parola)
+ASTERIX|Gallo dei fumetti
+SNOOPY|Cane di Charlie Brown
+[strucna]
+GALILEI|Sidereus nuncius
+CASSINI|Astronomo, divisione degli anelli di Saturno
+SCHIAPARELLI|Giovanni, i canali di Marte
+SECCHI|Angelo, gesuita astronomo
+NATTA|Giulio, Nobel per la chimica
+RUBBIA|Carlo, Nobel per la fisica
+SEGRE|Emilio, antiprotone
+DULBECCO|Renato, Nobel per la medicina
+LURIA|Salvador, Nobel per la medicina
+BOVET|Daniel, Nobel per la medicina
+CAPECCHI|Mario, Nobel per la medicina 2007
+GIACCONI|Riccardo, Nobel per l'astronomia a raggi X
+OLIVETTI|Adriano, la Lettera 22
+LETTERA|... 22, macchina da scrivere
+PIRELLI|Grattacielo milanese
+MOLE|Antonelliana
+LINGOTTO|Ex fabbrica Fiat
+BOCCONI|Università milanese di economia
+NORMALE|Scuola di Pisa
+SAPIENZA|Università di Roma
+ALMA|... Mater, università di Bologna
+SALERNITANA|Scuola medica medievale
+CRESCENZI|Pietro, trattato di agricoltura
+PACIOLI|Luca, partita doppia
+CARDANO|Girolamo, giunto cardanico
+TARTAGLIA|Niccolò, triangolo
+PEANO|Giuseppe, assiomi dei numeri
+LEVICIVITA|Calcolo tensoriale (in una parola)
+VOLTERRA|Vito, equazioni di predatore e preda
+BELTRAMI|Eugenio, geometria non euclidea
+CANNIZZARO|Stanislao, chimico
+SOBRERO|Ascanio, inventò la nitroglicerina
+RIGHI|Augusto, fisico bolognese
+FERRARIS|Galileo, campo magnetico rotante
+PACINOTTI|Antonio, dinamo
+BARSANTI|Eugenio, motore a scoppio con Matteucci
+MATTEUCCI|Felice, motore a scoppio con Barsanti
+GIOIA|Flavio, la bussola secondo la leggenda
+AMALFI|Repubblica marinara della bussola
+PISA|Repubblica marinara pisana
+GENOVA|Repubblica marinara della Lanterna
+VENEZIA|Serenissima
+SERENISSIMA|Repubblica di Venezia
+LANTERNA|Faro di Genova
+BRAMANTE|Tempietto di San Pietro in Montorio
+VASARIANO|Corridoio fiorentino
+UFFIZI|Galleria fiorentina
+BRERA|Pinacoteca milanese
+AMBROSIANA|Biblioteca milanese
+MARCIANA|Biblioteca veneziana
+LAURENZIANA|Biblioteca fiorentina
+ESTENSE|Biblioteca modenese
+CAPODIMONTE|Museo e porcellane di Napoli
+BORGHESE|Galleria romana
+EGIZIO|Museo di Torino
+MART|Museo di Rovereto
+MAXXI|Museo romano di Zaha Hadid
+BIENNALE|Arte a Venezia
+TRIENNALE|Design a Milano
+SALONE|... del Mobile
+COMPASSO|... d'Oro, premio del design
+ALESSI|Design di Omegna
+KARTELL|Design di plastica
+CASSINA|Mobili di design
+PININFARINA|Carrozzeria torinese
+GIUGIARO|Giorgetto, designer d'auto
+BERTONE|Carrozzeria torinese
+LAMBORGHINI|Toro di Sant'Agata
+MASERATI|Tridente di Modena
+ALFAROMEO|Biscione d'auto (in una parola)
+LANCIA|Marchio d'auto torinese della Delta
+INNOCENTI|Lambretta e Mini italiana
+PIAGGIO|Vespa di Pontedera

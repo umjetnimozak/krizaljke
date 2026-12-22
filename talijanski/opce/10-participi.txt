@@ -1,0 +1,285 @@
+# Participi, aggettivi e forme verbali
+AMATI|Molto voluti bene|L
+AMATE|Donne del cuore|L
+ANDATO|Partito|L
+ANDATA|Il contrario del ritorno|L
+ARRIVATO|Giunto|L
+ATTESO|Aspettato|L
+AVUTO|Posseduto|L
+BAGNATO|Fradicio|L
+BEVUTO|Ha ... troppo|L
+CADUTO|Finito a terra|L
+CANTATO|Eseguito a voce|L
+CAPITO|Compreso|L
+CERCATO|Ricercato|L
+CHIUSO|Il contrario di aperto|L
+COMPRATO|Acquistato|L
+CORSO|Lezione, o via principale|L
+COTTA|Terracotta|L
+CREDUTO|Ritenuto vero|L
+CRESCIUTO|Diventato grande|L
+DATO|Informazione|L
+DETTO|Proverbio|L
+DIVISO|Separato|L
+DORMITO|Riposato|L
+ENTRATO|Venuto dentro|L
+FATTA|Compiuta|L
+FINITO|Concluso|L
+FRITTO|Misto, di pesce|L
+GIOCATO|Scommesso|L
+GIRATO|Voltato|L
+LETTO|Del libro, oppure mobile|L
+MANGIATO|Ha già ...|L
+MESSO|Posato|L
+MORTO|Defunto|L
+NATO|Venuto al mondo, o alleanza atlantica|L
+NASCOSTO|Celato|L
+OFFERTO|Dato in dono|L
+PARLATO|Detto a voce|L
+PASSATO|Il tempo andato|L
+PERSO|Smarrito|L
+PIENO|Colmo|L
+POSTO|Luogo|L
+PRESO|Afferrato|L
+PROVATO|Messo alla prova|L
+RESO|Restituito|S
+RIMASTO|Restato|L
+RISO|Ridere|L
+ROTTA|Spezzata|L
+SALITO|Montato|L
+SCELTO|Selezionato|L
+SCRITTO|Testo|L
+SECCATO|Infastidito|L
+SENTITO|Udito|L
+SERVITO|Il pranzo è ...|L
+SOLO|Senza compagnia|L
+SPENTO|Il contrario di acceso|L
+ACCESO|Il contrario di spento|L
+STATO|Repubblica|L
+STESO|Disteso|L
+STUFO|Stanco di qualcosa|L
+TAGLIATO|Reciso|L
+TOLTO|Levato|L
+TORNATO|Rientrato|L
+TRATTO|Linea, oppure tirato|L
+TROVATO|Rinvenuto|L
+UNITO|Insieme|L
+USATO|Di seconda mano|L
+USCITO|Andato fuori|L
+VENDUTO|Ceduto|L
+VENUTO|Arrivato|L
+VESTITO|Abbigliato|L
+VINTO|Il contrario di perso|L
+VISTO|Documento per l'estero|L
+VISSUTO|Esperienza di vita|L
+VOLUTO|Desiderato|L
+ALLEGRA|Gioiosa|L
+AMARA|Il contrario di dolce|L
+ANTICA|Molto vecchia|L
+ARABA|Fenice, nella leggenda|S
+AZZURRA|Del colore del cielo|L
+BASSA|Marea ...|L
+BELLA|Addormentata nel bosco|L
+BIANCA|E i sette nani|L
+BIONDA|Birra chiara|L
+BUONE|Maniere ...|L
+CALDA|Tavola ...|L
+CALVO|Senza capelli|L
+CARINO|Grazioso|L
+CATTIVO|Malvagio|L
+CHIARO|Limpido|L
+CIVILE|Educato|L
+COMUNE|Ente locale|L
+CORTO|Breve|L
+CRUDELE|Spietato|L
+CURIOSO|Ficcanaso|L
+DEBOLE|Fiacco|L
+DIRETTO|Senza scali|L
+DIVERSO|Differente|L
+DOLCI|Zuccherini|L
+DOPPIO|Il doppio|L
+DORATO|Color oro|L
+DURA|Pietra ...|L
+ESATTO|Preciso|L
+FALSO|Il contrario di vero|L
+FAMOSO|Celebre|L
+FEDELE|Leale|L
+FELICI|Contenti|L
+FERMO|Immobile|L
+FIERO|Orgoglioso|L
+FINE|Sottile, elegante|L
+FRESCO|Il contrario di stantio|L
+FURBA|Scaltra|L
+GELIDO|Freddissimo|L
+GENTILI|Cortesi|L
+GIALLA|Pagine ...|L
+GIUSTA|Corretta|L
+GONFIO|Rigonfio|L
+GRAVE|Serio|L
+GROSSO|Grande|L
+IGNOTO|Sconosciuto|L
+INTERA|Completa|L
+LARGA|Ampia|L
+LEGGERO|Il contrario di pesante|L
+LENTA|Musica da ballare abbracciati|L
+LIBERA|Uscita|L
+LISCIO|Ballo romagnolo, o senza ghiaccio|L
+LONTANO|Distante|L
+LUNGA|Notte ...|L
+MAGRA|Figura ...|L
+MALATO|Infermo|L
+MATURO|Adulto|L
+MEDIO|Il dito più lungo|L
+MINORE|Più piccolo|L
+MAGGIORE|Più grande|L
+MODERNO|Attuale|L
+MOLLE|Morbido|L
+NERA|Cronaca ...|L
+NOBILE|Di sangue blu|L
+NORMALE|Comune|L
+NUDA|Verità|L
+NUOVA|Luna ...|L
+OSCURO|Buio|L
+OTTIMO|Eccellente|L
+PALLIDO|Bianco in viso|L
+PARI|Alla ...|L
+PERFETTO|Senza difetti|L
+PESANTE|Il contrario di leggero|L
+PIATTO|Liscio|L
+POVERA|Arte ...|L
+PRESTO|Il contrario di tardi|L
+PRONTO|Al telefono|L
+PROPRIO|Personale|L
+PULITO|Il contrario di sporco|L
+PURO|Puro come l'acqua|L
+QUIETO|Calmo|L
+RAPIDO|Veloce|L
+REALE|Vero, o del re|L
+RICCA|Abbiente|L
+ROSA|Maglia del Giro|L
+ROTONDO|Tondo|L
+RUVIDO|Il contrario di liscio|L
+SACRO|Il contrario di profano|L
+SALATO|Il conto, quando è caro|L
+SANA|Salute|L
+SCURO|Il contrario di chiaro|L
+SECCA|Risposta ...|L
+SEMPLICE|Facile|L
+SERENO|Cielo ...|L
+SERIO|Il contrario di faceto|L
+SICURO|Certo|L
+SOLIDO|Robusto|L
+SPESSO|Frequentemente|L
+STANCA|Affaticata|L
+STRETTO|Il contrario di largo|L
+SUPERBO|Arrogante|L
+TENERO|Morbido|L
+TIEPIDO|Né caldo né freddo|L
+TONDO|Circolare|L
+TOTALE|Complessivo|L
+TRANQUILLO|Calmo|L
+TRISTI|Mesti|L
+ULTIMO|Finale|L
+UMILE|Modesto|L
+UNICA|Sola|L
+URGENTE|Da fare subito|L
+UTILI|Profitti|L
+VALIDO|Efficace|L
+VECCHIA|Signora del calcio, la Juventus|L
+VELOCI|Rapidi|L
+VERA|Autentica|L
+VERDI|Prati ...|L
+VICINA|Di casa|L
+VIOLA|Fiorentina|L
+VIVO|In vita|L
+VUOTA|Sgombra|L
+ZOPPO|Cammina male|L
+CALA|Diminuisce|L
+CANTA|Lui ...|L
+CERCA|Lui ...|L
+CORRE|Lui ...|L
+CREDE|Lui ...|L
+DEVE|Lui ...|L
+DICE|Lui ...|L
+DORME|Lui ...|L
+FINISCE|Tutto è bene quel che ...|L
+GIOCA|Lui ...|L
+GUARDA|Lui ...|L
+LAVORA|Lui ...|L
+LEGGE|Lui ... un libro|L
+MANGIA|Lui ...|L
+METTE|Lui ...|L
+MUORE|Lui ...|L
+NASCE|Il sole ...|L
+PARLA|Lui ...|L
+PASSA|Tutto ...|L
+PENSA|Lui ...|L
+PERDE|Lui ...|L
+PIACE|Mi ...|L
+PORTA|Lui ...|L
+PRENDE|Lui ...|L
+RESTA|Lui ...|L
+SALE|Lui ... le scale|L
+SCRIVE|Lui ...|L
+SEMBRA|Pare|L
+SENTE|Lui ...|L
+SERVE|È utile|L
+SOFFRE|Patisce|L
+SUONA|Il telefono ...|L
+TIENE|Lui ...|L
+TORNA|Lui ...|L
+TROVA|Chi cerca ...|L
+VEDE|Lui ...|L
+VIENE|Lui ...|L
+VINCE|Chi la dura la ...|L
+VIVE|Lui ...|L
+VOLA|Il tempo ...|L
+VUOLE|Lui ...|L
+AMANO|Loro ...|L
+CANTANO|Loro ...|L
+CORRONO|Loro ...|L
+DORMONO|Loro ...|L
+GIOCANO|Loro ...|L
+LEGGONO|Loro ...|L
+PARLANO|Loro ...|L
+VIVONO|Loro ...|L
+VOGLIONO|Loro ...|L
+AMIAMO|Noi ...|L
+ANDIAMO|Su, ...!|L
+CANTIAMO|Noi ...|L
+FACCIAMO|Noi ...|L
+VEDIAMO|Noi ...|L
+AMATE|Voi ...|L
+ANDATE|Voi ...|L
+SAPETE|Voi ...|L
+VOLETE|Voi ...|L
+ARRIVA|Lui ...|L
+ASPETTA|... un momento!|L
+BALLA|Lui ...|L
+BRUCIA|Scotta|L
+CAMBIA|Muta|L
+CHIAMA|Telefona|L
+CHIEDE|Domanda|L
+COSTA|Ha un prezzo|L
+CUOCE|Bolle in pentola|L
+ENTRA|Avanti, ...!|L
+ESCO|Io ...|L
+FUMA|Il camino ...|L
+GIRA|La testa ...|L
+LAVA|Pulisce|L
+NUOTA|Lui ...|L
+PAGA|Stipendio|L
+PIOVE|Governo ladro|L
+RIDE|Ride bene chi ... ultimo|L
+SALTA|Lui ...|L
+SBAGLIA|Chi non fa non ...|L
+SPERA|Lui ...|L
+STUDIA|Lui ...|L
+TACE|Chi ... acconsente|L
+TEME|Lui ...|L
+TIRA|Il vento ...|L
+VALE|Ne ... la pena|L
+VOTA|Alle elezioni|L
+OSA|Lui ...|S
+ODIA|Lui ...|S
+UNISCE|Collega|L

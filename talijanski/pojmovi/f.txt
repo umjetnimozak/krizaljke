@@ -1,0 +1,235 @@
+# Cinema e TV
+[opca]
+CINEMA|Sala buia col grande schermo
+FILM|Si guarda al cinema
+ATTORE|Recita nel film
+ATTRICE|Recita nel film
+REGISTA|Dirige il film
+CIAK|Si gira!
+SET|Luogo delle riprese
+SCENA|Parte del film
+TRAMA|Storia del film
+FINALE|Lieto, nelle favole
+OSCAR|La statuetta più ambita
+VENEZIA|Mostra del cinema al Lido
+LEONE|D'oro, premio di Venezia
+CANNES|Festival della Palma d'oro
+TRAILER|Anteprima del film
+SEQUEL|Il seguito
+COMMEDIA|Film che fa ridere
+DRAMMA|Film serio e triste
+HORROR|Film di paura
+WESTERN|Film di cowboy
+GIALLO|Film poliziesco all'italiana
+CARTONE|Animato
+DIVA|Stella del cinema
+STAR|Celebrità
+FELLINI|Regista de La dolce vita
+BENIGNI|Premio Oscar per La vita è bella
+LEONE|Regista di C'era una volta il West
+TOTO|Il principe della risata (senza accento)
+SORDI|Alberto, americano a Roma
+LOREN|Sophia, diva di Pozzuoli
+MASTROIANNI|Marcello, nella Fontana di Trevi
+MAGNANI|Anna, Oscar per La rosa tatuata
+VERDONE|Carlo, comico romano
+TROISI|Massimo, Il postino
+ZALONE|Checco, campione di incassi
+SALVATORES|Gabriele, Oscar per Mediterraneo
+SORRENTINO|Paolo, Oscar per La grande bellezza
+TORNATORE|Giuseppe, Oscar per Nuovo Cinema Paradiso
+DOLCEVITA|Film di Fellini (in una parola)
+TITANIC|Il film della nave che affonda
+ROCKY|Pugile di Stallone
+ALIEN|Il mostro dello spazio di Ridley Scott
+BATMAN|Il cavaliere oscuro
+ZORRO|Firma con la Z
+TARZAN|Re della giungla
+BOND|Agente 007
+FANTOZZI|Ragioniere della nuvoletta
+TV|Televisione, in breve
+RAI|La tv pubblica
+TG|Telegiornale, in breve
+QUIZ|Gioco a domande in tv
+TALK|Show di chiacchiere
+SERIE|Tv a episodi
+PUNTATA|Episodio
+SANREMO|Festival su Rai Uno
+CONDUTTORE|Presenta il programma
+VALLETTA|Affianca il conduttore
+SPOT|Pubblicità
+TELECOMANDO|Si litiga per averlo
+CANALE|Si cambia col telecomando
+REALITY|Programma con concorrenti in casa
+FICTION|Serie italiana
+MONTALBANO|Commissario di Vigata
+DONMATTEO|Prete detective in bicicletta (in una parola)
+GOMORRA|Serie sulla camorra
+ZELIG|Programma comico milanese
+BONOLIS|Paolo, conduttore romano
+BAUDO|Pippo, re di Sanremo
+CARRA|Raffaella, tuca tuca (senza accento)
+MIKE|Bongiorno di nome
+BONGIORNO|Mike, allegria!
+CARTOON|Cartone animato
+DISNEY|Papà di Topolino
+TOPOLINO|Mickey Mouse, in italiano
+PAPERINO|Paperone ne è lo zio
+PIPPO|Amico di Topolino
+PINOCCHIO|Film di Benigni e di Garrone
+POPCORN|Si sgranocchiano al cinema
+BIGLIETTO|Si compra al botteghino
+SCHERMO|Grande, al cinema
+POLTRONA|Della sala
+REGIA|Lavoro del regista
+COPIONE|Lo leggono gli attori
+COMPARSA|Attore senza battute
+DOPPIATORE|Presta la voce
+SOTTOTITOLI|Traducono i dialoghi
+[teska]
+NEOREALISMO|Corrente del dopoguerra
+ROSSELLINI|Roberto, Roma città aperta
+DESICA|Vittorio, Ladri di biciclette (in una parola)
+VISCONTI|Luchino, Il Gattopardo
+ANTONIONI|Michelangelo, L'avventura
+PASOLINI|Pier Paolo, Accattone
+BERTOLUCCI|Bernardo, L'ultimo imperatore
+MONICELLI|Mario, I soliti ignoti
+GASSMAN|Vittorio, Il sorpasso
+TOGNAZZI|Ugo, Amici miei
+MANFREDI|Nino, Pane e cioccolata
+VITTI|Monica, musa di Antonioni
+CARDINALE|Claudia, nel Gattopardo
+LOLLOBRIGIDA|Gina, la Lollo
+EKBERG|Anita, nella Fontana di Trevi
+MORRICONE|Ennio, colonne sonore dei western
+ROTA|Nino, musiche di Fellini
+AMARCORD|Fellini ricorda Rimini
+STRADA|La ..., Oscar per Fellini
+OTTOEMEZZO|Film di Fellini (in una parola)
+CABIRIA|Le notti di ...
+GATTOPARDO|Il ..., di Visconti
+SORPASSO|Il ..., di Risi
+MEDITERRANEO|Oscar per Salvatores
+POSTINO|Il ..., di Troisi
+NUOVOCINEMA|... Paradiso (in una parola)
+CINECITTA|Hollywood sul Tevere (senza accento)
+SPAGHETTI|Western all'italiana
+DOLLARO|Per un pugno di ...
+BUDSPENCER|Gigante buono dei cazzotti (in una parola)
+TERENCE|Hill di nome
+TRINITA|Lo chiamavano ... (senza accento)
+NANNIMORETTI|Regista di Caro diario (in una parola)
+MORETTI|Nanni, Palma d'oro per La stanza del figlio
+GARRONE|Matteo, Dogman
+CORTELLESI|Paola, C'è ancora domani
+FAVINO|Pierfrancesco, attore romano
+SERVILLO|Toni, Jep Gambardella
+ACCORSI|Stefano, Radiofreccia
+MUCCINO|Gabriele, L'ultimo bacio
+OZPETEK|Ferzan, Le fate ignoranti
+BELLOCCHIO|Marco, I pugni in tasca
+SCOLA|Ettore, C'eravamo tanto amati
+RISI|Dino, Il sorpasso
+COMENCINI|Luigi, Pane, amore e fantasia
+GERMI|Pietro, Divorzio all'italiana
+ARGENTO|Dario, maestro dell'horror
+SUSPIRIA|Horror di Argento
+PROFONDOROSSO|Giallo di Argento (in una parola)
+BAVA|Mario, maestro dell'horror gotico
+MANETTI|Fratelli registi romani
+ALDOGIOVANNI|... e Giacomo (in una parola)
+PIERACCIONI|Leonardo, Il ciclone
+FICARRA|... e Picone
+FICTION|Serie tv italiana
+MEDIASET|Gruppo tv di Cologno Monzese
+CANALE|Cinque
+ITALIAUNO|Rete dei cartoni (in una parola)
+RAITRE|Terza rete (in una parola)
+CAROSELLO|Pubblicità serale degli anni d'oro
+LASCIAORADDOPPIA|Quiz di Mike (in una parola)
+RISCHIATUTTO|Quiz di Mike con la Sabina
+STRISCIA|... la notizia, tg satirico
+GABIBBO|Pupazzo rosso di Striscia
+IENE|Le ..., programma di inchieste
+PORTAAPORTA|Salotto di Vespa (in una parola)
+VESPA|Bruno, Porta a Porta
+ANGELA|Piero, Quark
+QUARK|Divulgazione di Piero Angela
+SUPERQUARK|Divulgazione di Piero Angela, versione estesa
+FAZIO|Fabio, Che tempo che fa
+AMADEUS|Conduttore di cinque Sanremo
+CONTI|Carlo, conduttore toscano di Sanremo
+DEFILIPPI|Maria, C'è posta per te (in una parola)
+MONTALBANO|Interpretato da Zingaretti
+ZINGARETTI|Luca, Montalbano
+CAMILLERI|Andrea, papà di Montalbano
+VIGATA|Paese immaginario di Montalbano
+MAREFUORI|Serie del carcere minorile napoletano (in una parola)
+SUBURRA|Serie su Ostia e la malavita
+AMICAGENIALE|L'..., serie dai romanzi di Ferrante (in una parola)
+[strucna]
+CABIRIA|Kolossal muto di Pastrone
+PASTRONE|Giovanni, regista di Cabiria
+MATARAZZO|Raffaello, melodrammi anni Cinquanta
+ZAVATTINI|Cesare, sceneggiatore del neorealismo
+ZAMPA|Luigi, L'onorevole Angelina
+LIZZANI|Carlo, Cronache di poveri amanti
+PETRI|Elio, Indagine su un cittadino
+ROSI|Francesco, Salvatore Giuliano
+OLMI|Ermanno, L'albero degli zoccoli
+TAVIANI|Fratelli, Padre padrone
+WERTMULLER|Lina, prima donna candidata all'Oscar per la regia
+CAVANI|Liliana, Il portiere di notte
+FERRERI|Marco, La grande abbuffata
+PONTECORVO|Gillo, La battaglia di Algeri
+ALGERI|La battaglia di ..., di Pontecorvo
+SALO|Ultimo film di Pasolini (senza accento)
+TEOREMA|Film di Pasolini con Terence Stamp
+DECAMERON|Film di Pasolini dalla raccolta di Boccaccio
+MAMMAROMA|Film di Pasolini con la Magnani (in una parola)
+OSSESSIONE|Esordio di Visconti
+SENSO|Melodramma di Visconti con Alida Valli
+ROCCO|... e i suoi fratelli
+VALLI|Alida, in Senso
+MANGANO|Silvana, Riso amaro
+RISOAMARO|Film di De Santis (in una parola)
+DESANTIS|Giuseppe, Riso amaro (in una parola)
+MASINA|Giulietta, Gelsomina
+GELSOMINA|Personaggio de La strada
+ZAMPANO|Forzuto de La strada
+SARAGHINA|Personaggio di Otto e mezzo
+GRADISCA|Personaggio di Amarcord
+TITTA|Ragazzo di Amarcord
+MARCELLO|Giornalista della Dolce vita
+PAPARAZZO|Fotografo della Dolce vita
+UMBERTOD|Film di De Sica (in una parola)
+SCIUSCIA|Primo Oscar a De Sica (senza accento)
+MIRACOLO|... a Milano
+MASTORNA|Film mai girato da Fellini
+GALLONE|Carmine, regista dei melodrammi d'opera
+CAMERINI|Mario, Gli uomini che mascalzoni
+BLASETTI|Alessandro, Quattro passi fra le nuvole
+SOLDATI|Mario, Piccolo mondo antico
+CASTELLANI|Renato, Due soldi di speranza
+EMMER|Luciano, Domenica d'agosto
+LATTUADA|Alberto, Il cappotto
+PIETRANGELI|Antonio, Io la conoscevo bene
+FESTA|Pasquale ... Campanile, regista
+CAMPANILE|Pasquale Festa ...
+VANZINA|Fratelli dei cinepanettoni
+CINEPANETTONE|Commedia natalizia
+EDUARDO|De Filippo di nome
+CUPIELLO|Natale in casa ...
+FILUMENA|... Marturano
+MARTURANO|Filumena ...
+SCARPETTA|Eduardo, Miseria e nobiltà
+PROIETTI|Gigi, Il maresciallo Rocca
+ROCCA|Il maresciallo ..., di Proietti
+COSTANZO|Maurizio, il suo Show
+FRIZZI|Fabrizio, L'eredità
+CORRADO|... Mantoni, conduttore della Corrida
+CORRIDA|La ..., dilettanti allo sbaraglio
+MINA|Regina del sabato sera in tv, tigre di Cremona
+STUDIOUNO|Varietà della Rai (in una parola)
+CANZONISSIMA|Varietà abbinato alla Lotteria Italia

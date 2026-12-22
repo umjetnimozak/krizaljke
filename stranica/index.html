@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-visual">
+<script id="jezik-auto">/* talijanski preglednik ili ranije odabran talijanski → /it/ (samo na glavnoj adresi) */try{var j=localStorage.getItem("jezik");if(j!=="hr"){var L=(navigator.languages||[navigator.language||""]).map(function(x){return String(x).toLowerCase().slice(0,2)}),i=L.indexOf("it"),h=L.indexOf("hr");if(j==="it"||(i>-1&&(h<0||i<h)))location.replace("it/"+location.search+location.hash)}}catch(e){}</script>
 <title>Križaljke – besplatne hrvatske križaljke za rješavanje i ispis</title>
 <meta name="description" content="Besplatne klasične križaljke na hrvatskom: više od 1700 križaljki u tri težine i tri veličine, s općim pojmovima i temama po izboru. Rješavaj u pregledniku ili ispiši.">
 <link rel="canonical" href="https://mojekrizaljke.eu/">
+<link rel="alternate" hreflang="hr" href="https://mojekrizaljke.eu/"><link rel="alternate" hreflang="it" href="https://mojekrizaljke.eu/it/"><link rel="alternate" hreflang="x-default" href="https://mojekrizaljke.eu/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Moje križaljke">
 <meta property="og:locale" content="hr_HR">
@@ -31,6 +33,7 @@ header{background:var(--bg);color:var(--ink);text-align:center;border-bottom:4px
 header h1{font:700 clamp(38px,6vw,64px)/1 Gelasio,Georgia,serif;letter-spacing:-.01em;margin:0}
 header h1::after{content:"";display:block;margin:10px auto 0;width:min(520px,80%);border-top:1px solid var(--ink)}
 header p{font:italic 15px Gelasio,serif;margin:8px auto 0;max-width:62ch}
+header{position:relative}.lang{position:absolute;top:10px;right:max(4vw,14px);font:600 13px "Fira Sans",sans-serif;letter-spacing:.08em;color:var(--mut)}.lang a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink)}.lang b{color:var(--ink)}
 .pick{background:var(--bg);border-bottom:1px solid var(--ink);padding:14px max(4vw,14px)}
 .pick .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:14px 26px;align-items:end}
 .grp b{display:block;font:700 11px "Fira Sans",sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--mut);margin-bottom:5px}
@@ -171,7 +174,7 @@ html.tab .clues h2{position:sticky;top:0;z-index:1;margin:0 -6px 4px;padding:10p
  .pfoot{margin-top:3mm;font-size:7.5pt;color:#444;text-align:right}
 }
 </style></head><body>
-<header><h1>Križaljke</h1><p>Klasične križaljke s općim pojmovima i pojmovima iz jedne do tri odabrane teme. Više od 1700 križaljki za sve kombinacije težine, veličine i tema.</p></header>
+<header><nav class="lang" aria-label="Jezik"><b>HR</b> · <a href="it/" hreflang="it" lang="it" data-j="it">IT</a></nav><h1>Križaljke</h1><p>Klasične križaljke s općim pojmovima i pojmovima iz jedne do tri odabrane teme. Više od 1700 križaljki za sve kombinacije težine, veličine i tema.</p></header>
 <div class="pick"><div class="in">
  <div class="grp"><b>Težina</b><div class="seg" id="sd"></div></div>
  <div class="grp"><b>Veličina</b><div class="seg" id="ss"></div></div>
@@ -397,5 +400,6 @@ conf($('ra'),()=>reveal(P.words.flatMap(w=>w.cells)));
 conf($('rs'),()=>{for(let r=0;r<P.h;r++)for(let c=0;c<P.w;c++)val[r][c]='';for(const k in rev)delete rev[k];save();clearMarks();paint()});
 
 segs();load();
+document.querySelectorAll('[data-j]').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('jezik',a.dataset.j)}catch(e){}}));
 }
 </script></body></html>

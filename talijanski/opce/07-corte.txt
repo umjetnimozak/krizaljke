@@ -1,0 +1,331 @@
+# Parole brevi utili per il riempimento (3-5 lettere)
+AIA|Cortile della fattoria|S
+AIOLA|Piccolo giardino fiorito|S
+AERE|Aria, in poesia|T
+AEREI|Più di un aereo|L
+AREA|Superficie, o zona di rigore|L
+AREE|Più di un'area|S
+ARIE|Melodie d'opera|S
+ARTI|Belle ...|L
+ATTI|Una commedia ne ha diversi|S
+ATTO|Parte di un'opera teatrale|L
+ALTI|Il contrario di bassi|L
+ALTE|Montagne ...|L
+ALTA|Marea ...|L
+ALI|Le ha l'aereo|L
+ALE|Birra inglese ad alta fermentazione|T
+ANSA|Curva del fiume|S
+ANTE|Porte dell'armadio|S
+ANTI|Prefisso di contrario|S
+APRE|Lui ... la porta|L
+ARDE|Brucia|S
+ARMA|Pistola o spada|L
+ARMI|Addio alle ..., di Hemingway|S
+ARNO|Fiume di Firenze|L
+ASCE|Più di un'ascia|S
+ASIA|Il continente più grande|L
+ASOLA|Ci passa il bottone|S
+ASSI|Più di un asso|S
+ASTI|Città dello spumante|S
+AULE|Classi della scuola|L
+AURE|Venti leggeri, in poesia|T
+AVE|Saluto latino|S
+AVI|Antenati|S
+AZIONI|Si comprano in Borsa|S
+BABA|Dolce napoletano al rum (senza accento)|S
+BACI|Si danno con le labbra|L
+BAGNI|Toilette|L
+BENE|Il contrario di male|L
+BERE|Dissetarsi|L
+BIRO|Penna a sfera|L
+BOOM|Esplosione di successo|S
+BORSE|Della spesa|L
+BUCA|Ce ne sono diciotto nel golf|L
+BUFFO|Comico|L
+BUONA|Il contrario di cattiva|L
+BURLA|Scherzo|S
+CACIO|Formaggio, cade sui maccheroni|S
+CALA|Piccola baia|S
+CAMPI|Coltivati dal contadino|L
+CARA|Costosa|L
+CARI|Costosi|L
+CELLA|Stanza della prigione|L
+CENE|Più di una cena|L
+CERO|Grande candela da chiesa|S
+CIGLIA|Si sbattono in modo civettuolo|L
+CIMA|Vetta|L
+CINE|Cinema, in breve|S
+COCA|Bibita gassata, in breve|L
+COMA|Sonno profondo e grave|S
+CORO|Gruppo di cantanti|L
+COSA|Oggetto|L
+COSE|Oggetti|L
+COTTO|Il contrario di crudo|L
+CRUDO|Il contrario di cotto|L
+CUBO|Ha sei facce quadrate|L
+CURA|Terapia|L
+DAMA|Gioco con le pedine|L
+DATA|Giorno, mese e anno|L
+DATI|Informazioni|L
+DIRE|Parlare|L
+DIVA|Stella del cinema|L
+DOGE|Antico capo di Venezia|S
+DONI|Regali|L
+DOSE|Quantità di medicina|S
+DOTE|Qualità, o beni della sposa|S
+DUCA|Nobile sopra il conte|S
+EDILE|Muratore, edile|S
+EGLI|Pronome di terza persona|S
+ELICA|Gira sul motore dell'aereo|S
+ELITE|Gruppo scelto|S
+EMIRO|Principe arabo|S
+ENTE|Istituzione|S
+EPICA|Poesia degli eroi|S
+ERBE|Aromatiche, in cucina|L
+ERTA|Salita ripida|T
+ESCE|Lui ... di casa|L
+ESTE|Famiglia signorile di Ferrara|T
+ETERE|Il cielo, in poesia|T
+ETNA|Vulcano siciliano|L
+EVITA|Musical su Eva Perón|S
+FAMA|Celebrità|L
+FARE|Agire|L
+FATE|Hanno la bacchetta magica|L
+FATTO|Avvenimento|L
+FAVA|Legume|S
+FEDE|Fiducia, o anello di nozze|L
+FERIE|Vacanze|L
+FIATO|Respiro|L
+FILA|Coda alla posta|L
+FILI|Più di un filo|L
+FINO|Sottile|L
+FIOCO|Debole, della voce|S
+FOCE|Dove il fiume sfocia|S
+FORO|Buco, o piazza romana|S
+FRA|Fratello, al convento|S
+FUGA|Scappata|L
+GALA|Festa elegante|S
+GAMBE|Servono per camminare|L
+GARA|Competizione|L
+GELO|Freddo intenso|L
+GENE|Unità dell'eredità|S
+GIRO|Corsa a tappe o passeggiata|L
+GOLA|Fa male col raffreddore|L
+GOMITO|Ci si appoggia al tavolo|L
+GRANO|Si fa la farina|L
+GRATIS|Senza pagare|L
+GUSTO|Sapore|L
+IDEALE|Perfetto|L
+IDOLO|Mito del fan|L
+INNO|Canzone nazionale|L
+INTERO|Completo|L
+IOTA|Lettera greca, non capire uno ...|T
+IRIS|Fiore e nome di donna|S
+IRTO|Ispido|T
+ISOLE|Arcipelago|L
+LACCA|Spray per capelli|S
+LANA|Delle pecore|L
+LAPIS|Matita|T
+LASSO|Periodo di tempo|S
+LATTE|Si munge|L
+LAVE|Più colate di lava|S
+LEGA|Alleanza|S
+LENTE|Degli occhiali|L
+LETTI|Più di un letto|L
+LIMA|Si usa per le unghie|L
+LINO|Tessuto fresco estivo|L
+LIRE|Antiche monete|L
+LISTA|Elenco|L
+LITE|Discussione accesa|L
+LODE|Trenta e ...|L
+LOGO|Simbolo di un'azienda|L
+LORO|Pronome plurale|L
+LUCI|Si accendono la sera|L
+LUNE|Più di una luna|S
+LUTTO|Dolore per una perdita|S
+MALE|Il contrario di bene|L
+MAMMA|Mamma mia!|L
+MANIA|Fissazione|L
+MANTO|Mantello|S
+MAPPA|Cartina|L
+MASSA|Grande quantità|L
+MATTE|Divertenti, ... risate|S
+MEDIA|Voto finale|L
+MELO|Albero delle mele|L
+MENO|Il contrario di più|L
+MENTE|Pensiero, oppure dice bugie|L
+MERCE|Si vende|L
+META|Traguardo|L
+MIRA|Si prende prima di sparare|L
+MISS|Reginetta di bellezza|L
+MODA|Tendenza|L
+MODO|Maniera|L
+MOLLA|Elastica a spirale|L
+MONACA|Suora|S
+MORA|Frutto di bosco nero|L
+MOSSA|Movimento negli scacchi|L
+MOTTO|Frase simbolo|S
+MUSO|Faccia del cane|L
+MUTO|Non parla|L
+NANA|Stella piccola|S
+NERA|Pecora ... della famiglia|L
+NERI|Capelli ...|L
+NIDI|Più di un nido|L
+NODI|Al pettine vengono i ...|L
+NOME|Si scrive sul campanello|L
+NONA|La sinfonia di Beethoven dell'Inno alla gioia|S
+NORD|Punto cardinale|L
+NOTA|Musicale|L
+NOVA|Nuova, in latino|T
+NUDO|Senza vestiti|L
+ODIO|Il contrario di amore|L
+OLIO|Extravergine|L
+OMBRE|Si allungano al tramonto|L
+ONDE|Più di un'onda|L
+ONORE|Rispetto|L
+OPERE|Lavori artistici|L
+ORALE|Esame a voce|L
+ORDA|Massa disordinata|S
+ORME|Impronte|S
+ORNO|Frassino|T
+OSTIA|Lido di Roma|S
+OTTICA|Negozio di occhiali|L
+OVALE|Forma a uovo|L
+PACCO|Si spedisce|L
+PALA|Si scava con questa|L
+PALI|Della porta di calcio|L
+PARCO|Giardino pubblico|L
+PASSO|Si fa camminando|L
+PATTO|Accordo|L
+PELO|Del gatto|L
+PENA|Dolore|L
+PIANO|Lento, sottovoce|L
+PILA|Batteria|L
+PINO|Albero delle pigne|L
+PIPA|Si fuma col tabacco|L
+POLO|Nord o sud|L
+POSA|Si fa per la foto|L
+PRESA|Elettrica, si attacca la spina|L
+PRIMO|Arriva per primo|L
+PROVA|Esperimento|L
+PUMA|Felino|S
+RADA|Baia|S
+RANA|Gracida|L
+RARO|Non comune|L
+RATA|Pagamento a scadenza|L
+RAZZO|Va nello spazio|L
+RETE|La tira il pescatore|L
+RETRO|Il dietro|L
+RIDE|Lui ... di gusto|L
+RIPA|Riva, in poesia|T
+ROSA|Colore e fiore|L
+ROTA|Ruota, al tribunale della Sacra ...|T
+RUGA|Segno del tempo sul viso|L
+SACCO|Si riempie|L
+SAGRA|Festa paesana|L
+SALA|Stanza grande|L
+SALE|Si sparge sul ghiaccio|L
+SANO|In buona salute|L
+SANTO|Ha l'aureola|L
+SARTO|Cuce abiti|L
+SAZIO|Non ha più fame|L
+SCAFO|Corpo della nave|S
+SEDE|Ufficio principale|L
+SEGNO|Traccia|L
+SELLA|Si mette sul cavallo|L
+SENO|Petto|S
+SENSO|Significato|L
+SERIE|Televisiva|L
+SETA|Tessuto del baco|L
+SIERO|Parte liquida|S
+SOLE|Stella del sistema solare|L
+SOMMA|Addizione|L
+SPAZIO|Galassia|L
+SPIA|Agente segreto|L
+SPINA|Della rosa|L
+SPORT|Attività fisica|L
+STATO|Nazione|L
+STOLA|Sciarpa elegante|S
+SUOLO|Terreno|L
+TACCO|Della scarpa da donna|L
+TANA|Casa della volpe|L
+TARDI|Non presto|L
+TASCA|Della giacca|L
+TELA|Del ragno o del pittore|L
+TEMI|Argomenti|L
+TENDA|Del campeggio|L
+TERME|Bagni caldi|L
+TESTE|Più di una testa|L
+TIPO|Genere|L
+TIRO|Lancio|L
+TOGA|Veste romana|S
+TONO|Della voce|L
+TORO|Animale della corrida|L
+TORTA|Dolce di compleanno|L
+TOSTO|Duro, o pane abbrustolito|S
+TRAMA|Storia del film|L
+TRATTO|Linea|L
+TRENO|Mezzo su rotaie|L
+TRIO|Tre musicisti|L
+TROTA|Pesce di fiume|L
+TUBO|Condotto|L
+TUFO|Pietra vulcanica|S
+TURNO|Ora tocca a te|L
+UDITO|Senso dell'orecchio|L
+UNITA|Insieme (senza accento)|L
+URTO|Scontro|L
+USCITA|Exit|L
+USO|Impiego|L
+UTILE|Che serve|L
+VAGO|Indefinito|S
+VALE|Ha valore|L
+VASI|Di fiori|L
+VELA|Sport in barca|L
+VENA|Ci scorre il sangue|L
+VERO|Il contrario di falso|L
+VIDEO|Si guarda online|L
+VINO|Dell'enoteca|L
+VISTA|Senso degli occhi|L
+VOGA|Moda|S
+VOLO|Del gabbiano|L
+VOTO|Alle elezioni|L
+ZONA|Area|L
+ZERO|Niente|L
+OBESO|Fortemente sovrappeso|S
+ODORI|Profumi|L
+OGGI|Il giorno presente|L
+OLMI|Alberi dei viali|S
+OMEGA|Ultima lettera greca|S
+ORATA|Pesce pregiato|S
+ORARI|Tabelle dei treni|L
+ORSA|Maggiore o minore, in cielo|L
+OSARE|Avere coraggio|S
+OSSA|Dello scheletro|L
+OTTONE|Lega di rame e zinco|S
+OVINI|Pecore e capre|S
+RIMA|Gioco di suoni tra versi|L
+RISA|Risate|S
+RITO|Cerimonia|L
+RIVE|Sponde|L
+ROCCA|Fortezza|S
+ROGO|Fuoco|S
+ROMA|Capitale d'Italia|L
+RONDA|Giro di guardia|S
+RUOLO|Parte dell'attore|L
+SAGA|Epopea|S
+SALE|Sapore|L
+SOSTA|Pausa|L
+STIRO|Ferro da ...|L
+TAPPA|Del Giro d'Italia|L
+TEMA|Argomento|L
+TETTI|Sui ... di Parigi|L
+TIGRE|Felino striato|L
+TINTA|Colore|L
+TOSSE|Disturbo della gola|L
+TRAVE|Asse portante|S
+TRONCO|Dell'albero|L
+UNTO|Grasso|S
+UVE|Grappoli|S
+VERSI|Della poesia|L
+VIALE|Strada alberata|L
+VOCE|Si perde col mal di gola|L

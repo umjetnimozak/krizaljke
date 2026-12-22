@@ -1,0 +1,317 @@
+# Geografia d'Italia — parole brevi
+[opca]
+LAGO|Di Como
+MARE|Nostrum, per i Romani
+COSTA|Smeralda
+GOLFO|Di Napoli
+ISOLA|D'Elba
+MONTE|Bianco
+VALLE|D'Aosta
+FIUME|Po
+COLLE|Altura dolce
+PIANA|Pianura
+LIDO|Di Venezia
+SPIAGGIA|Di sabbia
+SCOGLIO|In mezzo al mare
+PORTO|Di Genova
+CANALE|Grande, a Venezia
+PONTE|Di Rialto
+PIAZZA|San Marco
+TORRE|Di Pisa
+DUOMO|Di Milano
+ARENA|Di Verona
+STRETTO|Di Messina
+CAPO|Promontorio
+BAIA|Insenatura
+LAGUNA|Veneta
+DELTA|Del Po
+NORD|Settentrione
+SUD|Mezzogiorno
+EST|Levante
+OVEST|Ponente
+PADANA|Pianura ...
+TOSCANO|Di Firenze
+LIGURE|Di Genova
+VENETO|Di Venezia
+SICULO|Di Sicilia
+SARDO|Di Sardegna
+LAZIALE|Del Lazio
+LOMBARDO|Di Milano
+PUGLIESE|Di Puglia
+CALABRO|Della Calabria
+UMBRO|Dell'Umbria
+EMILIANO|Dell'Emilia
+FRIULANO|Del Friuli
+ROMANO|Di Roma
+MILANESE|Meneghino
+NAPOLETANO|Partenopeo
+TORINESE|Sabaudo
+GENOVESE|Abitante della Superba
+FIORENTINO|Di Firenze
+VENEZIANO|Lagunare
+SIENA|Il Campo
+PISA|Piazza dei Miracoli
+LECCE|Barocco
+COMO|Lago a forma di Y rovesciata
+LODI|Sull'Adda
+ASTI|Spumante
+BARI|San Nicola
+ENNA|Al centro della Sicilia
+NOTO|Barocco
+PRATO|Tessile
+TERNI|Acciaierie
+ROMA|Capitale
+AOSTA|Valle
+UDINE|Friuli
+BIELLA|Lana
+CUNEO|Provincia Granda
+SAVONA|Liguria di ponente
+LUCCA|Mura
+CHIETI|Abruzzo
+CAPRI|Grotta Azzurra
+ISCHIA|Isola verde
+ELBA|Portoferraio
+GIGLIO|Isola toscana
+PONZA|Isola laziale
+LIPARI|Isola eolia
+SALINA|Isola eolia del Postino
+VULCANO|Isola eolia dei fanghi
+FAVIGNANA|Isola delle Egadi
+ETNA|Mongibello
+VESUVIO|Sterminator ...
+ALPI|Occidentali, centrali, orientali
+TEVERE|Biondo fiume di Roma
+ARNO|Fiume dei ponti fiorentini
+ADDA|Fiume del lago di Como
+ADIGE|Fiume del Trentino
+PIAVE|Fiume sacro alla Patria
+ISEO|Lago di Monte Isola
+GARDA|Benaco
+ORTA|Lago di San Giulio
+RIMINI|Romagna
+RICCIONE|Perla verde dell'Adriatico
+CATTOLICA|Regina dell'Adriatico
+POSITANO|Costiera
+AMALFI|Repubblica marinara
+SORRENTO|Penisola
+CAPRERA|Garibaldi
+ASSISI|Umbria
+GUBBIO|Umbria medievale
+CORTINA|Dolomiti
+[teska]
+LIVENZA|Fiume veneto
+METAURO|Fiume marchigiano della battaglia
+OMBRONE|Fiume di Grosseto
+SERCHIO|Fiume di Lucca
+SIMETO|Fiume di Catania
+TIRSO|Fiume sardo
+BASENTO|Fiume lucano
+CRATI|Fiume calabrese
+LIRI|Fiume laziale
+ANIENE|Affluente del Tevere
+NERA|Fiume umbro
+CHIANA|Val di ...
+BORMIDA|Fiume piemontese
+SESIA|Fiume di Vercelli
+DORA|Baltea o Riparia
+STURA|Fiume piemontese
+MINCIO|Fiume di Mantova
+LAMBRO|Fiume milanese
+SECCHIA|Fiume emiliano
+PANARO|Fiume modenese
+RENO|Fiume di Bologna
+SAVIO|Fiume di Cesena
+FOGLIA|Fiume di Pesaro
+TRONTO|Fiume di Ascoli
+PESCARA|Fiume e città
+TRIGNO|Fiume molisano
+FORTORE|Fiume molisano
+SELE|Fiume del Cilento
+SARNO|Fiume campano
+VARA|Fiume ligure
+ROJA|Fiume di Ventimiglia
+LEDRO|Lago trentino
+MOLVENO|Lago trentino
+CALDONAZZO|Lago trentino
+CAREZZA|Lago delle Dolomiti
+BRAIES|Lago della Val Pusteria
+MISURINA|Lago del Cadore
+SANTACROCE|Lago bellunese (in una parola)
+LESINA|Lago pugliese
+VICO|Lago laziale
+ALBANO|Lago dei Castelli
+NEMI|Lago delle navi romane
+MASSACIUCCOLI|Lago di Puccini
+LUGANO|Lago tra Italia e Svizzera
+CERESIO|Lago di Lugano
+LARIO|Lago di Como
+VERBANO|Lago Maggiore
+SEBINO|Lago d'Iseo
+EUGANEI|Colli padovani
+BERICI|Colli vicentini
+MURGE|Altopiano pugliese
+ASIAGO|Altopiano dei Sette Comuni
+CANSIGLIO|Altopiano veneto
+PRATOMAGNO|Monte toscano
+AMIATA|Monte toscano
+CIMONE|Monte dell'Appennino emiliano
+TERMINILLO|Montagna di Roma
+VELINO|Monte abruzzese
+POLLINO|Massiccio calabro-lucano
+SERRE|Monti calabresi
+PELORITANI|Monti di Messina
+NEBRODI|Monti siciliani
+LIMBARA|Monte sardo
+CIMA|... Tosa
+ADAMELLO|Massiccio lombardo
+BERNINA|Massiccio retico
+ROSA|Monte ..., Punta Dufour
+PELMO|Monte del Cadore
+CIVETTA|Monte bellunese
+SASSOLUNGO|Montagna della Val Gardena
+SELLA|Gruppo dolomitico
+CATINACCIO|Rosengarten
+LATEMAR|Montagna della Val di Fiemme
+PALE|... di San Martino
+ANTELAO|Re delle Dolomiti
+PASSO|Del Brennero
+BRENNERO|Passo verso l'Austria
+STELVIO|Passo carrozzabile più alto d'Italia
+GAVIA|Passo del Giro
+GIAU|Passo dolomitico
+PORDOI|Passo dolomitico
+FALZAREGO|Passo dolomitico
+TONALE|Passo lombardo-trentino
+SPLUGA|Passo verso la Svizzera
+FREJUS|Traforo verso la Francia
+SEMPIONE|Passo e traforo
+FUTA|Passo appenninico
+ABETONE|Passo toscano
+CISA|Passo tra Parma e La Spezia
+VALICO|Passo di montagna
+GARFAGNANA|Valle del Serchio
+CASENTINO|Valle dell'Arno alto
+MUGELLO|Valle della Sieve
+VALDARNO|Valle dell'Arno
+VALDORCIA|Valle senese patrimonio UNESCO
+OSSOLA|Valle piemontese
+SUSA|Valle piemontese
+CAMONICA|Valle delle incisioni rupestri
+TROMPIA|Valle bresciana
+SERIANA|Valle bergamasca
+BREMBANA|Valle bergamasca
+GARDENA|Valle ladina
+BADIA|Valle ladina
+FASSA|Valle trentina
+FIEMME|Valle trentina
+VENOSTA|Valle altoatesina
+PUSTERIA|Valle altoatesina
+CADORE|Terra di Tiziano
+CARSO|Altopiano di Trieste
+ISTRIA|Penisola oltre Trieste
+[strucna]
+ESTE|Città dei Colli Euganei
+MONSELICE|Città della Rocca
+ARQUA|... Petrarca (senza accento)
+CITTADELLA|Mura venete
+CASTELFRANCO|Città di Giorgione
+FELTRE|Città veneta
+ODERZO|Città romana veneta
+PORTOGRUARO|Città veneta
+SACILE|Giardino della Serenissima
+SPILIMBERGO|Mosaicisti friulani
+VENZONE|Borgo ricostruito dopo il terremoto
+GEMONA|Borgo friulano del terremoto
+TOLMEZZO|Capitale della Carnia
+TARVISIO|Confine con Austria e Slovenia
+VIPITENO|Città altoatesina
+CHIUSA|Borgo altoatesino
+ORTISEI|Borgo della Val Gardena
+CORVARA|Borgo dell'Alta Badia
+CANAZEI|Borgo della Val di Fassa
+CAVALESE|Capoluogo della Val di Fiemme
+MADONNA|... di Campiglio
+PINZOLO|Borgo della Val Rendena
+ARCO|Borgo trentino dell'arrampicata
+LEVICO|Terme trentine
+PERGINE|Borgo trentino
+CLES|Capoluogo della Val di Non
+ANTEY|... Saint André, valdostano
+BARD|Forte valdostano
+FENIS|Castello valdostano
+COGNE|Paese del Gran Paradiso
+VALTOURNENCHE|Valle del Cervino
+GRESSONEY|Valle walser
+ALAGNA|Paese walser della Valsesia
+VARALLO|Sacro Monte
+ORTA|San Giulio
+MACUGNAGA|Sotto il Monte Rosa
+DOMODOSSOLA|Capoluogo dell'Ossola
+CANNOBIO|Borgo del lago Maggiore
+ARONA|San Carlone
+ANGERA|Rocca Borromea
+VERBANIA|Città del lago Maggiore
+BORROMEE|Isole del lago Maggiore
+ISOLABELLA|Isola borromea (in una parola)
+TREMEZZO|Borgo del lago di Como
+MENAGGIO|Borgo del lago di Como
+CERNOBBIO|Villa d'Este
+BRUNATE|Funicolare di Como
+CAMPIONE|... d'Italia, enclave
+CHIAVENNA|Borgo dei crotti
+TIRANO|Trenino rosso del Bernina
+MORBEGNO|Borgo valtellinese
+EDOLO|Borgo camuno
+BRENO|Borgo camuno
+SALO|Borgo del Garda (senza accento)
+GARDONE|Vittoriale
+VITTORIALE|Casa di D'Annunzio
+DESENZANO|Porto del Garda
+PESCHIERA|Fortezza del Garda
+MALCESINE|Borgo del Garda
+TORBOLE|Vento del Garda
+SABAUDIA|Città pontina
+FORMIA|Città del golfo di Gaeta
+FONDI|Città pontina
+TERRACINA|Tempio di Giove Anxur
+ALATRI|Mura ciclopiche
+CIOCIARIA|Terra di Frosinone
+FROSINONE|Capoluogo ciociaro
+SUBIACO|Monasteri benedettini
+CIVITA|... di Bagnoregio, la città che muore
+BAGNOREGIO|Civita di ...
+PITIGLIANO|Piccola Gerusalemme
+SOVANA|Borgo etrusco
+SATURNIA|Terme toscane
+CAPALBIO|Piccola Atene maremmana
+ORBETELLO|Laguna toscana
+ARGENTARIO|Monte ..., promontorio
+PIOMBINO|Porto per l'Elba
+POPULONIA|Città etrusca sul mare
+CECINA|Città della Maremma pisana
+BOLGHERI|Viale dei cipressi
+CASTAGNETO|... Carducci
+VINCI|Paese di Leonardo
+CERTALDO|Paese di Boccaccio
+FIESOLE|Collina sopra Firenze
+PRATOLINO|Villa medicea
+IMPRUNETA|Terracotta toscana
+GREVE|In Chianti
+RADDA|In Chianti
+GAIOLE|In Chianti
+CASTELLINA|In Chianti
+COLLE|... di Val d'Elsa, cristallo
+MONTERIGGIONI|Cerchia di torri dantesca
+BUONCONVENTO|Borgo senese
+CHIUSI|Città etrusca di Porsenna
+SARTEANO|Borgo etrusco
+ANGHIARI|Battaglia dipinta da Leonardo
+CAPRESE|... Michelangelo, paese natale
+SANSEPOLCRO|Patria di Piero della Francesca
+CITTADICASTELLO|Città umbra (in una parola)
+DERUTA|Ceramiche umbre
+BEVAGNA|Borgo umbro
+TREVI|Borgo umbro dell'olio
+CASCIA|Santa Rita
+FOLIGNO|Centro del mondo, per i folignati
+MONTEFALCO|Ringhiera dell'Umbria

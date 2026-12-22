@@ -1,0 +1,131 @@
+# Parole italiane di 3 lettere: RISPOSTA|definizione|L/S/T (L facile, S media, T difficile)
+ORA|Sessanta minuti|L
+RE|Porta la corona|L
+UVA|Se ne fa il vino|L
+ACE|Servizio vincente a tennis|S
+AGO|Si infila con il filo|L
+ALA|Serve per volare|L
+ALT|Fermati!|L
+AMO|Lo usa il pescatore|L
+APE|Fa il miele|L
+ARA|Altare antico|S
+ARCO|Lancia le frecce|L
+ASSO|Vale uno nelle carte|L
+BAR|Ci si prende il caffè|L
+BEL|Il ... Paese, soprannome dell'Italia|S
+BIS|Si chiede a fine concerto|L
+BOA|Galleggia in mare per segnalare|S
+BUE|Lento e paziente animale da tiro|L
+BUS|Mezzo pubblico, in breve|L
+CAM|Telecamera collegata al computer: web...|S
+CHE|Pronome tuttofare|L
+CHI|Domanda sulla persona|L
+CIA|Servizi segreti americani|S
+COL|Con il, in una parola|S
+CRU|Vino da un vigneto pregiato|T
+CUI|Pronome relativo dopo una preposizione|S
+DAI|Esortazione: forza, ...!|L
+DAL|Da il, in una parola|S
+DEA|Divinità femminile|L
+DEI|Divinità al plurale|L
+DEL|Di il, in una parola|S
+DIO|Lo si prega|L
+DIA|Congiuntivo di dare|S
+DNA|La doppia elica della vita|S
+DUE|Il numero della coppia|L
+DUO|Coppia di musicisti|L
+ECO|Ripete le tue ultime parole|L
+EGO|L'io, in psicologia|S
+EMU|Grosso uccello australiano che non vola|S
+ERA|Lungo periodo storico|L
+ERG|Deserto di dune sahariano|T
+ETA|Anni compiuti (senza accento)|L
+EVA|La prima donna|L
+FAI|Do it yourself: fai da te|L
+FAN|Ammiratore sfegatato|L
+FAR|Farro, in latino|T
+FIA|Federazione internazionale dell'automobile (sigla)|T
+FRA|Tra, ma con la effe|L
+GAS|Si accende sotto la pentola|L
+GEL|Fissa i capelli|L
+GIA|Ormai, senza accento|L
+GIN|Si beve con l'acqua tonica|L
+GNU|Antilope africana dal nome breve|S
+GPS|Il navigatore satellitare|L
+GRU|Uccello migratore e macchina da cantiere|S
+HIT|Canzone di successo|L
+IRA|Uno dei sette vizi capitali|L
+IVA|Tassa sugli acquisti|L
+LAR|Divinità domestica romana|T
+LEI|Forma di cortesia|L
+LUI|Lui e ... lei|L
+MAI|Né oggi né domani|L
+MAR|Mare, abbreviato in poesia|S
+MIA|Non tua|L
+MIO|Possessivo di prima persona|L
+MOB|Folla, in inglese|T
+NEO|Macchiolina sulla pelle|L
+NOI|Io più voi? No: io più gli altri|L
+NON|Negazione|L
+OCA|Starnazza nell'aia|L
+ODE|Componimento lirico solenne|S
+OHM|Unità di misura della resistenza|S
+OLE|Grido di incitamento spagnolo|L
+ONU|Nazioni Unite|S
+ORO|Il metallo del primo posto|L
+OSE|Audace, osé|S
+OVA|Uova, in latino|T
+OVO|Uovo, nel linguaggio poetico|T
+PAN|Dio greco dei boschi|S
+PAR|Uguale, nel golf|S
+PEC|Posta elettronica certificata|S
+PER|Moltiplica|L
+PIE|Devote, al plurale|S
+PIU|Il segno dell'addizione|L
+PIO|Devoto|S
+PNG|Formato di immagine|T
+POI|Dopo|L
+POP|Musica popolare commerciale|L
+PRO|Il contrario di contro|L
+PUB|Locale inglese da birra|L
+QUI|Proprio in questo posto|L
+RAI|La TV pubblica italiana|L
+RAM|Memoria del computer|S
+RAP|Musica ritmata e parlata|L
+RIO|Fiume, in spagnolo|S
+ROM|Memoria di sola lettura|T
+RUM|Il liquore dei pirati|L
+SAL|Sale, in latino|T
+SCI|Si mettono ai piedi sulla neve|L
+SEI|Il numero dopo il cinque|L
+SIA|Congiuntivo di essere|S
+SMS|Messaggino sul cellulare|L
+SOS|Richiesta di aiuto|L
+SPA|Centro benessere|L
+SUA|Di lui o di lei|L
+SUD|Mezzogiorno|L
+SUL|Su il, in una parola|S
+SUO|Di lui|L
+TAO|La via, nella filosofia cinese|T
+TAV|Treno ad alta velocità|S
+TEA|Tè, in inglese|S
+TIC|Movimento involontario|L
+TOP|Il massimo|L
+TOT|Una certa quantità|L
+TRA|Fra|L
+TRE|Il numero perfetto, dice il proverbio|L
+TUA|Non mia|L
+TUO|Possessivo di seconda persona|L
+UFO|Oggetto volante non identificato|L
+URI|Cantone svizzero di Guglielmo Tell|T
+USA|Gli Stati Uniti|L
+UVE|Più grappoli d'uva|S
+VAN|Furgone|L
+VIA|Strada, ma anche partenza!|L
+VIP|Persona molto importante|L
+VOI|Tu più gli altri|L
+WEB|La rete|L
+ZAR|Imperatore russo|S
+ZIA|Sorella di mamma|L
+ZIO|Fratello di papà|L
+ZOO|Giardino zoologico|L

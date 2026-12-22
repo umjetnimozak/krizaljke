@@ -1,0 +1,387 @@
+# Parole di 6 e 7 lettere
+ABBAIO|Verso del cane|L
+ABETAIA|Bosco di abeti|T
+ABISSO|Profondità marina|S
+ACCORDO|Intesa|L
+ACQUARIO|Vasca dei pesci|L
+ADDIO|Saluto definitivo|L
+AFFARE|Buon ... : occasione|L
+AGNELLO|Piccolo della pecora|L
+AGOSTO|Mese di Ferragosto|L
+AIUTANTE|Assistente|L
+ALBERGO|Hotel|L
+ALLEGRIA|Buonumore|L
+ALTALENA|Gioco del parco che dondola|L
+AMBIENTE|Natura che ci circonda|L
+AMICIZIA|Legame tra amici|L
+AMMIRAGLIO|Comanda la flotta|S
+ANATOMIA|Studio del corpo|S
+ANGURIA|Cocomero|L
+ANIMALE|Bestia|L
+ANNUNCIO|Avviso|L
+ANTENNA|Della TV sul tetto|L
+ANTICO|Molto vecchio|L
+APRILE|Mese dei pesci|L
+ARCHIVIO|Raccolta di documenti|S
+ARGENTO|Metallo della medaglia seconda|L
+ARMONIA|Accordo piacevole|L
+ARRIVO|Traguardo|L
+ASCIUTTO|Secco|L
+ASPETTO|Apparenza|L
+ASSEGNO|Si firma in banca|L
+ASSETATO|Ha sete|L
+ATTIMO|Momento brevissimo|L
+AUTISTA|Guida l'auto|L
+AVANTI|Prego, si accomodi|L
+AVVENTO|Precede il Natale|S
+AZZURRO|Colore del cielo|L
+BACCALA|Merluzzo salato (senza accento)|L
+BAGAGLIO|Valigia|L
+BALCONE|Terrazzino|L
+BALLERINA|Danza sulle punte|L
+BAMBINO|Piccolo|L
+BANANA|Frutto giallo della scimmia|L
+BANDITO|Fuorilegge|L
+BARBIERE|Quello di Siviglia|L
+BARCONE|Grande barca|S
+BASILICO|Erba del pesto|L
+BASTONE|Aiuta a camminare|L
+BATTELLO|Barca sul lago|L
+BECCHINO|Seppellisce i morti|S
+BELLEZZA|Qualità del bello|L
+BENESSERE|Stare bene|L
+BERRETTO|Cappellino|L
+BIBLIOTECA|Prestito di libri|L
+BICICLETTA|Due ruote a pedali|L
+BIGLIETTO|Del cinema|L
+BILANCIA|Misura il peso|L
+BINOCOLO|Avvicina le cose lontane|L
+BISCOTTO|Frollino|L
+BOMBOLA|Del gas|L
+BORGATA|Piccolo borgo|S
+BOTTONE|Si abbottona|L
+BRACCIALE|Gioiello al polso|L
+BRUCIARE|Ardere|L
+BUSTINA|Di tè|L
+CABINA|Telefonica|L
+CALAMARO|Fritto con gli anelli|L
+CALCOLO|Conto|L
+CALENDARIO|Dodici pagine|L
+CAMPANA|Suona in chiesa|L
+CAMPAGNA|Fuori città|L
+CAMPIONE|Vincitore|L
+CANDELA|Lume|L
+CANTANTE|Canta|L
+CAPANNA|Rifugio|L
+CAPITANO|Della squadra|L
+CAPPUCCINO|Caffè con latte schiumato|L
+CARBONE|Della Befana|L
+CARCERE|Prigione|L
+CAREZZA|Tocco gentile|L
+CAROVANA|Di cammelli|S
+CARTELLO|Stradale|L
+CASSETTO|Del comò|L
+CASTAGNA|Si arrostisce d'autunno|L
+CATENA|Anelli collegati|L
+CAVALIERE|Monta a cavallo|L
+CEMENTO|Per costruire|L
+CERNIERA|Lampo|L
+CETRIOLO|Ortaggio verde lungo|L
+CHIODO|Si pianta col martello|L
+CHITARRA|Sei corde|L
+CICLISTA|Pedala|L
+CIOCCOLATO|Fondente o al latte|L
+CITOFONO|Si suona all'ingresso|L
+CLIENTE|Ha sempre ragione|L
+COLAZIONE|Pasto del mattino|L
+COLLINA|Altura dolce|L
+COLONNA|Pilastro|L
+COMODINO|Accanto al letto|L
+COMPITO|Da fare a casa|L
+CONCERTO|Spettacolo musicale|L
+CONIGLIO|Pasquale|L
+CONSIGLIO|Suggerimento|L
+CONTADINO|Coltiva la terra|L
+COPERTINA|Del libro|L
+CORNETTO|Brioche, o gelato|L
+CORTILE|Spazio interno del palazzo|L
+COSTUME|Da bagno|L
+COZZA|Mitilo|L
+CRAVATTA|Accessorio maschile|L
+CRISTALLO|Vetro pregiato|L
+CROCIERA|Vacanza in nave|L
+CUCCIOLO|Piccolo del cane|L
+CUSCINO|Morbido|L
+DECISIONE|Scelta|L
+DELFINO|Mammifero marino intelligente|L
+DENTISTA|Cura i denti|L
+DESTINO|Fato|L
+DETTAGLIO|Particolare|L
+DIALOGO|Conversazione|L
+DICEMBRE|Mese di Natale|L
+DIFESA|Protezione|L
+DIGIUNO|Non si mangia|L
+DIPINTO|Quadro|L
+DISEGNO|Si fa con la matita|L
+DOLCEZZA|Tenerezza|L
+DONZELLA|Fanciulla, in poesia|S
+DUELLO|Sfida a due|L
+EDIFICIO|Costruzione|L
+ELETTRICO|Funziona con la corrente|L
+EMOZIONE|Sentimento forte|L
+ENERGIA|Forza|L
+ERBORISTA|Vende erbe medicinali|S
+ESPERTO|Competente|L
+ESTERO|Fuori dal paese|L
+FACCIATA|Fronte del palazzo|L
+FAGIOLO|Legume|L
+FALEGNAME|Lavora il legno|L
+FANTASIA|Immaginazione|L
+FARMACIA|Croce verde|L
+FATTORIA|Ci sono animali e campi|L
+FAZZOLETTO|Per soffiarsi il naso|L
+FEBBRAIO|Mese più corto|L
+FELICITA|Gioia|L
+FENOMENO|Evento straordinario|L
+FERMATA|Dell'autobus|L
+FERROVIA|Strada ferrata|L
+FESTIVAL|Di Sanremo|L
+FIDANZATO|Promesso sposo|L
+FIGURINA|Da collezionare|L
+FINESTRA|Si apre sul cortile|L
+FIOCCO|Rosa o azzurro alla nascita|L
+FIORAIO|Vende fiori|L
+FONTANA|Di Trevi|L
+FORESTA|Grande bosco|L
+FORMICA|Insetto laborioso|L
+FORNAIO|Fa il pane|L
+FOTOGRAFO|Scatta foto|L
+FRAGOLA|Rossa con la panna|L
+FRATELLO|Maggiore o minore|L
+FRITTATA|Uova in padella|L
+FRULLATO|Frutta e latte|L
+FUMETTO|Con le nuvolette|L
+FUNERALE|Ultimo saluto|L
+FUTURO|Il domani|L
+GABBIA|Del canarino|L
+GALLERIA|Tunnel, o d'arte|L
+GAMBERO|Rosso, cammina all'indietro|L
+GELATAIO|Vende gelati|L
+GENNAIO|Primo mese|L
+GENTILE|Cortese|L
+GEOGRAFIA|Materia delle cartine|L
+GIACINTO|Fiore profumato|S
+GIARDINO|Con le rose|L
+GINOCCHIO|Della gamba|L
+GIOCATTOLO|Per bambini|L
+GIOIELLO|Prezioso|L
+GIORNATA|Dal mattino alla sera|L
+GIRASOLE|Segue il sole|L
+GIUDIZIO|Parere|L
+GIUGNO|Inizia l'estate|L
+GOMITOLO|Di lana|L
+GRAMMATICA|Regole della lingua|L
+GRAPPOLO|D'uva|L
+GRATTUGIA|Per il parmigiano|L
+GUANCIA|Si arrossisce|L
+GUARDIA|Sorveglia|L
+GUSCIO|Di tartaruga|L
+IMBUTO|Per travasare|L
+INCENDIO|Fuoco grande|L
+INCONTRO|Appuntamento|L
+INGRESSO|Entrata|L
+INSALATA|Verde e condita|L
+INSETTO|Ha sei zampe|L
+INVERNO|Freddo|L
+ISTANTE|Attimo|L
+LABIRINTO|Ci si perde|L
+LAGUNA|Di Venezia|L
+LAMPIONE|Illumina la strada|L
+LATTUGA|Insalata|L
+LAVATRICE|Lava i panni|L
+LAVORO|Impiego|L
+LEGGENDA|Racconto antico|L
+LENZUOLO|Bianco del letto|L
+LEONESSA|Femmina del leone|L
+LETTERA|Si imbuca|L
+LIBRERIA|Negozio di libri|L
+LIMONATA|Bibita al limone|L
+LINGUA|Parlata|L
+LUCCHETTO|Chiude con la chiave|L
+LUGLIO|Mese estivo|L
+LUMACA|Bavosa|L
+MACELLAIO|Vende carne|L
+MAGGIO|Mese delle rose|L
+MAGLIETTA|T-shirt|L
+MANDORLA|Frutto secco|L
+MANIGLIA|Della porta|L
+MARCIAPIEDE|Per i pedoni|L
+MARTELLO|Pianta i chiodi|L
+MARZO|Pazzerello|L
+MATERASSO|Del letto|L
+MATTONE|Per costruire muri|L
+MELANZANA|Alla parmigiana|L
+MERENDA|Spuntino pomeridiano|L
+MESSAGGIO|Comunicazione|L
+MESTOLO|Per la zuppa|L
+MINUTO|Sessanta secondi|L
+MIRACOLO|Prodigio|L
+MISTERO|Enigma|L
+MONTAGNA|Alta|L
+MORBIDO|Soffice|L
+MOTIVO|Ragione|L
+MUSICA|Note e melodia|L
+NASCITA|Venuta al mondo|L
+NEGOZIO|Bottega|L
+NEMICO|Avversario|L
+NOCCIOLA|Frutto secco della Nutella|L
+NOTIZIA|Ultima ora|L
+NOVEMBRE|Mese dei morti|L
+NUVOLA|Bianca nel cielo|L
+OCCASIONE|Opportunità|L
+OCEANO|Pacifico|L
+OFFERTA|Promozione|L
+OMBRELLO|Parapioggia|L
+OPINIONE|Parere|L
+ORCHESTRA|Gruppo di musicisti|L
+ORECCHIO|Senso dell'udito|L
+ORIZZONTE|Linea tra cielo e mare|L
+ORMEGGIO|Della barca|S
+OSPEDALE|Pronto soccorso|L
+OTTOBRE|Mese della vendemmia|L
+PACCHETTO|Piccolo pacco|L
+PADELLA|Antiaderente|L
+PAGLIACCIO|Clown|L
+PALAZZO|Reale|L
+PALLONE|Da calcio|L
+PANETTIERE|Vende il pane|L
+PANINO|Imbottito|L
+PAPPAGALLO|Ripete le parole|L
+PARCHEGGIO|Posto auto|L
+PARRUCCA|Capelli finti|L
+PASSAPORTO|Documento per viaggiare|L
+PASTICCIO|Guaio|L
+PATENTE|Permesso di guida|L
+PATTINO|A rotelle|L
+PAZIENTE|Del medico|L
+PECORA|Nera|L
+PENSIERO|Idea|L
+PEPERONE|Rosso o giallo|L
+PESCATORE|Getta la rete|L
+PIANTA|Vegetale|L
+PIANURA|Padana|L
+PIGIAMA|Notturno|L
+PINGUINO|Uccello che non vola, in frac|L
+PISCINA|Per nuotare|L
+PITTURA|Arte del pittore|L
+POLLAIO|Casa delle galline|L
+POLPETTA|Di carne|L
+POMERIGGIO|Dopo pranzo|L
+POMPIERE|Spegne gli incendi|L
+PORTIERE|Para i rigori|L
+POSTINO|Porta le lettere|L
+PRANZO|Di Natale|L
+PREGHIERA|Orazione|L
+PRESIDENTE|Della Repubblica|L
+PRIGIONE|Carcere|L
+PROFESSORE|Insegnante|L
+PROGETTO|Piano|L
+PROMESSA|Impegno|L
+PROVERBIO|Saggezza popolare|L
+PULIZIA|Igiene|L
+QUADERNO|A righe|L
+QUARTIERE|Zona della città|L
+RACCONTO|Novella|L
+RAGAZZO|Fidanzato|L
+RAGIONE|Motivo|L
+RAMARRO|Lucertola verde|S
+RICORDO|Memoria|L
+RIFUGIO|In montagna|L
+RISCHIO|Pericolo|L
+RISOTTO|Alla milanese|L
+RISTORANTE|Si cena fuori|L
+RITRATTO|Dipinto del viso|L
+RIUNIONE|Incontro di lavoro|L
+ROSMARINO|Erba dell'arrosto|L
+ROSSETTO|Per le labbra|L
+SACCHETTO|Della spesa|L
+SALOTTO|Soggiorno|L
+SALSICCIA|Insaccato|L
+SANDALO|Estivo|L
+SARDINA|Pesce azzurro|L
+SCAFFALE|Mensola|L
+SCALINO|Gradino|L
+SCATOLA|Di cartone|L
+SCIATORE|Scende sulle piste|L
+SCIENZA|Conoscenza|L
+SCIROPPO|Per la tosse|L
+SCOGLIO|Roccia in mare|L
+SCOIATTOLO|Ama le ghiande|L
+SCRITTORE|Autore|L
+SCULTURA|Statua|L
+SEGRETARIO|Assistente|L
+SEMAFORO|Verde, si passa|L
+SENTIERO|Di montagna|L
+SERPENTE|Biscia|L
+SETTEMBRE|Si torna a scuola|L
+SIGNORA|Donna adulta|L
+SINDACO|Primo cittadino|L
+SOLDATO|Militare|L
+SORRISO|Espressione felice|L
+SPAZZOLA|Per capelli|L
+SPECCHIO|Delle mie brame|L
+SPETTACOLO|Show|L
+SPIAGGIA|Di sabbia|L
+SPINACI|Li mangia Braccio di Ferro|L
+SPORTELLO|Della banca|L
+SPREMUTA|D'arancia|L
+SQUALO|Bianco|L
+STAGIONE|Estate|L
+STAZIONE|Termini, a Roma|L
+STIVALE|L'Italia|L
+STOMACO|Organo della digestione|L
+STRUMENTO|Musicale|L
+STUDENTE|Universitario|L
+SUCCESSO|Trionfo|L
+SUOCERO|Padre del coniuge|L
+SVEGLIA|Al mattino|L
+TACCHINO|Del Ringraziamento|L
+TAPPETO|Volante|L
+TARTARUGA|Ninja|L
+TASTIERA|Del computer|L
+TEATRO|Alla Scala|L
+TELEFONO|Cellulare|L
+TEMPESTA|Burrasca|L
+TERRAZZA|Grande balcone|L
+TESORO|Caro mio|L
+TESSUTO|Stoffa|L
+TIMBRO|Si mette sui documenti|L
+TORRONE|Dolce natalizio|L
+TOVAGLIOLO|Si mette sulle ginocchia|L
+TRAGHETTO|Per le isole|L
+TRAMONTO|Sera|L
+TRATTORE|Mezzo agricolo|L
+TRATTORIA|Ristorante alla buona|L
+TROFEO|Coppa|L
+UBRIACO|Ha bevuto troppo|L
+UNIVERSITA|Ateneo|L
+UOVO|Di Pasqua|L
+UTENSILE|Attrezzo|L
+VACANZA|Ferie|L
+VALIGIA|Bagaglio|L
+VENDITORE|Commerciante|L
+VERDURA|Ortaggi|L
+VESTITO|Da sera|L
+VETRINA|Del negozio|L
+VIAGGIO|Di nozze|L
+VICOLO|Stradina|L
+VIGNETO|Filari d'uva|L
+VILLAGGIO|Piccolo paese|L
+VIOLINO|Strumento ad arco|L
+VITELLO|Tonnato|L
+VOCABOLARIO|Dizionario|L
+VOLANTE|Si gira guidando|L
+ZAINETTO|Piccolo zaino|L
+ZANZARIERA|Rete contro le zanzare|L
+ZUCCHERO|Filato al luna park|L
+ZUCCHINA|Ortaggio estivo|L

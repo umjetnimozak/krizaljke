@@ -1,0 +1,222 @@
+# Forme flesse comuni nei cruciverba italiani (plurali, coniugazioni)
+SIAMO|Noi ... (essere)|L
+SIETE|Voi ... (essere)|L
+SONO|Io ... (essere)|L
+ERANO|Loro ... (essere, imperfetto)|S
+ERAVAMO|Noi ... (essere, imperfetto)|S
+AVEVA|Lui ... (avere, imperfetto)|S
+AVEVO|Io ... (avere, imperfetto)|S
+ABBIAMO|Noi ... (avere)|L
+AVETE|Voi ... (avere)|L
+HANNO|Loro ... (avere)|L
+FANNO|Loro ... (fare)|L
+DANNO|Loro ... (dare), oppure guaio|L
+VANNO|Loro ... (andare)|L
+STANNO|Loro ... (stare)|L
+DICONO|Si ... tante cose|L
+VENGO|Io ... (venire)|L
+VIENI|... qui!|L
+VADO|Io ... (andare)|L
+FACCIO|Io ... (fare)|L
+POSSO|Io ... (potere)|L
+VOGLIO|Io ... (volere)|L
+DEVO|Io ... (dovere)|L
+SAPPIAMO|Noi ... (sapere)|S
+AMAVA|Lui ... (amare, imperfetto)|S
+AMATA|La donna del cuore|L
+AMATO|Il caro ...|L
+AMICI|Più di un amico|L
+AMICA|Compagna fidata|L
+AMICHE|Più di un'amica|L
+CANI|Più di un cane|L
+GATTI|Più di un gatto|L
+TOPI|Più di un topo|L
+LUPI|Branco di lupi|L
+ORSI|Più di un orso|L
+API|Più di un'ape|L
+OCHE|Più di un'oca|L
+RANE|Più di una rana|L
+LEONI|Più di un leone|L
+TIGRI|Più di una tigre|L
+CASE|Più di una casa|L
+MARI|Più di un mare|L
+MONTI|Più di un monte|L
+LAGHI|Più di un lago|L
+FIUMI|Più di un fiume|L
+ISOLE|Arcipelago|L
+CITTA|Più di una città|L
+STRADE|Più di una strada|L
+ANNI|Si compiono al compleanno|L
+MESI|Dodici in un anno|L
+ORE|Ventiquattro al giorno|L
+GIORNI|Sette in una settimana|L
+NOTTI|Più di una notte|L
+SERE|Più di una sera|L
+ROSE|Più di una rosa|L
+FIORI|Mazzo di ...|L
+ALBERI|Bosco|L
+FOGLIE|Cadono in autunno|L
+RAMI|Più di un ramo|L
+PERE|Più di una pera|L
+MELE|Più di una mela|L
+UOVA|Una dozzina di uova|L
+NOCI|Più di una noce|L
+OLIVE|Più di un'oliva|L
+FICHI|Più di un fico|L
+LIMONI|Più di un limone|L
+DOLCI|Pasticcini|L
+TORTE|Più di una torta|L
+TAZZE|Più di una tazza|L
+PIATTI|Si lavano dopo cena|L
+BICCHIERI|Si alzano per il brindisi|L
+MANI|Ne abbiamo due|L
+PIEDI|Ne abbiamo due|L
+OCCHI|Ne abbiamo due|L
+DENTI|Si lavano tre volte al giorno|L
+DITA|Ne abbiamo dieci|L
+OSSA|Le ossa al plurale femminile|S
+LABBRA|Si baciano|L
+BRACCIA|Ne abbiamo due|L
+GINOCCHIA|Si piegano|L
+NASI|Più di un naso|L
+VOCI|Più di una voce|L
+NOTE|Do re mi fa sol la si|L
+PAROLE|Più di una parola|L
+LIBRI|Biblioteca|L
+CARTE|Mazzo|L
+PENNE|Pasta corta, o strumenti per scrivere|L
+LETTERE|Alfabeto|L
+NUMERI|Uno, due, tre...|L
+REGOLE|Più di una regola|L
+LEGGI|Codice|L
+TASSE|Le paghiamo allo Stato|L
+SOLDI|Denaro|L
+PREZZI|Salgono con l'inflazione|L
+SALDI|Sconti stagionali|L
+REGALI|Si aprono a Natale|L
+FESTE|Natale e Pasqua|L
+SPOSI|Si dicono di sì|L
+NONNI|Genitori dei genitori|L
+ZII|Fratelli dei genitori|L
+FIGLI|Più di un figlio|L
+ALUNNI|Classe|L
+EROI|Più di un eroe|L
+DEI|Abitano l'Olimpo|L
+RE|Porta la corona|L
+REGINA|Moglie del re|L
+PRINCIPE|Figlio del re|L
+CASTELLO|Ci abita il re|L
+DRAGO|Sputa fuoco|L
+FATA|Ha la bacchetta magica|L
+STREGA|Vola sulla scopa|L
+GNOMO|Piccolo abitante del bosco|L
+GIGANTE|Enorme|L
+FIABA|C'era una volta...|L
+MITO|Racconto leggendario|L
+STORIA|Racconto di fatti|L
+ROMANZO|Libro di narrativa|L
+POESIA|Componimento in versi|L
+VERSO|Riga della poesia|L
+RIMA|Cuore fa ... con amore|L
+AUTORE|Scrive il libro|L
+LETTORE|Legge il libro|L
+EDITORE|Pubblica il libro|S
+GIORNALE|Si legge al mattino|L
+NOTIZIA|Si legge sul giornale|L
+TITOLO|Sta sopra l'articolo|L
+FOTO|Si scatta col cellulare|L
+SELFIE|Autoscatto|L
+CELLULARE|Telefono mobile|L
+TELEFONO|Squilla|L
+SCHERMO|Del computer o della TV|L
+TASTO|Si preme|L
+MOUSE|Si clicca|L
+EMAIL|Posta elettronica|L
+SITO|Pagina web|L
+LINK|Collegamento ipertestuale|L
+APP|Si scarica sullo smartphone|L
+CHAT|Conversazione online|L
+SOCIAL|Instagram e simili|L
+POST|Si pubblica sui social|L
+LIKE|Il pollice in su|L
+WIFI|Connessione senza fili|L
+PASSWORD|Non dirla a nessuno|L
+VIRUS|Infetta il computer o noi|L
+TOSSE|Coff coff|L
+RAFFREDDORE|Naso chiuso e starnuti|L
+STARNUTO|Etciù|L
+SBADIGLIO|Segno di noia o sonno|L
+SINGHIOZZO|Hic!|L
+SOLLETICO|Fa ridere|L
+PIGIAMA|Si indossa per dormire|L
+CUSCINO|Ci si appoggia la testa|L
+COPERTA|Tiene caldo a letto|L
+LENZUOLO|Si stende sul materasso|L
+DIVANO|Ci si guarda la TV|L
+POLTRONA|Sedia imbottita|L
+TAPPETO|Ci si nasconde la polvere sotto|L
+TENDE|Coprono le finestre|L
+FINESTRA|Si apre per cambiare aria|L
+BALCONE|Ci si stendono i panni|L
+CUCINA|Ci si prepara da mangiare|L
+FORNO|Ci si cuoce la pizza|L
+FRIGO|Tiene fresco il cibo|L
+PENTOLA|Ci bolle l'acqua|L
+PADELLA|Ci si frigge|L
+FORCHETTA|Ha i rebbi|L
+COLTELLO|Taglia|L
+CUCCHIAIO|Per il brodo|L
+TOVAGLIA|Si stende sul tavolo|L
+SAPONE|Fa la schiuma|L
+SPUGNA|Assorbe l'acqua|L
+ASCIUGAMANO|Ci si asciuga dopo la doccia|L
+DOCCIA|Ci si canta sotto|L
+VASCA|Ci si fa il bagno|L
+SPAZZOLINO|Pulisce i denti|L
+PETTINE|Pettina i capelli|L
+CAPELLI|Li taglia il barbiere|L
+BARBA|Cresce sul mento|L
+BAFFI|Crescono sotto il naso|L
+OCCHIALI|Aiutano a vedere|L
+OROLOGIO|Segna l'ora|L
+ANELLO|Si mette al dito|L
+COLLANA|Si mette al collo|L
+BORSA|La porta la signora|L
+CAPPELLO|Si mette in testa|L
+SCIARPA|Si avvolge al collo d'inverno|L
+GUANTI|Si mettono alle mani|L
+CALZE|Si mettono ai piedi|L
+SCARPE|Si allacciano|L
+STIVALI|L'Italia ne ha la forma|L
+GONNA|Indumento femminile|L
+CAMICIA|Si abbottona|L
+GIACCA|Si mette sopra la camicia|L
+CRAVATTA|Si annoda al collo|L
+MAGLIONE|Di lana, per l'inverno|L
+JEANS|Pantaloni di tela blu|L
+TUTA|Si indossa in palestra|L
+COSTUME|Si mette per nuotare|L
+OMBRELLO|Ripara dalla pioggia|L
+ZAINI|Più di uno zaino|L
+CHIAVI|Si perdono sempre|L
+PORTAFOGLIO|Contiene i soldi|L
+MONETA|Testa o croce|L
+REGALO|Pacchetto con il fiocco|L
+FIOCCO|Si fa con il nastro|L
+NASTRO|Si annoda in fiocco|L
+CANDELA|Si spegne soffiando|L
+PALLONCINO|Si gonfia alle feste|L
+COMPLEANNO|Si festeggia una volta l'anno|L
+NATALE|Il venticinque dicembre|L
+PASQUA|Uova di cioccolato|L
+CARNEVALE|Ogni scherzo vale|L
+CAPODANNO|Si brinda a mezzanotte|L
+EPIFANIA|Tutte le feste si porta via|L
+BEFANA|Porta il carbone ai bambini cattivi|L
+PRESEPE|Natività con le statuine|L
+ALBERO|Si addobba a Natale|L
+PANETTONE|Dolce natalizio milanese|L
+PANDORO|Dolce natalizio veronese|L
+COLOMBA|Dolce pasquale|L
+SPUMANTE|Si stappa a mezzanotte|L
+BRINDISI|Cin cin!|L

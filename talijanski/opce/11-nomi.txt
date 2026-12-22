@@ -1,0 +1,159 @@
+# Nomi propri comuni, città, personaggi, sigle note (usati nei cruciverba)
+ANNA|Nome femminile palindromo|L
+OTTO|Numero palindromo|L
+ELENA|Di Troia|L
+LAURA|La musa di Petrarca|L
+BEATRICE|La musa di Dante|S
+GIULIA|Nome femminile romano|L
+MARIA|Nome della Madonna|L
+MARCO|Evangelista e santo di Venezia|L
+LUCA|Evangelista medico|L
+PAOLO|Apostolo delle genti|L
+PIETRO|Primo papa|L
+GIOVANNI|Evangelista e Battista|L
+GIUSEPPE|Marito di Maria|L
+FRANCESCO|Santo d'Assisi|L
+ANTONIO|Santo di Padova|L
+ROMEO|Amava Giulietta|L
+GIULIETTA|Amava Romeo|L
+OTELLO|Moro di Venezia, geloso|S
+AMLETO|Principe di Danimarca|S
+ULISSE|Eroe dell'Odissea|L
+ACHILLE|Aveva il tallone debole|L
+ETTORE|Eroe troiano|S
+ENEA|Fondò la stirpe romana|S
+ELIO|Nome maschile, o il sole in greco|S
+EZIO|Nome maschile, come Greggio|S
+EMMA|Nome femminile breve|S
+ELSA|Regina di Frozen|L
+ENZO|Ferrari di nome|S
+IRENE|Nome della pace|S
+OLGA|Nome femminile russo|S
+OMERO|Poeta cieco dell'Iliade|S
+ORAZIO|Poeta latino del carpe diem|S
+OVIDIO|Poeta delle Metamorfosi|S
+NERONE|Imperatore dell'incendio di Roma|S
+OTTAVIANO|Diventò Augusto|T
+AUGUSTO|Primo imperatore romano|S
+CICERONE|Grande oratore latino|S
+VIRGILIO|Guida di Dante|S
+CATULLO|Poeta latino di Lesbia|T
+SAFFO|Poetessa di Lesbo|T
+ZEUS|Padre degli dei greci|L
+GIOVE|Padre degli dei romani, o pianeta|L
+MARTE|Pianeta rosso|L
+VENERE|Dea dell'amore|L
+SATURNO|Pianeta con gli anelli|L
+URANO|Pianeta|S
+NETTUNO|Dio del mare|L
+PLUTONE|Dio degli inferi|S
+APOLLO|Dio del sole|S
+ATENA|Dea della sapienza|S
+ERA|Moglie di Zeus|S
+ERMES|Messaggero degli dei|S
+ARES|Dio greco della guerra|S
+ADE|Regno dei morti|S
+EROS|Dio dell'amore|S
+NIKE|Dea della vittoria, o marca|S
+IRIS|Messaggera degli dei|T
+ATLANTE|Regge il mondo|S
+ICARO|Volò troppo vicino al sole|S
+EDIPO|Risolse l'enigma della Sfinge|S
+MEDUSA|Pietrifica con lo sguardo|S
+NARCISO|Si innamorò di sé stesso|L
+ORFEO|Scese agli inferi per Euridice|S
+PANDORA|Aprì il vaso dei mali|S
+TESEO|Uccise il Minotauro|S
+ERCOLE|Dodici fatiche|L
+ROMA|Città eterna|L
+MILANO|Città della Madonnina|L
+TORINO|Città della Mole|L
+NAPOLI|Città del Vesuvio|L
+FIRENZE|Città del David|L
+VENEZIA|Città dei canali|L
+GENOVA|La Superba|L
+BOLOGNA|La Dotta e la Grassa|L
+PALERMO|Capoluogo siciliano|L
+BARI|Capoluogo pugliese|L
+PISA|Città della torre pendente|L
+SIENA|Città del Palio|L
+VERONA|Città dell'Arena|L
+PADOVA|Città del Santo|L
+PARMA|Città del prosciutto|L
+LECCE|Barocco pugliese|S
+COMO|Lago lombardo|L
+ASTI|Spumante piemontese|S
+ENNA|Capoluogo siciliano interno|S
+RIMINI|Riviera romagnola|L
+AOSTA|Capoluogo valdostano|S
+TRENTO|Capoluogo del Trentino|S
+UDINE|Capoluogo friulano|S
+ANCONA|Capoluogo marchigiano|S
+PERUGIA|Capoluogo umbro|S
+POTENZA|Capoluogo lucano|S
+CAGLIARI|Capoluogo sardo|S
+CATANIA|Città dell'Etna|S
+MESSINA|Sullo stretto|S
+TRIESTE|Città della bora|S
+LIVORNO|Porto toscano|S
+LUCCA|Città delle mura|S
+PRATO|Città toscana dei tessuti|S
+MODENA|Città dell'aceto balsamico|S
+FERRARA|Città degli Estensi|S
+RAVENNA|Città dei mosaici|S
+PARIGI|Città della Tour Eiffel|L
+LONDRA|Città del Big Ben|L
+MADRID|Capitale spagnola|L
+BERLINO|Capitale tedesca|L
+VIENNA|Capitale austriaca|L
+ATENE|Capitale greca|L
+OSLO|Capitale norvegese|S
+LIMA|Capitale peruviana|S
+ROMA|Caput mundi|L
+NILO|Fiume egiziano|L
+RENO|Fiume tedesco|S
+TEVERE|Fiume di Roma|L
+ADIGE|Fiume di Verona|S
+TAMIGI|Fiume di Londra|L
+SENNA|Fiume di Parigi|L
+DANUBIO|Fiume blu del valzer|L
+VOLGA|Fiume russo|S
+INDO|Fiume asiatico|S
+GANGE|Fiume sacro indiano|S
+URALI|Monti tra Europa e Asia|S
+ANDE|Montagne del Perù|L
+ALPI|Monti d'Italia|L
+EGEO|Mare greco|S
+IONIO|Mare del sud Italia|S
+TIRRENO|Mare della costa occidentale|L
+ADRIATICO|Mare della costa orientale|L
+LIGURE|Mare di Genova|S
+ITALIA|Il Bel Paese|L
+FRANCIA|Cugini d'oltralpe|L
+SPAGNA|Terra di flamenco|L
+GRECIA|Culla della democrazia|L
+EGITTO|Terra delle piramidi|L
+CINA|Paese della Grande Muraglia|L
+INDIA|Paese del Taj Mahal|L
+PERU|Paese di Machu Picchu (senza accento)|S
+CUBA|Isola caraibica dei sigari|L
+MALTA|Isola del Mediterraneo|L
+IRAN|Antica Persia|S
+IRAQ|Paese di Baghdad|S
+OMAN|Sultanato arabo|S
+CILE|Paese lungo e stretto|S
+TOGO|Stato africano|T
+LAOS|Stato asiatico|T
+MALI|Stato africano di Timbuctu|T
+NASA|Agenzia spaziale americana|L
+NATO|Alleanza atlantica|S
+UEFA|Organizza la Champions|S
+FIFA|Federazione mondiale del calcio|S
+FIAT|Fabbrica italiana di automobili|L
+ANAS|Gestisce le strade statali|T
+ISTAT|Istituto di statistica|S
+INPS|Paga le pensioni|S
+CONI|Comitato olimpico italiano|S
+ENEL|Ente dell'energia elettrica|S
+OMS|Organizzazione mondiale della sanità|S
+UNESCO|Patrimonio dell'umanità|S

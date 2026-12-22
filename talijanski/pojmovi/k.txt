@@ -1,0 +1,316 @@
+# Geografia d'Italia
+[opca]
+ROMA|La capitale
+MILANO|Capoluogo lombardo, città della moda
+NAPOLI|Città del Vesuvio e della pizza
+TORINO|Città della Mole Antonelliana
+FIRENZE|Culla del Rinascimento
+VENEZIA|Città dei canali e delle gondole
+GENOVA|Capoluogo ligure, la Superba
+BOLOGNA|La Dotta, la Grassa, la Rossa
+PALERMO|Capoluogo siciliano
+BARI|Capoluogo pugliese
+CAGLIARI|Capoluogo sardo
+VERONA|Città di Romeo e Giulietta
+PISA|Città della torre pendente
+SIENA|Città del Palio
+TRIESTE|Città della bora
+PERUGIA|Capoluogo umbro
+ANCONA|Capoluogo delle Marche
+AOSTA|Capoluogo della Valle d'Aosta
+TRENTO|Capoluogo trentino
+BOLZANO|Capoluogo altoatesino
+POTENZA|Capoluogo della Basilicata
+CATANZARO|Capoluogo calabrese
+CAMPOBASSO|Capoluogo molisano
+AQUILA|L'..., capoluogo abruzzese
+PADOVA|Città del Santo
+PARMA|Città del prosciutto
+MODENA|Città dell'aceto balsamico
+RIMINI|Spiagge della Romagna
+COMO|Lago e città lombarda
+ASSISI|Città di San Francesco
+AMALFI|Costiera famosa campana
+CAPRI|Isola dei Faraglioni
+ISCHIA|Isola verde del golfo di Napoli
+ELBA|Isola dell'esilio di Napoleone
+SICILIA|L'isola più grande
+SARDEGNA|Isola dei nuraghi
+TOSCANA|Regione del Chianti
+LIGURIA|Regione delle Cinque Terre
+PIEMONTE|Regione di Torino
+LOMBARDIA|Regione di Milano
+VENETO|Regione di Venezia
+LAZIO|Regione di Roma
+CAMPANIA|Regione di Napoli
+PUGLIA|Il tacco dello Stivale
+CALABRIA|La punta dello Stivale
+UMBRIA|Il cuore verde d'Italia
+MARCHE|Regione di Ancona
+ABRUZZO|Regione dell'Aquila
+MOLISE|Regione più piccola del sud
+BASILICATA|Regione di Matera
+FRIULI|... Venezia Giulia
+SARDO|Abitante della Sardegna
+SICULO|Siciliano
+TEVERE|Il fiume di Roma
+ARNO|Il fiume di Firenze
+PO|Il fiume più lungo
+ADIGE|Fiume di Verona
+PIAVE|Mormorava, secondo la canzone
+GARDA|Il lago più grande
+MAGGIORE|Lago tra Piemonte e Lombardia
+TRASIMENO|Lago umbro
+ETNA|Vulcano siciliano
+VESUVIO|Vulcano di Napoli
+STROMBOLI|Isola vulcano delle Eolie
+ALPI|Catena montuosa del nord
+APPENNINI|Spina dorsale d'Italia
+DOLOMITI|Monti pallidi
+CERVINO|Monte a piramide
+MONTEBIANCO|La vetta più alta (in una parola)
+MAREMMA|Terra toscana dei butteri
+CHIANTI|Colline del vino toscano
+LANGHE|Colline piemontesi del tartufo
+SALENTO|Penisola pugliese di Lecce
+GARGANO|Sperone d'Italia
+STIVALE|Forma della penisola
+ADRIATICO|Mare di Rimini
+TIRRENO|Mare di Napoli
+IONIO|Mare di Taranto
+LIGURE|Mare di Genova
+MEDITERRANEO|Mare che circonda l'Italia
+SANREMO|Città dei fiori e del Festival
+PORTOFINO|Borgo ligure della Piazzetta
+MATERA|Città dei Sassi
+POMPEI|Sepolta dall'eruzione del 79
+TAORMINA|Teatro greco sul mare siciliano
+LAMPEDUSA|L'isola più a sud
+CORTINA|... d'Ampezzo, sede olimpica nel 2026
+CINQUETERRE|Cinque borghi liguri (in una parola)
+VATICANO|Stato del Papa
+SANMARINO|Repubblica sul Titano (in una parola)
+[teska]
+PESCARA|Città abruzzese di D'Annunzio
+LECCE|Firenze del Barocco
+TARANTO|Città dei due mari
+REGGIO|... Calabria, o ... Emilia
+MESSINA|Città dello Stretto
+CATANIA|Città ai piedi dell'Etna
+SIRACUSA|Città di Archimede
+AGRIGENTO|Valle dei Templi
+TRAPANI|Città delle saline
+SASSARI|Seconda città sarda
+OLBIA|Porto della Costa Smeralda
+NUORO|Capoluogo barbaricino
+ORISTANO|Città sarda della Sartiglia
+SALERNO|Città campana del lungomare
+CASERTA|Città della Reggia
+AVELLINO|Capoluogo irpino
+BENEVENTO|Città delle streghe
+FOGGIA|Capoluogo del Tavoliere
+BRINDISI|Porto pugliese, fine dell'Appia
+COSENZA|Città calabrese del Busento
+LATINA|Città fondata nel 1932
+VITERBO|Città dei Papi
+RIETI|Centro d'Italia
+TERNI|Città di San Valentino
+SPOLETO|Festival dei Due Mondi
+URBINO|Città di Raffaello
+PESARO|Città di Rossini
+MACERATA|Sferisterio marchigiano
+ASCOLI|... Piceno, olive fritte
+AREZZO|Giostra del Saracino
+LUCCA|Città delle mura e del Comics
+LIVORNO|Porto toscano del cacciucco
+GROSSETO|Capoluogo della Maremma
+CARRARA|Cave di marmo
+VIAREGGIO|Carnevale dei carri
+SPEZIA|La ..., golfo dei Poeti
+SAVONA|Città ligure della Torretta
+IMPERIA|Città ligure dell'olio
+CUNEO|Città piemontese dei portici
+ASTI|Città del Palio piemontese
+ALBA|Città del tartufo bianco
+NOVARA|Cupola di San Gaudenzio
+VERCELLI|Città delle risaie
+BIELLA|Città della lana
+BERGAMO|Città alta e città bassa
+BRESCIA|Leonessa d'Italia
+MANTOVA|Città dei Gonzaga
+CREMONA|Città dei violini
+PAVIA|Certosa e università
+LODI|Città lombarda sull'Adda
+SONDRIO|Capoluogo della Valtellina
+VARESE|Città dei laghi lombarda
+LECCO|Quel ramo del lago di Como
+VICENZA|Città del Palladio
+TREVISO|Città del radicchio
+ROVIGO|Capoluogo del Polesine
+BELLUNO|Capoluogo dolomitico
+UDINE|Capoluogo friulano
+GORIZIA|Città di confine con la Slovenia
+PORDENONE|Capoluogo friulano occidentale
+FERRARA|Città degli Estensi
+RAVENNA|Città dei mosaici
+FORLI|Città romagnola (senza accento)
+PIACENZA|Città emiliana sul Po
+CESENA|Città romagnola della Malatestiana
+CHIETI|Città abruzzese
+TERAMO|Città abruzzese del nord
+ISERNIA|Capoluogo molisano più piccolo
+CROTONE|Città di Pitagora
+VIBO|... Valentia
+ENNA|Ombelico di Sicilia
+RAGUSA|Barocco siciliano di Ibla
+CALTANISSETTA|Capoluogo siciliano interno
+EOLIE|Isole di Lipari
+EGADI|Isole di Favignana
+PONZA|Isola pontina
+GIGLIO|Isola toscana
+PROCIDA|Isola del golfo, capitale della cultura 2022
+TREMITI|Isole pugliesi
+MADDALENA|Arcipelago sardo
+ASINARA|Isola sarda dell'asino bianco
+PANTELLERIA|Isola del passito
+USTICA|Isola a nord di Palermo
+BRENTA|Fiume veneto, o Dolomiti di ...
+OGLIO|Fiume lombardo
+TICINO|Fiume e cantone
+TANARO|Fiume piemontese
+OFANTO|Fiume pugliese di Canne
+VOLTURNO|Fiume campano
+ISONZO|Fiume della Grande Guerra
+TAGLIAMENTO|Fiume friulano
+SANGRO|Fiume abruzzese
+ISEO|Lago lombardo
+ORTA|Lago piemontese
+BOLSENA|Lago vulcanico laziale
+BRACCIANO|Lago vicino a Roma
+VARANO|Lago del Gargano
+GRANSASSO|Massiccio abruzzese (in una parola)
+MAIELLA|Montagna madre d'Abruzzo
+SILA|Altopiano calabrese
+ASPROMONTE|Massiccio calabrese
+MADONIE|Monti siciliani
+GENNARGENTU|Massiccio sardo
+MONVISO|Sorgente del Po
+MARMOLADA|Regina delle Dolomiti
+ORTLES|Massiccio altoatesino
+GRANPARADISO|Parco nazionale (in una parola)
+TAVOLIERE|Pianura pugliese
+POLESINE|Terra tra Adige e Po
+LUNIGIANA|Terra toscana delle statue stele
+CILENTO|Costa campana di Paestum
+IRPINIA|Terra di Avellino
+BARBAGIA|Cuore della Sardegna
+GALLURA|Nord-est sardo
+CARNIA|Montagne friulane
+VALTELLINA|Valle dei pizzoccheri
+VALDAOSTA|Regione più piccola (in una parola)
+MUGELLO|Circuito toscano
+CAPRERA|Isola di Garibaldi
+TITANO|Monte di San Marino
+[strucna]
+BARLETTA|Città della Disfida
+MOLFETTA|Porto pugliese
+ANDRIA|Città di Castel del Monte
+ALTAMURA|Città del pane DOP
+ALBEROBELLO|Città dei trulli
+OSTUNI|Città bianca
+GALLIPOLI|Perla dello Ionio
+OTRANTO|Punta orientale d'Italia
+SANTAMARIA|Di Leuca, capo (in una parola)
+TROPEA|Cipolla rossa calabrese
+SCILLA|Mostro dello Stretto, e borgo
+CEFALU|Borgo normanno siciliano (senza accento)
+NOTO|Capitale del barocco siciliano
+MARSALA|Sbarco dei Mille
+MAZARA|... del Vallo, porto peschereccio
+ERICE|Borgo sul monte vicino Trapani
+MODICA|Città del cioccolato
+SCIACCA|Terme e Carnevale
+ALGHERO|Città catalana di Sardegna
+BOSA|Borgo sardo sul Temo
+CAORLE|Spiaggia veneta
+CHIOGGIA|Piccola Venezia
+BURANO|Isola dei merletti
+MURANO|Isola del vetro
+TORCELLO|Isola della laguna veneziana
+LIDO|Isola della Mostra del cinema
+ASOLO|Città dai cento orizzonti
+BASSANO|Ponte degli Alpini
+MAROSTICA|Partita a scacchi viventi
+VALDOBBIADENE|Terra del Prosecco
+CONEGLIANO|Colline del Prosecco
+BARDOLINO|Borgo del Garda
+SIRMIONE|Penisola del Garda
+SALO|Repubblica sul Garda (senza accento)
+LIMONE|... sul Garda
+BELLAGIO|Perla del lago di Como
+VARENNA|Borgo del lago di Como
+STRESA|Borgo del lago Maggiore
+CERVIA|Città del sale
+CESENATICO|Porto canale di Leonardo
+COMACCHIO|Città delle anguille
+PORRETTA|Terme appenniniche
+BOBBIO|Abbazia di San Colombano
+SABBIONETA|Piccola Atene dei Gonzaga
+VIGEVANO|Piazza Ducale
+CHERASCO|Città delle lumache
+SALUZZO|Antico marchesato piemontese
+IVREA|Carnevale delle arance
+CERVINIA|Stazione sciistica valdostana
+COURMAYEUR|Sotto il Monte Bianco
+BORMIO|Terme di Valtellina
+LIVIGNO|Zona franca alpina
+MERANO|Città termale altoatesina
+BRESSANONE|Città vescovile altoatesina
+BRUNICO|Città della Val Pusteria
+ROVERETO|Campana dei Caduti
+RIVA|... del Garda
+CIVIDALE|Tempietto longobardo
+AQUILEIA|Basilica paleocristiana friulana
+GRADO|Isola del sole friulana
+DUINO|Elegie di Rilke
+MUGGIA|Borgo istroveneto
+CAMOGLI|Borgo dei pescatori ligure
+RAPALLO|Golfo del Tigullio
+LERICI|Golfo dei Poeti
+VERNAZZA|Una delle Cinque Terre
+MANAROLA|Una delle Cinque Terre
+RIOMAGGIORE|Una delle Cinque Terre
+CORNIGLIA|Una delle Cinque Terre
+MONTEROSSO|Una delle Cinque Terre
+VOLTERRA|Città dell'alabastro
+MONTEPULCIANO|Vino nobile toscano
+MONTALCINO|Patria del Brunello
+PIENZA|Città ideale di Pio II
+CORTONA|Sotto il sole della Toscana
+SANGIMIGNANO|Città delle torri (in una parola)
+ORVIETO|Duomo e pozzo di San Patrizio
+TODI|Borgo umbro di Jacopone
+GUBBIO|Corsa dei Ceri
+NORCIA|Patria di San Benedetto
+LORETO|Santa Casa
+RECANATI|Città di Leopardi
+TIVOLI|Villa d'Este
+FRASCATI|Vino dei Castelli
+ANAGNI|Città dei Papi e dello schiaffo
+SPERLONGA|Borgo bianco laziale
+GAETA|Golfo laziale
+POSITANO|Borgo verticale amalfitano
+RAVELLO|Villa Cimbrone
+SORRENTO|Torna a ...
+PAESTUM|Templi greci campani
+ERCOLANO|Città sepolta col fango
+CAPUA|Ozi di Annibale
+SCANNO|Borgo abruzzese
+SULMONA|Città dei confetti
+TERMOLI|Porto molisano
+MELFI|Castello federiciano lucano
+MARATEA|Cristo sul mare lucano
+METAPONTO|Tavole Palatine
+SIBARI|Antica città della Magna Grecia
+STILO|La Cattolica bizantina
+GERACE|Borgo calabrese normanno

@@ -1,0 +1,97 @@
+name: Nuovi cruciverba (IT)
+
+on:
+  schedule:
+    - cron: "17 1 * * *"   # noću dok svaka kombinacija nema 3 talijanske križaljke
+  workflow_dispatch:
+    inputs:
+      broj:
+        description: 'Najviše novih križaljki po težini i veličini (9 usporednih poslova)'
+        default: '5'
+      minuta:
+        description: 'Najviše minuta po poslu'
+        default: '25'
+      najmanje:
+        description: 'Stani kad svaka kombinacija ima barem ovoliko (0 = ne gledaj)'
+        default: '0'
+      ispocetka:
+        description: 'Obrisati sve postojeće križaljke i složiti ispočetka (da/ne)'
+        default: 'ne'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  slaganje:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        tezina: [opca, teska, strucna]
+        velicina: [mala, srednja, velika]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Obriši stare križaljke (samo kad se slaže ispočetka)
+        if: inputs.ispocetka == 'da'
+        run: rm -f stranica/it/data/${{ matrix.tezina }}-${{ matrix.velicina }}-*.json
+      - name: Složi križaljke
+        env:
+          TEZINA: ${{ matrix.tezina }}
+          VELICINA: ${{ matrix.velicina }}
+          MINUTA: ${{ inputs.minuta || '40' }}
+          NAJMANJE: ${{ inputs.najmanje || '3' }}
+        run: node talijanski/nocna.js ${{ inputs.broj || '5' }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: it-${{ matrix.tezina }}-${{ matrix.velicina }}
+          path: stranica/it/data/${{ matrix.tezina }}-${{ matrix.velicina }}-*.json
+          if-no-files-found: ignore
+
+  spremanje:
+    needs: slaganje
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: novo
+          pattern: it-*
+          merge-multiple: true
+      - name: Spremi u repozitorij
+        run: |
+          mkdir -p stranica/it/data
+          if [ "${{ inputs.ispocetka }}" = "da" ]; then git rm -q --ignore-unmatch 'stranica/it/data/*.json'; mkdir -p stranica/it/data; fi
+          if [ -d novo ]; then cp novo/*.json stranica/it/data/; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stranica/it/data
+          if git diff --cached --quiet; then echo "Nema novih križaljki."; exit 0; fi
+          git commit -m "Nuovi cruciverba $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: stranica
+
+  objava:
+    needs: spremanje
+    if: always() && needs.spremanje.result == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

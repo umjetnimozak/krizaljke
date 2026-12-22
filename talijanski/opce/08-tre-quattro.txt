@@ -1,0 +1,489 @@
+# Altre parole di 3 e 4 lettere, sigle e abbreviazioni comuni nei cruciverba
+ADA|Nome femminile breve, come la Lovelace|S
+IDA|Nome femminile breve|S
+IVO|Nome maschile breve|S
+UGO|Foscolo di nome|S
+NOE|Costruì l'arca (senza accento)|L
+ALI|Cassius Clay, poi Muhammad ...|S
+AMA|Lui ... (amare)|L
+ARE|Unità di superficie agraria|T
+BIO|Prodotto ... : senza pesticidi|L
+DOC|Vino a denominazione di origine controllata|S
+ECC|Eccetera, in breve|S
+ENI|Ente nazionale idrocarburi|S
+ACI|Automobile Club d'Italia|S
+ASL|Azienda sanitaria locale|S
+ATM|Trasporti pubblici di Milano|T
+AVV|Avvocato, abbreviato|S
+DOTT|Dottore, abbreviato|S
+SIG|Signore, abbreviato|S
+PAG|Pagina, abbreviato|S
+ART|Articolo, abbreviato|S
+FEZ|Cappello rosso a tronco di cono|T
+GAG|Battuta comica|S
+TIR|Grande camion|L
+HAI|Tu ... (avere)|L
+VAI|Tu ... (andare)|L
+FAI|Tu ... (fare)|L
+DAI|Tu ... (dare), o: forza!|L
+STAI|Tu ... (stare)|L
+SEI|Tu ... (essere)|L
+NEI|In i, in una parola|S
+SUI|Su i, in una parola|S
+COI|Con i, in una parola|S
+AGLI|A gli, in una parola|S
+DAGLI|Da gli, in una parola|S
+NEGLI|In gli, in una parola|S
+DEGLI|Di gli, in una parola|S
+ALLE|A le, in una parola|S
+DALLE|Da le, in una parola|S
+NELLE|In le, in una parola|S
+SULLE|Su le, in una parola|S
+DELLA|Di la, in una parola|S
+NELLA|In la, in una parola|S
+SULLA|Su la, in una parola|S
+ALLA|A la, in una parola|S
+DALLA|Da la, in una parola|S
+SUE|Di lei, al plurale|L
+TUE|Di te, al plurale|L
+MIE|Di me, al plurale|L
+TUOI|Di te, al plurale maschile|L
+SUOI|Di lui, al plurale|L
+MIEI|Di me, al plurale maschile|L
+ZIE|Più di una zia|L
+ZII|Più di uno zio|L
+UNA|Articolo indeterminativo femminile|L
+UNO|Numero uno|L
+GLI|Articolo plurale|L
+LE|Articolo femminile plurale|L
+ORE|Le ... piccole|L
+ODI|Componimenti lirici|S
+AVO|Antenato|S
+EVO|Età: Medio ...|S
+EOLO|Dio dei venti|S
+ERA|C'... una volta|L
+ERI|Tu ... (essere, imperfetto)|S
+ERO|Io ... (essere, imperfetto)|S
+FUI|Io ... (essere, passato remoto)|T
+FU|... Mattia Pascal|S
+EBBE|Lui ... (avere, passato remoto)|S
+EBBI|Io ... (avere, passato remoto)|T
+DIEDE|Lui ... (dare, passato remoto)|S
+FECE|Lui ... (fare, passato remoto)|S
+DISSE|Lui ... (dire, passato remoto)|S
+VIDE|Venni, ..., vinsi|S
+VINSI|Venni, vidi, ...|S
+VENNI|..., vidi, vinsi|S
+ABBA|Gruppo svedese di Mamma Mia|S
+ACRE|Pungente, dell'odore|S
+AGIO|Comodità: a proprio ...|S
+AGRI|Campi, in latino|T
+AIUOLA|Aiola, giardinetto|S
+ALBE|Più di un'alba|S
+ALBI|Elenchi professionali|S
+ALCE|Grande cervide del nord|S
+ALGA|Pianta marina|L
+ALGHE|Piante marine|L
+ALLO|A lo, in una parola|S
+ALPE|Monte|S
+ALPI|Catena montuosa del nord Italia|L
+AMEN|Così sia|L
+AMPIO|Largo|L
+ANCA|Articolazione del bacino|S
+ANDE|Catena montuosa sudamericana|L
+ANICE|Sapore della sambuca|S
+ANIMO|Coraggio|S
+ANNI|Si festeggiano|L
+APICI|Vertici|T
+ARCO|Del violino o dell'arciere|L
+ARGO|Il cane di Ulisse|S
+ARIA|Si respira|L
+ARIDO|Secco|S
+ARSO|Bruciato|S
+ASCIA|Scure|S
+ASPE|Serpente, in poesia|T
+ASTA|Salto con l'...|L
+ATEO|Non crede in Dio|S
+ATTI|Del processo|S
+AULA|Del tribunale|L
+AURA|Atmosfera particolare|S
+AZOTO|Gas dell'aria|S
+BABBO|... Natale|L
+BACO|Da seta|S
+BADA|Fa attenzione|S
+BAIA|Insenatura|L
+BALIA|Nutrice|S
+BANDA|Musicale del paese|L
+BARA|Cassa da morto|S
+BARI|Capoluogo pugliese|L
+BASE|Fondamento|L
+BAVA|Saliva|S
+BECCO|Del pellicano|L
+BENDA|Fascia|L
+BERE|Prendere un drink|L
+BIDET|Accanto al water|S
+BILE|Rabbia, o secrezione del fegato|S
+BOCCE|Gioco da spiaggia|L
+BOLLO|Tassa dell'auto|L
+BOMBA|Esplosivo|L
+BOTTE|Contiene il vino|L
+BRACE|Per la grigliata|L
+BRAVO|Bis!|L
+BREVE|Corto|L
+BUFALA|Mozzarella, o notizia falsa|L
+BURRO|Grasso del latte|L
+CACCA|Lo dicono i bambini|L
+CADUTA|Capitombolo|L
+CALDI|Bollenti|L
+CALMA|Tranquillità|L
+CALO|Diminuzione|L
+CAMICE|Del medico|L
+CANE|Abbaia|L
+CANNA|Da pesca|L
+CANTO|Melodia|L
+CAOS|Confusione|L
+CAPO|Testa, o capoufficio|L
+CARNE|Bistecca|L
+CASO|Destino, o fatto giudiziario|L
+CAVA|Di marmo|S
+CAVO|Filo elettrico|L
+CECI|Legumi|L
+CERA|Delle candele|L
+CERI|Grandi candele|S
+CESTA|Paniere|L
+CETRA|Strumento a corde antico|S
+CIAO|Saluto|L
+CIECO|Non vede|L
+CIGNO|Brutto anatroccolo cresciuto|L
+CIRCA|Più o meno|L
+CLIMA|Tempo meteorologico medio|L
+CODA|Fila|L
+COLLA|Attacca|L
+COLPA|Responsabilità|L
+COLPO|Botta|L
+CONO|Gelato|L
+CONTE|Dracula lo è|L
+COPIA|Duplicato|L
+COPPIA|Due persone|L
+CORNO|Del rinoceronte|L
+CORPO|Testa, tronco e arti|L
+CORTE|Del re|L
+COSTA|Litorale|L
+COTTA|Innamoramento|L
+COZZE|Molluschi|L
+CREMA|Solare|L
+CRISI|Momento difficile|L
+CROCE|Rossa, soccorso|L
+CUBO|Di Rubik|L
+CUOIO|Pelle conciata|L
+CUPOLA|Di San Pietro|L
+DADO|Da brodo|L
+DAMA|Signora|L
+DANNO|Guasto|L
+DARDO|Freccia|S
+DAZIO|Tassa doganale|S
+DEBITO|Si paga|L
+DELTA|Foce a ventaglio|S
+DIGA|Di Hoover|S
+DIVO|Star|L
+DOGANA|Al confine|L
+DOLO|Inganno|T
+DONO|Regalo|L
+DORSO|Schiena, o stile di nuoto|L
+DOTE|Talento|S
+DRAGO|Dei Komodo|L
+DUCE|Mussolini|S
+DUNE|Del deserto|S
+DUOMO|Di Milano|L
+DURO|Il contrario di morbido|L
+EBETE|Stupido|T
+EDEMA|Gonfiore|T
+EFFE|Lettera F|S
+ELMO|Del cavaliere|S
+EMME|Lettera M|S
+ENNE|Lettera N|S
+ERRE|Lettera R|S
+ESSE|Lettera S|S
+ELLE|Lettera L|S
+ACCA|Non vale un'...|S
+EPICO|Eroico|S
+ERBA|Del prato|L
+ESILE|Magro, sottile|S
+ESTRO|Creatività|S
+ETERE|Spazio celeste|T
+ETICA|Morale|S
+EURO|Moneta europea|L
+EVENTO|Avvenimento|L
+FAGGIO|Albero del bosco|S
+FALCE|E martello|S
+FALDA|Acquifera|S
+FARO|Della macchina|L
+FASCIA|Benda|L
+FASE|Lunare|L
+FATO|Destino|S
+FAUNA|Gli animali di un luogo|S
+FEDERA|Copre il cuscino|L
+FELPA|Maglia sportiva|L
+FIERA|Belva, o mostra mercato|L
+FILO|Interdentale|L
+FILM|Pellicola|L
+FINTO|Falso|L
+FIOCCHI|Di neve|L
+FISCO|Tasse|L
+FITTO|Denso|S
+FLORA|Le piante di un luogo|S
+FOGNA|Scarico|L
+FOLLA|Massa di gente|L
+FORTE|Robusto|L
+FOSSA|Buca|L
+FRANA|Smottamento|L
+FRASE|Proposizione|L
+FRATE|Monaco|L
+FREDDO|Gelido|L
+FRENO|A mano|L
+FRUTTO|Proibito, nell'Eden|L
+FUMO|Delle sigarette|L
+FUSO|Orario|L
+GALLO|Chicchirichì|L
+GAMBO|Del fiore|L
+GARA|Sfida|L
+GATTO|Miao|L
+GELO|Ghiaccio|L
+GENIO|Della lampada|L
+GESSO|Ingessatura|L
+GETTO|Spruzzo|L
+GHETTO|Quartiere isolato|S
+GIOGO|Strumento per i buoi|T
+GIRO|D'Italia|L
+GITA|Escursione|L
+GLOBO|Mappamondo|L
+GOMMA|Pneumatico|L
+GONNA|Minigonna|L
+GRASSO|Il contrario di magro|L
+GRIDO|Urlo|L
+GRILLO|Parlante|L
+GRUPPO|Insieme di persone|L
+GUSCIO|Della noce|L
+IDRA|Mostro dalle molte teste|S
+IGIENE|Pulizia|L
+IMPERO|Romano|L
+INDICE|Del libro, o dito|L
+INFERNO|Di Dante|L
+INVITO|Si manda per la festa|L
+ISOLANO|Abita su un'isola|S
+LAMA|Del coltello|L
+LANCIA|Arma, o marca d'auto|L
+LARGO|Ampio|L
+LATO|Fianco|L
+LEALE|Fedele|L
+LEGNA|Da ardere|L
+LENTI|A contatto|L
+LETTO|Matrimoniale|L
+LEVA|Militare, o barra|S
+LIBRO|Volume|L
+LIDI|Spiagge|S
+LIMO|Fango fine|T
+LINEA|Telefonica|L
+LITRO|Di latte|L
+LOCALE|Bar o ristorante|L
+LODO|Arbitrato|T
+LOGGIA|Balcone coperto|S
+LOTTO|Gioco dei numeri|L
+LUCE|Elettrica|L
+LUDO|Gioco, in latino|T
+LUSSO|Sfarzo|L
+MACCHIA|Di sugo sulla camicia|L
+MAGRO|Il contrario di grasso|L
+MALTA|Isola, o cemento|S
+MANICA|Della camicia|L
+MANZO|Carne bovina|L
+MARCA|Brand|L
+MAREE|Alte e basse|S
+MARMO|Di Carrara|L
+MASCHERA|Di Carnevale|L
+MATTO|Scacco ...|L
+MAZZO|Di fiori|L
+MELA|Morsicata, logo famoso|L
+MERLO|Uccello nero|L
+METRO|Sotterranea, in breve|L
+MIELE|Dolce delle api|L
+MINA|Della matita|L
+MIRO|Pittore catalano (senza accento)|T
+MISURA|Taglia|L
+MOLE|Antonelliana, a Torino|S
+MONDO|Pianeta|L
+MONTE|Bianco|L
+MORSO|Del cane|L
+MOTO|Movimento, o motocicletta|L
+MUCCA|Pazza, malattia|L
+MULINO|Bianco|L
+MURA|Della città|L
+MUSEO|Del Louvre|L
+NANO|Da giardino|L
+NASTRO|Adesivo|L
+NAVE|Da crociera|L
+NEBBIA|In Val Padana|L
+NEGRONI|Cocktail con gin, bitter e vermut|S
+NEVE|Fiocchi bianchi|L
+NIPOTE|Figlio del fratello|L
+NOBILE|Aristocratico|L
+NONNA|Papera|L
+NOTO|Famoso|L
+NOVITA|Cosa nuova|L
+NUORA|Moglie del figlio|L
+OBLO|Finestrino della nave (senza accento)|S
+ODIO|Il contrario dell'amore|L
+OLIO|Di oliva|L
+ONESTA|Sincerità|L
+ORECCHINO|Si porta al lobo|L
+ORGOGLIO|Fierezza|L
+ORLO|Bordo|S
+ORSO|Bruno o polare|L
+ORTICA|Pizzica|S
+OSPITE|Invitato|L
+OSTE|Del vino buono|S
+PACE|E amore|L
+PADRE|Papà|L
+PAGINA|Del libro|L
+PALIO|Corsa di cavalli di Siena|L
+PALLA|Sfera|L
+PANCA|Sedile lungo|L
+PANNO|Stoffa|L
+PAPPA|Cibo per bimbi|L
+PARCO|Dei divertimenti|L
+PARTE|Porzione|L
+PASTO|Pranzo o cena|L
+PATTO|Intesa|L
+PEDONE|Cammina sulle strisce|L
+PELLE|D'oca|L
+PENNA|Stilografica|L
+PEPE|Nero|L
+PERLA|Gioiello marino|L
+PESCA|Frutto, o sport|L
+PESO|Massimo|L
+PETALO|Del fiore|L
+PEZZO|Frammento|L
+PIANA|Pianura|S
+PIGNA|Del pino|L
+PIOMBO|Metallo pesante|L
+PISTA|Da sci|L
+PIUMA|Del cuscino|L
+POLLO|Arrosto|L
+POLPA|Della frutta|L
+POMPA|Della bici|L
+PONTE|Di Rialto|L
+POPOLO|Gente di una nazione|L
+PORTA|D'ingresso|L
+PORTO|Di Genova|L
+POSTA|Ufficio postale|L
+POZZO|Dei desideri|L
+PRATO|Verde|L
+PRETE|Dice messa|L
+PRIMA|Al teatro, la sera inaugurale|L
+PROVA|Del nove|L
+PUGNO|Mano chiusa|L
+PULCE|Piccolo parassita|L
+PUNTA|Estremità|L
+QUOTA|Altitudine|L
+RADIO|Trasmittente|L
+RAGNO|Uomo ..., supereroe|L
+RAMO|D'ulivo|L
+RAPA|Testa di ...|L
+RAZZA|Specie|L
+REGINA|Delle api|L
+RENE|Filtra il sangue|L
+RESA|Arrendersi|S
+RESTO|Si riceve alla cassa|L
+RETTA|Linea dritta|L
+RICCO|Benestante|L
+RIGA|Righello|L
+RISO|Bianco|L
+RITMO|Della musica|L
+ROCCIA|Masso|L
+RONDINE|Uccello migratore|L
+ROSPO|Anfibio|L
+ROTTO|Spezzato|L
+RUOTA|Di scorta|L
+SALSA|Condimento|L
+SALTO|Balzo|L
+SALUTE|Si dice al brindisi|L
+SANTA|Notte ...|L
+SAPONE|Di Marsiglia|L
+SASSO|Ciottolo|L
+SCALA|Mobile|L
+SCARPA|Calzatura|L
+SCENA|Del teatro|L
+SCOPA|Per pulire, o gioco di carte|L
+SCUDO|Del guerriero|L
+SECCO|Asciutto|L
+SEDIA|A rotelle|L
+SEGNO|Zodiacale|L
+SENAPE|Salsa gialla|L
+SERA|Tramonto|L
+SERRA|Per le piante|L
+SETE|Voglia di bere|L
+SFIDA|Duello|L
+SIGARO|Toscano|L
+SOLE|Mio|L
+SONNO|Riposo|L
+SOPRA|Il contrario di sotto|L
+SORTE|Destino|L
+SOTTO|Il contrario di sopra|L
+SPADA|Duello di ...|L
+SPAGO|Filo robusto|L
+SPECIE|Tipo|L
+SPIGA|Del grano|L
+SPOSA|In abito bianco|L
+SQUADRA|Del cuore|L
+STAMPA|Giornali|L
+STATUA|Scultura|L
+STELLA|Polare|L
+STIVA|Della nave|S
+STRADA|Via|L
+SUGO|Di pomodoro|L
+SUOLA|Della scarpa|L
+TAPPO|Della bottiglia|L
+TASTO|Del pianoforte|L
+TAVOLA|Calda|L
+TEMPO|Libero|L
+TENORE|Voce maschile acuta|S
+TERRA|Madre|L
+TESTO|Scritto|L
+TETTO|Della casa|L
+TIMONE|Della nave|L
+TINTA|Unita|L
+TOMBA|Sepolcro|L
+TORRE|Eiffel|L
+TOSTO|Duro|S
+TRAMA|Intreccio|L
+TRONO|Del re|L
+TROTA|Salmonata|L
+TRUCCO|Make up, o inganno|L
+TUBO|Di scappamento|L
+TUONO|Rombo|L
+TURBO|Motore potenziato|L
+UMIDO|Bagnato|L
+UNGHIA|Smaltata|L
+UOVO|Sodo|L
+URLO|Di Munch|S
+VAGONE|Del treno|L
+VALORE|Pregio|L
+VANGA|Attrezzo da orto|L
+VAPORE|Acqua calda nell'aria|L
+VASCA|Da bagno|L
+VECCHIO|Anziano|L
+VELENO|Tossico|L
+VENTO|Di tramontana|L
+VERME|Lombrico|L
+VESPA|Insetto pungente|L
+VETTA|Cima|L
+VIGNA|Vigneto|L
+VILLA|Signorile|L
+VIOLA|Del pensiero|L
+VITE|Pianta dell'uva, o bullone|L
+VOGLIA|Desiderio|L
+VOLTA|Una ... c'era|L
+ZAMPA|Di gallina|L
+ZAPPA|Attrezzo del contadino|L
+ZEBRA|Strisce pedonali|L
+ZUCCA|Di Halloween|L

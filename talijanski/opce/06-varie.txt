@@ -1,0 +1,253 @@
+# Parole varie (sostantivi, aggettivi), con qualche definizione scherzosa
+ABITO|Non fa il monaco|L
+ACCETTA|Piccola scure|S
+ACCIUGA|Pesce azzurro sotto sale|L
+ACETO|Condimento acido|L
+AFA|Caldo umido e soffocante|L
+AGENDA|Ci si segnano gli appuntamenti|L
+AGLIO|Tiene lontani i vampiri|L
+AIUTO|Si grida in caso di pericolo|L
+ALCOL|Lo contiene il vino|L
+ALLEGRO|Di buon umore|L
+ALUNNA|Studentessa|L
+AMARO|Il contrario di dolce|L
+ANGELO|Ha le ali e l'aureola|L
+ANGOLO|Ce ne sono quattro in una stanza|L
+ANIMA|Lo spirito|L
+ANIMALE|Cane, gatto, cavallo...|L
+APERTO|Il contrario di chiuso|L
+ARMADIO|Contiene i vestiti|L
+ARROSTO|Carne cotta al forno|L
+ASILO|Scuola dei più piccoli|L
+ATTORE|Recita sul palco|L
+AULA|Stanza della lezione|L
+AUTUNNO|Stagione delle foglie che cadono|L
+AVVOCATO|Difende in tribunale|L
+AZIONE|Ciak, si gira!|L
+BAGNO|Toilette|L
+BALLO|Danza|L
+BAMBOLA|Gioco per bambine|L
+BANDIERA|Sventola sul pennone|L
+BARCA|Va per mare|L
+BATTUTA|Fa ridere|L
+BENDA|Copre la ferita|L
+BIANCO|Il colore della neve|L
+BIBITA|Bevanda fresca|L
+BIONDO|Colore dei capelli chiari|L
+BISCOTTO|Si inzuppa nel latte|L
+BOCCALE|Bicchiere da birra|L
+BOLLA|Di sapone, scoppia|L
+BOTTIGLIA|Si stappa|L
+BRODO|Si mangia quando si è malati|L
+BUCO|Foro|L
+BUIO|Assenza di luce|L
+BURRO|Si spalma sul pane|L
+CALCIO|Lo sport più amato in Italia|L
+CALZINO|Sparisce sempre in lavatrice|L
+CAMERA|Stanza da letto|L
+CAMINO|Ci scende Babbo Natale|L
+CANZONE|Si canta|L
+CAPANNA|Rifugio di paglia|L
+CAROTA|Piace al coniglio|L
+CARTOLINA|Saluti da...|L
+CASCATA|Acqua che cade dall'alto|L
+CAVOLO|Ortaggio, ma anche esclamazione|L
+CERCHIO|Figura rotonda|L
+CERVELLO|Organo del pensiero|L
+CESTINO|Ci si buttano le carte|L
+CIBO|Si mangia|L
+CIPOLLA|Fa piangere|L
+COLORE|Rosso, verde, blu...|L
+COMODO|Si sta bene|L
+CONIGLIO|Esce dal cappello del mago|L
+CORDA|Si tira|L
+CORNICE|Contiene il quadro|L
+COTONE|Fibra della maglietta|L
+CREMA|Ripieno del bignè|L
+CUSCINO|Guanciale|L
+DADI|Si lanciano a Monopoli|L
+DANZA|Ballo|L
+DESERTO|Sahara|L
+DIAMANTE|È per sempre|L
+DIARIO|Ci si scrivono i segreti|L
+DISCO|Vinile|L
+DIVISA|Uniforme|L
+DOCCIA|Fredda, sveglia|L
+DOMANDA|Ha bisogno di una risposta|L
+DOMENICA|Giorno di riposo|L
+ELEFANTE|Ha la proboscide|L
+ENIGMA|Rompicapo|S
+ERRORE|Sbaglio|L
+ESEMPIO|Modello da seguire|L
+FABBRO|Lavora il ferro|S
+FAGIOLI|Legumi della pasta e ...|L
+FAMIGLIA|Genitori e figli|L
+FANTASMA|Fa buh|L
+FARINA|Serve per il pane|L
+FATICA|Sforzo|L
+FAVOLA|C'era una volta|L
+FERRO|Metallo delle calamite|L
+FILO|Si infila nell'ago|L
+FINESTRINO|Del treno o dell'auto|L
+FOLLE|Pazzo, oppure la marcia neutra|S
+FONDO|Il punto più basso|L
+FORMAGGIO|Piace ai topi|L
+FORTUNA|È cieca, dice il proverbio|L
+FRATELLO|Figlio degli stessi genitori|L
+FRECCIA|La lancia l'arco|L
+FRONTE|Sta sopra gli occhi|L
+FRUTTA|Si mangia a fine pasto|L
+FULMINE|Saetta|L
+FUNGO|Porcino o champignon|L
+GALLINA|Fa le uova|L
+GENNAIO|Primo mese dell'anno|L
+GHIACCIO|Acqua congelata|L
+GIALLO|Colore del limone, o romanzo poliziesco|L
+GIARDINO|Spazio verde davanti a casa|L
+GIORNO|Ventiquattro ore|L
+GIUSTO|Corretto|L
+GOMMA|Cancella la matita|L
+GRAZIE|Si dice per un favore ricevuto|L
+GRIGIO|Colore dei capelli del nonno|L
+GUAIO|Pasticcio|L
+GUERRA|Il contrario di pace|L
+INVERNO|Stagione fredda|L
+ISOLA|Ce n'è una che non c'è|L
+LADRO|Ruba|L
+LAMPADINA|Si accende quando hai un'idea|L
+LAVAGNA|Ci si scrive col gesso|L
+LEGNO|Materiale degli alberi|L
+LENTO|Il contrario di veloce|L
+LIBERO|Senza vincoli|L
+LUCE|La accendi entrando|L
+LUNEDI|Il giorno più odiato della settimana|L
+MACCHINA|Automobile|L
+MAESTRO|Insegna alle elementari|L
+MAGLIA|Indumento, o quella rosa del Giro|L
+MAGO|Fa magie|L
+MARITO|Sposo|L
+MATITA|Scrive e si cancella|L
+MATTINO|Inizio del giorno|L
+MEDICINA|Si prende quando si è malati|L
+MEMORIA|Ricordo|L
+MERCATO|Bancarelle all'aperto|L
+MESTIERE|Professione|L
+MINESTRA|O mangi questa o salti dalla finestra|L
+MOGLIE|Sposa|L
+MONDO|La Terra|L
+MORBIDO|Soffice|L
+MOSTRO|Spaventa i bambini|L
+NAPPA|Pelle morbida|T
+NATURA|Piante e animali|L
+NEGOZIO|Vende merci|L
+NUVOLA|Copre il sole|L
+OBIETTIVO|Meta|L
+ODORE|Profumo o puzza|L
+OLIMPIADI|Si svolgono ogni quattro anni|L
+OMBRELLO|Si dimentica sempre al bar|L
+ONESTO|Sincero|L
+OPERA|Lavoro artistico, o melodramma|L
+ORECCHIO|Ci si sente|L
+OSPITE|Come il pesce, dopo tre giorni puzza|L
+OVEST|Dove tramonta il sole|L
+PACE|Il contrario di guerra|L
+PAGLIA|Il cappello del contadino|L
+PALAZZO|Edificio grande|L
+PANCHINA|Ci si siede al parco|L
+PANINO|Si mangia a pranzo veloce|L
+PANNA|Montata sul gelato|L
+PARCO|Verde pubblico|L
+PASTA|Il primo piatto italiano|L
+PATATA|Diventa patatina fritta|L
+PAZIENZA|È la virtù dei forti|L
+PECCATO|Che ...!|L
+PEPE|Sale e ...|L
+PERSONA|Essere umano|L
+PESCE|Nuota|L
+PIANETA|La Terra lo è|L
+PIANO|Strumento a tasti, o livello di un edificio|L
+PIATTO|Si mette in tavola|L
+PIEDE|Si mette nella scarpa|L
+PIETRA|Sasso|L
+PIOGGIA|Acqua dal cielo|L
+PITTORE|Dipinge|L
+POLLICE|Il dito dell'autostop|L
+POMODORO|Rosso, nella salsa|L
+PORTONE|Ingresso del palazzo|L
+POSTA|Arriva nella cassetta|L
+POSTO|Luogo|L
+PRANZO|Pasto di mezzogiorno|L
+PRIMAVERA|Stagione dei fiori|L
+PROBLEMA|Va risolto|L
+PROFUMO|Si spruzza sul collo|L
+PROVERBIO|Detto popolare|L
+PULCINO|Piccolo della gallina|L
+QUADRO|Si appende al muro|L
+QUADERNO|Ci si fanno i compiti|L
+RAGAZZO|Giovane|L
+RAGAZZA|Giovane donna|L
+REGNO|Territorio del re|L
+RICETTA|Istruzioni per cucinare|L
+RISATA|Ah ah ah|L
+RISPOSTA|Segue la domanda|L
+RUMORE|Suono forte|L
+SABATO|Giorno prima della domenica|L
+SALAME|Insaccato da affettare|L
+SALUTO|Ciao!|L
+SAPORE|Si sente in bocca|L
+SCALA|Ha i gradini|L
+SCATOLA|Contenitore di cartone|L
+SCHERZO|Si fa il primo aprile|L
+SCIMMIA|Mangia banane|L
+SECOLO|Cento anni|L
+SEGRETO|Non si dice a nessuno|L
+SEMPRE|Il contrario di mai|L
+SERPENTE|Striscia|L
+SETTIMANA|Sette giorni|L
+SIGNORE|Uomo distinto|L
+SILENZIO|Assenza di rumore|L
+SIMPATICO|Piacevole|L
+SOFFITTO|Sta sopra la testa|L
+SORPRESA|Dentro l'uovo di Pasqua|L
+SPADA|Arma del cavaliere|L
+SPAZIO|Ci vanno gli astronauti|L
+SPESA|Si fa al supermercato|L
+SPORCO|Il contrario di pulito|L
+STAGIONE|Ce ne sono quattro|L
+STANZA|Camera|L
+STELLA|Cadente, si esprime un desiderio|L
+STOMACO|Digerisce|L
+SUCCO|Di frutta|L
+SUPERMERCATO|Ci si fa la spesa|L
+TAVOLA|Apparecchiata per il pranzo|L
+TAZZINA|Per il caffè|L
+TELEVISIONE|Ci si guarda il telegiornale|L
+TEMPO|È denaro, dicono|L
+TERRA|Il nostro pianeta|L
+TESORO|Lo cercano i pirati|L
+TESTA|Sta sopra il collo|L
+TOPOLINO|Piccolo topo|L
+TRAPPOLA|Per catturare|L
+TURISTA|Fa foto ovunque|L
+UCCELLO|Vola|L
+UFFICIO|Posto di lavoro|L
+UNGHIA|Si taglia con le forbicine|L
+UNIVERSO|Tutto ciò che esiste|L
+UOMO|Persona di sesso maschile|L
+URLO|Grido|L
+VANITA|Difetto di chi si specchia troppo|S
+VASO|Di fiori|L
+VENERDI|Giorno prima del weekend|L
+VERDE|Colore dell'erba|L
+VERITA|Il contrario di bugia|L
+BUGIA|Fa allungare il naso a Pinocchio|L
+VESTITO|Abito|L
+VETRO|Trasparente e fragile|L
+VIAGGIO|Si fa con la valigia|L
+VICINO|Abita accanto|L
+VILLA|Grande casa con giardino|L
+VINCITORE|Arriva primo|L
+VISITA|Dal medico|L
+VOLTO|Faccia|L
+ZUCCHERO|Dolcifica il caffè|L
+ZUPPA|Minestra|L

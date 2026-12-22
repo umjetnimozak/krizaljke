@@ -1,0 +1,296 @@
+# Storia e arte — parole brevi
+[opca]
+STORIA|Materia dei fatti passati
+ARTE|Bella
+EPOCA|Periodo
+SECOLO|Il Novecento
+REGINA|Sovrana
+PAPA|Pontefice
+DOGE|Di Venezia
+DUCA|Di Milano
+CONTE|Di Cavour
+PRINCIPE|Di Machiavelli
+IMPERO|Romano
+TRONO|Del re
+CORONA|Del re
+SCETTRO|Del re
+REGNO|D'Italia
+GUERRA|Mondiale
+PACE|Trattato di ...
+BATTAGLIA|Scontro armato
+ESERCITO|Truppe
+SOLDATI|Fanti
+FANTE|Soldato a piedi
+TRINCEA|Della Grande Guerra
+ELMO|Dell'antico guerriero
+SCUDO|Dell'oplita
+LANCIA|Del cavaliere
+ARMATURA|Corazza
+CASTELLO|Con le torri
+MURA|Della città
+TORRE|Di guardia
+PONTE|Levatoio
+FOSSATO|Intorno al castello
+ROCCA|Fortezza
+BORGO|Medievale
+FEUDO|Del vassallo
+VASSALLO|Del signore
+CAVALIERE|Della Tavola Rotonda
+MONACO|Benedettino
+FRATE|Francescano
+ABBAZIA|Di Montecassino
+CHIESA|Romanica
+CATTEDRALE|Gotica
+GOTICO|Stile delle cattedrali
+ROMANICO|Stile medievale
+ARCO|Di trionfo
+COLONNA|Dorica
+CAPITELLO|In cima alla colonna
+FREGIO|Decorazione
+ROSONE|Finestra rotonda delle chiese
+PORTALE|Ingresso della chiesa
+NAVATA|Della chiesa
+ABSIDE|Fondo della chiesa
+CRIPTA|Sotto la chiesa
+CHIOSTRO|Cortile del convento
+AFFRESCO|Della Sistina
+TELA|Del pittore
+OLIO|Su tela
+TEMPERA|Su tavola
+PENNELLO|Del pittore
+TAVOLOZZA|Dei colori
+CAVALLETTO|Del pittore
+MARMO|Di Carrara
+BRONZO|Dei Bronzi di Riace
+RIACE|Bronzi di ...
+SCALPELLO|Dello scultore
+BOZZETTO|Schizzo preparatorio
+SCHIZZO|Disegno rapido
+RITRATTO|Del volto
+PAESAGGIO|Natura dipinta
+NATURA|Morta
+MADONNA|Col Bambino
+ANGELO|Annunciatore
+SANTO|Patrono
+MARTIRE|Ucciso per la fede
+ICONA|Immagine sacra
+MUSEO|Capitolino
+VILLA|Medicea
+PALAZZO|Pitti
+REGGIA|Di Caserta
+PIAZZA|Del Campo
+FONTANA|Di Trevi
+OBELISCO|Egizio a Roma
+ARENA|Di Verona
+TERME|Romane
+ANFORA|Vaso antico
+MOSAICO|Di Ravenna
+ROVINE|Resti antichi
+SCAVI|Archeologici
+NURAGHE|Torre sarda
+ETRUSCO|Di Tarquinia
+GRECO|Antico
+ROMANO|Antico
+LATINO|Lingua di Cesare
+SPQR|Senato e popolo romano
+VENI|..., vidi, vici
+ALEA|... iacta est
+ROMOLO|Primo re
+NUMA|Secondo re
+TARQUINIO|Ultimo re
+CESARE|Dittatore
+BRUTO|Congiurato
+NERONE|Imperatore che, secondo la leggenda, cantava mentre Roma bruciava
+DANTE|Alighieri
+LAURA|Di Petrarca
+BEATRICE|Di Dante
+LUCIA|Mondella
+RENZO|Tramaglino
+DONRODRIGO|Prepotente dei Promessi sposi (in una parola)
+BRAVI|Sgherri di Don Rodrigo
+CENTAURO|Mezzo uomo mezzo cavallo
+SIRENA|Ammaliò Ulisse
+CICLOPE|Polifemo
+POLIFEMO|Accecato da Ulisse
+TROIA|Città del cavallo
+CAVALLO|Di Troia
+ODISSEA|Viaggio di Ulisse
+ILIADE|Ira di Achille
+ENEIDE|Poema di Virgilio
+[teska]
+SACCO|Di Roma, 1527
+VESPRI|Siciliani, 1282
+LEPANTO|Battaglia navale del 1571
+CANNE|Battaglia di Annibale
+ZAMA|Sconfitta di Annibale
+TRASIMENO|Agguato di Annibale
+ALESIA|Assedio di Cesare in Gallia
+FARSALO|Cesare contro Pompeo
+AZIO|Ottaviano contro Antonio
+FILIPPI|Battaglia dei cesaricidi
+CLEOPATRA|Regina d'Egitto
+ANTONIO|Marco, amante di Cleopatra
+OTTAVIA|Sorella di Augusto
+POPPEA|Moglie di Nerone
+MESSALINA|Moglie di Claudio
+AGRIPPINA|Madre di Nerone
+SENECA|Precettore di Nerone
+PETRONIO|Arbiter elegantiae
+TACITO|Storico degli Annales
+LIVIO|Ab urbe condita
+SVETONIO|Vite dei Cesari
+PLINIO|Il Vecchio, morto durante l'eruzione del Vesuvio
+CATONE|Carthago delenda est
+CARTAGO|Delenda est
+LUCREZIO|De rerum natura
+VARRONE|Erudito romano
+ENNIO|Padre della poesia latina
+PLAUTO|Commediografo latino
+TERENZIO|Commediografo africano
+MARZIALE|Epigrammi
+GIOVENALE|Satire
+QUINTILIANO|Retore
+TRIUMVIRATO|Cesare, Pompeo, Crasso
+TETRARCHIA|Riforma di Diocleziano
+DIOCLEZIANO|Terme e persecuzioni
+AURELIANO|Mura di Roma
+ROMOLOAUGUSTOLO|Ultimo imperatore d'Occidente (in una parola)
+GOTI|Popolo di Alarico
+ALARICO|Sacco di Roma del 410
+ATTILA|Flagello di Dio
+UNNI|Popolo di Attila
+VANDALI|Sacco del 455
+NORMANNI|Conquistatori del sud
+SVEVI|Dinastia di Federico II
+ANGIOINI|Dinastia francese a Napoli
+ARAGONESI|Dinastia spagnola a Napoli
+CABOTO|Giovanni, Terranova
+VERRAZZANO|Giovanni da, baia di New York
+PIGAFETTA|Antonio, cronista di Magellano
+POLO|Marco
+MILIONE|Il ..., di Marco Polo
+REPUBBLICHE|Marinare
+AMALFI|Prima repubblica marinara
+PISA|Repubblica marinara della Meloria
+MELORIA|Battaglia del 1284
+SERENISSIMA|Venezia
+DOGI|Capi veneziani
+DANDOLO|Enrico, doge della Quarta Crociata
+COLLEONI|Bartolomeo, condottiero
+GATTAMELATA|Condottiero di Donatello
+CONDOTTIERO|Capitano di ventura
+VENTURA|Compagnie di ...
+SFORZA|Francesco, duca di Milano
+MORO|Ludovico Sforza, il ...
+CENACOLO|Ultima cena di Leonardo
+BRERA|Pinacoteca
+SFORZESCO|Castello di Milano
+NAVIGLI|Canali milanesi
+PITTI|Palazzo fiorentino
+VECCHIO|Palazzo e ponte fiorentini
+SIGNORIA|Piazza fiorentina
+BARGELLO|Museo fiorentino
+BOBOLI|Giardino fiorentino
+LOGGIA|Dei Lanzi
+BATTISTERO|Porte di Ghiberti
+SANTACROCE|Basilica dei grandi italiani (in una parola)
+MEDICEE|Cappelle ...
+CAPITOLINI|Musei romani
+CAMPIDOGLIO|Piazza di Michelangelo
+PALATINO|Colle dei palazzi
+AVENTINO|Colle della secessione
+QUIRINALE|Colle presidenziale
+VIMINALE|Colle del Ministero dell'Interno
+CELIO|Colle romano
+ESQUILINO|Colle romano
+GIANICOLO|Colle di Garibaldi
+PINCIO|Terrazza su piazza del Popolo
+TRASTEVERE|Rione romano
+SPAGNA|Piazza di ..., scalinata
+NAVONA|Piazza dei Quattro Fiumi
+VITTORIANO|Altare della Patria
+FARNESE|Palazzo, ambasciata di Francia
+BARBERINI|Api del Bernini
+TRITONE|Fontana di Bernini
+BARCACCIA|Fontana di piazza di Spagna
+SANTANGELO|Castello romano (in una parola)
+PIETA|Di Michelangelo (senza accento)
+MOSE|Di Michelangelo (senza accento)
+SCHIAVI|Prigioni di Michelangelo
+TONDODONI|Michelangelo agli Uffizi (in una parola)
+PRIMAVERA|Di Botticelli
+VENERE|Di Urbino, di Tiziano
+FLORA|Di Tiziano
+BACCO|Di Caravaggio
+MEDUSA|Scudo di Caravaggio
+VOCAZIONE|Di San Matteo
+CANESTRA|Di frutta, di Caravaggio
+[strucna]
+BRONZI|Di Riace
+CHIMERA|Di Arezzo
+LUPACAPITOLINA|Simbolo di Roma (in una parola)
+SARCOFAGO|Degli Sposi, etrusco
+VILLANOVA|Cultura dell'età del ferro
+CAMUNI|Popolo delle incisioni
+TERRAMARE|Villaggi dell'età del bronzo
+OTZI|Uomo del Similaun (senza accento)
+SIMILAUN|Ghiacciaio della mummia
+ALTAMURA|Uomo di ...
+NEANDERTAL|Uomo preistorico
+TARQUINIA|Necropoli etrusca
+CERVETERI|Necropoli della Banditaccia
+VULCI|Città etrusca
+VEIO|Città etrusca conquistata da Roma
+VOLSINII|Città etrusca
+SPINA|Porto etrusco
+FELSINA|Nome etrusco di Bologna
+PORSENNA|Re di Chiusi
+MUZIO|Scevola
+SCEVOLA|Muzio, la mano nel fuoco
+ORAZIO|Coclite sul ponte
+CLELIA|Fuggì nuotando nel Tevere
+LUCREZIA|Violata da Tarquinio
+VIRGINIA|Uccisa dal padre
+BRENNO|Guai ai vinti
+CAMILLO|Furio, salvò Roma dai Galli
+OCHE|Del Campidoglio
+SANNITI|Forche Caudine
+CAUDINE|Forche ...
+PIRRO|Vittoria di ...
+TARANTO|Chiamò Pirro
+SIRACUSA|Città di Archimede e Dionisio
+DIONISIO|Tiranno di Siracusa
+ARCHIMEDE|Eureka
+GELONE|Tiranno di Gela e Siracusa
+SELINUNTE|Templi siciliani
+SEGESTA|Tempio elimo
+SIBARITA|Amante del lusso
+CROTONE|Scuola di Pitagora
+ELEA|Scuola di Parmenide
+PARMENIDE|Filosofo di Elea
+ZENONE|Achille e la tartaruga
+EMPEDOCLE|Filosofo di Agrigento
+GORGIA|Sofista di Lentini
+BERNARDINO|Santo predicatore senese
+CATERINA|Santa da Siena
+CHIARA|Santa d'Assisi
+BENEDETTO|Ora et labora
+TOMMASO|D'Aquino, Summa theologiae
+BONAVENTURA|Santo francescano
+ANTONIOPADOVA|Santo dei miracoli (in una parola)
+CELESTINO|Papa del gran rifiuto
+BONIFACIO|Papa del Giubileo del 1300
+GIUBILEO|Anno santo
+AVIGNONE|Cattività dei papi
+SCISMA|Divisione della Chiesa
+CONCILIO|Di Trento
+INDICE|Dei libri proibiti
+INQUISIZIONE|Sant'Uffizio
+GESUITI|Compagnia di Gesù
+LOYOLA|Ignazio di ...
+BORROMEO|Carlo, arcivescovo di Milano
+FEDERIGO|Borromeo nei Promessi sposi
+PESTE|Del 1630, manzoniana
+UNTORI|Accusati della peste
+LAZZARETTO|Ricovero degli appestati
+MONATTI|Trasportavano i morti di peste

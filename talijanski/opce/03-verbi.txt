@@ -1,0 +1,162 @@
+# Verbi all'infinito e altre parole comuni
+AMARE|Verbo del cuore|L
+ANDARE|Il contrario di venire|L
+VENIRE|Il contrario di andare|L
+FARE|Il verbo più usato in cucina e in ufficio|L
+DIRE|Tra il ... e il fare c'è di mezzo il mare|L
+DARE|Il contrario di avere|L
+STARE|Come ... ? Bene, grazie|L
+AVERE|Possedere|L
+ESSERE|Amletico dilemma: ... o non essere|L
+VEDERE|Si fa con gli occhi|L
+SENTIRE|Si fa con le orecchie|L
+PARLARE|Usare la parola|L
+DORMIRE|Si fa a letto|L
+MANGIARE|Si fa a tavola|L
+BERE|Si fa quando si ha sete|L
+CORRERE|Andare di fretta a piedi|L
+SALTARE|Fare un balzo|L
+NUOTARE|Si fa in piscina|L
+CANTARE|Si fa sotto la doccia|L
+BALLARE|Si fa in discoteca|L
+RIDERE|Si fa a una barzelletta|L
+PIANGERE|Si fa affettando le cipolle|L
+LEGGERE|Si fa con un libro|L
+SCRIVERE|Si fa con la penna|L
+CONTARE|Uno, due, tre...|L
+PENSARE|Lo fa il cervello|L
+SAPERE|Conoscere|L
+CAPIRE|Comprendere|L
+VOLERE|... è potere|L
+POTERE|Volere è ...|L
+DOVERE|Obbligo|L
+ASPETTARE|Si fa alla fermata dell'autobus|L
+CERCARE|Si fa con le chiavi perse|L
+TROVARE|Chi cerca ...|L
+PERDERE|Il contrario di vincere|L
+VINCERE|Il contrario di perdere|L
+GIOCARE|Si fa per divertirsi|L
+LAVORARE|Si fa in ufficio|L
+STUDIARE|Si fa prima dell'esame|L
+GUIDARE|Si fa al volante|L
+VIAGGIARE|Andare in giro per il mondo|L
+PARTIRE|È un po' morire, dice il proverbio|L
+TORNARE|Rientrare a casa|L
+ENTRARE|Il contrario di uscire|L
+USCIRE|Il contrario di entrare|L
+SALIRE|Il contrario di scendere|L
+SCENDERE|Il contrario di salire|L
+APRIRE|Il contrario di chiudere|L
+CHIUDERE|Il contrario di aprire|L
+COMPRARE|Si fa al negozio|L
+VENDERE|Il contrario di comprare|L
+PAGARE|Si fa alla cassa|L
+COSTARE|Avere un prezzo|L
+CUCINARE|Si fa ai fornelli|L
+LAVARE|Si fa con acqua e sapone|L
+PULIRE|Togliere lo sporco|L
+SPORCARE|Il contrario di pulire|L
+ROMPERE|Mandare in pezzi|L
+TAGLIARE|Si fa con le forbici|L
+PIEGARE|Si fa con i vestiti|L
+TIRARE|Il contrario di spingere|L
+SPINGERE|Il contrario di tirare|L
+PORTARE|Trasportare|L
+METTERE|Posare|L
+PRENDERE|Afferrare|L
+LASCIARE|Abbandonare|L
+CHIAMARE|Si fa al telefono|L
+RISPONDERE|Si fa a una domanda|L
+DOMANDARE|Chiedere|L
+SPIEGARE|Lo fa l'insegnante|L
+INSEGNARE|Lo fa il maestro|L
+IMPARARE|Lo fa l'alunno|L
+DIMENTICARE|Il contrario di ricordare|L
+RICORDARE|Il contrario di dimenticare|L
+SOGNARE|Si fa dormendo|L
+SPERARE|Avere fiducia nel futuro|L
+TEMERE|Avere paura|L
+ODIARE|Il contrario di amare|L
+BACIARE|Si fa con le labbra|L
+SORRIDERE|Mostrare un sorriso|L
+URLARE|Gridare forte|L
+TACERE|Stare zitti|L
+NASCERE|Venire al mondo|L
+CRESCERE|Diventare grandi|L
+MORIRE|Lasciare questo mondo|L
+VIVERE|Essere in vita|L
+ABITARE|Risiedere|L
+RESTARE|Rimanere|L
+CAMBIARE|Rendere diverso|L
+FINIRE|Concludere|L
+INIZIARE|Cominciare|L
+PROVARE|Tentare|L
+RIUSCIRE|Avere successo|L
+CADERE|Finire a terra|L
+VOLARE|Lo fanno gli uccelli|L
+NAVIGARE|Lo fanno le navi, e noi su internet|L
+REMARE|Spingere la barca coi remi|S
+PESCARE|Si fa con la canna|L
+CACCIARE|Inseguire la preda|L
+SEMINARE|Mettere i semi|S
+RACCOGLIERE|Si fa con i frutti maturi|L
+COLTIVARE|Lo fa il contadino|L
+COSTRUIRE|Edificare|L
+DIPINGERE|Lo fa il pittore|L
+SCOLPIRE|Lo fa lo scultore|S
+SUONARE|Si fa con uno strumento|L
+ASCOLTARE|Prestare orecchio|L
+GUARDARE|Si fa con gli occhi|L
+OSSERVARE|Guardare con attenzione|L
+TOCCARE|Si fa con le mani|L
+ANNUSARE|Si fa col naso|L
+ASSAGGIARE|Si fa col cucchiaio di legno|L
+ODIARE|Detestare|L
+OSARE|Avere il coraggio|S
+ORARE|Pregare|T
+ERRARE|Sbagliare, ma è umano|S
+AVERE|Possedere|L
+OPERARE|Lo fa il chirurgo|S
+ARARE|Si fa col trattore nei campi|S
+ADORARE|Amare moltissimo|L
+AMMIRARE|Guardare con stupore|L
+EVITARE|Stare alla larga|L
+EMIGRARE|Lasciare il proprio paese|S
+EROGARE|Distribuire, come il bancomat|T
+ESALARE|Emettere un respiro, l'ultimo|T
+ELOGIARE|Lodare|S
+EMANARE|Diffondere un profumo o una legge|S
+ESTRARRE|Tirare fuori, come il dentista|S
+EVADERE|Fuggire di prigione|S
+ESIGERE|Pretendere|S
+ESITARE|Essere incerti|S
+INALARE|Respirare dentro|S
+IRRIGARE|Bagnare i campi|S
+OTTENERE|Conseguire|S
+OSTENTARE|Mettere in mostra|T
+RIPARARE|Aggiustare|L
+RIPOSARE|Fare una pausa|L
+SBADIGLIARE|Si fa quando si ha sonno|L
+STARNUTIRE|Etciù!|L
+RUSSARE|Fa impazzire chi dorme accanto|L
+BRONTOLARE|Lo fa il nonno e anche la pancia|L
+LITIGARE|Discutere animatamente|L
+SCHERZARE|Fare battute|L
+OSPITARE|Accogliere in casa|S
+TRASLOCARE|Cambiare casa|S
+PARCHEGGIARE|Impresa difficile in centro|L
+ACCENDERE|Si fa con la luce|L
+SPEGNERE|Si fa con le candeline|L
+SCALDARE|Rendere caldo|L
+RAFFREDDARE|Rendere freddo|L
+NEVICARE|Cade la neve|L
+PIOVERE|Cade la pioggia|L
+TUONARE|Fare il tuono|S
+ERA|Periodo storico|L
+ETÀ|Anni di vita|L
+ORE|Più di una ora|L
+OSO|Ho il coraggio|S
+AMI|Tu ... (amare)|S
+ODI|Tu ... (odiare)|S
+ARI|Tu ... il campo|T
+OTTO|Il numero dopo sette|L
